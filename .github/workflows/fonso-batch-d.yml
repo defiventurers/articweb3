@@ -89,6 +89,8 @@ jobs:
           python3 -m unittest discover -s mobile/arctic-play/tests -p 'test_retained_apks.py'
           python3 -m unittest discover -s mobile/arctic-play/tests -p 'test_apk_layout.py'
           python3 -m unittest discover -s mobile/arctic-play/tests -p 'test_storybook_accessibility_review.py'
+          python3 -m unittest discover -s mobile/arctic-play/tests -p 'test_storybook_release.py'
+          python3 -O -m unittest discover -s mobile/arctic-play/tests -p 'test_storybook_release.py'
       - name: Install locked retained-runtime test dependencies
         run: npm ci --prefix mobile/arctic-play/build-deps --ignore-scripts --no-audit --no-fund
       - name: Extract SHA-pinned public baseline and reproduce guarded presentation patch
@@ -138,6 +140,27 @@ jobs:
           STORYBOOK_EVIDENCE_ROOT: storybook-accessibility-review/evidence
           STORYBOOK_STRICT_ACCESSIBILITY: '1'
         run: CHROME_BIN="$(command -v google-chrome || true)" PLAYWRIGHT_PACKAGE="$RUNNER_TEMP/browser-review/package.json" node mobile/arctic-play/tests/storybook-browser.mjs
+      - name: Reconstruct public release fixture without private APKs or signing
+        run: |
+          python3 mobile/arctic-play/tests/storybook-release-fixture.py --output "$RUNNER_TEMP/release-fixture"
+          node mobile/arctic-play/tests/retained-apk-acceptance.mjs "$RUNNER_TEMP/release-fixture/after"
+          node mobile/arctic-play/tests/storybook-runtime.mjs "$RUNNER_TEMP/release-fixture/after/app.js"
+      - name: Verify proposed release metadata in strict browser fixtures
+        env:
+          STORYBOOK_STRICT_ACCESSIBILITY: '1'
+        run: >-
+          STORYBOOK_REVIEW_ROOT="$RUNNER_TEMP/release-fixture"
+          STORYBOOK_EVIDENCE_ROOT="$RUNNER_TEMP/release-fixture/evidence"
+          CHROME_BIN="$(command -v google-chrome || true)"
+          PLAYWRIGHT_PACKAGE="$RUNNER_TEMP/browser-review/package.json"
+          node mobile/arctic-play/tests/storybook-browser.mjs
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: release-preparation-browser-evidence
+          path: |
+            ${{ runner.temp }}/release-fixture/evidence
+            ${{ runner.temp }}/release-fixture/release-fixture.json
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:

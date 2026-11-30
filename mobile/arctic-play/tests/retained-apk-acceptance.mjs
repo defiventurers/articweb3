@@ -1,4 +1,4 @@
-// Read-only checks of an extracted retained APK, not a source/Vite rebuild.
+// Read-only checks of exact retained runtimes and the pinned unsigned correction.
 // Account, HTTP, images and native bridge are fixtures. Workers are APK bytes.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -11,15 +11,22 @@ import {verifiedAccount} from './account-fixture.mjs';
 const require=createRequire(new URL('../build-deps/package.json',import.meta.url));
 const {JSDOM,VirtualConsole}=require('jsdom');
 const assets=process.argv[2]&&path.resolve(process.argv[2]);
-if(!assets)throw Error('Supply the unchanged extracted v5.10.2 or v5.11.1 assets directory.');
+if(!assets)throw Error('Supply an unchanged extracted retained or guarded-preparation asset directory.');
 const source=fs.readFileSync(path.join(assets,'app.js'),'utf8');
 const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
 const appHash=sha(source);
 const versions={
  d54a6d6e9d10fccf9b15736d80c2950c4174e75cd8722595ee2b186f94eea826:'5.10.2',
  '982f167b4e4bcd9be7a11366d0ed36893dc9adcfc7595437ab49337e12b12d3e':'5.11.1',
+ '7e2e25a06577262bd2cfba8ff753a0e1608f3df6037aa6bcda2afbb74bd0081f':'5.11.2',
 };
-assert.ok(versions[appHash],'This harness requires the exact retained APK app.js.');
+assert.ok(versions[appHash],'This harness requires an exact pinned app.js; unknown inputs are rejected.');
+const unsignedPreparation=versions[appHash]==='5.11.2';
+if(unsignedPreparation){
+ assert.equal(sha(fs.readFileSync(path.join(assets,'app.css'))),'19b95ee469b9bc1a1239e4c36336b381d5b5d5d2c1a48e2f0a85f2c2f8a7c078');
+ const metadata=JSON.parse(fs.readFileSync(path.join(assets,'app-version.json'),'utf8'));
+ assert.equal(metadata.version,'5.11.2');assert.equal(metadata.versionCode,112);
+}
 const workerSources=Object.fromEntries(['bot.js','learn.js'].map(name=>[name,fs.readFileSync(path.join(assets,name),'utf8')]));
 const expectedWorkers={
  'bot.js':'d59a9487d7e41b4d3b7bd53c28fdbf844d3518fe91af140638c6ba404482336d',
@@ -207,5 +214,5 @@ try{
  assert.ok(held.requests.some(request=>request.endpoint==='/capabilities'));
  checks.push('Unavailable account service cannot expose Home or open an authentication browser.');
  for(const h of [restored,login,held])assert.deepEqual(h.errors,[]);
- console.log(JSON.stringify({version:versions[appHash],appSha256:appHash,workerSha256:Object.fromEntries(Object.entries(workerSources).map(([name,value])=>[name,sha(value)])),passed:checks.length,checks,actualAPKJavaScript:true,actualAPKWorkers:true,imagesDecoded:false,nativeAndroidExecuted:false,physicalDevice:false,livePara:false,network:'fixtures only; WebSocket and XMLHttpRequest disabled'},null,2));
+ console.log(JSON.stringify({version:versions[appHash],inputProfile:unsignedPreparation?'unsigned-corrective-preparation':'original-retained-apk',appSha256:appHash,workerSha256:Object.fromEntries(Object.entries(workerSources).map(([name,value])=>[name,sha(value)])),passed:checks.length,checks,pinnedRuntimeJavaScript:true,actualAPKJavaScript:!unsignedPreparation,actualAPKWorkers:true,imagesDecoded:false,nativeAndroidExecuted:false,physicalDevice:false,livePara:false,network:'fixtures only; WebSocket and XMLHttpRequest disabled'},null,2));
 }finally{for(const h of [first,restored,login,held])h?.dom.window.close();}
