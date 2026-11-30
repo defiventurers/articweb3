@@ -1,5 +1,11 @@
 # Batch D — separate review-presentation correction
 
+**30 November continuation:** a separately identified unsigned 5.11.2/code112
+package is now prepared. Original signed 5.11.1 remains unchanged; this document
+retains its original evidence scope. Use [release preparation](RELEASE_PREPARATION.md)
+and the [owner session](RELEASE_ACCEPTANCE_SESSION.md) for the new artifact
+identity and approval gates. No corrected signed/physical acceptance is implied.
+
 Reviewed reference: `74dfcea4bb0f1ef8f09af07f20f3158187d1c8d3`. The existing
 signed v5.11.1 remains the original, unchanged review artifact. This follow-up
 prepares an opt-in browser candidate; it does not create, sign, publish or

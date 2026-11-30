@@ -1,5 +1,11 @@
 # Batch D1 — retained runtime and physical acceptance
 
+**30 November continuation:** a separately identified unsigned 5.11.2/code112
+package is now prepared. Original signed 5.11.1 remains unchanged; this document
+retains its original evidence scope. Use [release preparation](RELEASE_PREPARATION.md)
+and the [owner session](RELEASE_ACCEPTANCE_SESSION.md) for the new artifact
+identity and approval gates. No corrected signed/physical acceptance is implied.
+
 Reviewed main: `f696f57637ec8a1433bcaeafcd0ebc494fcba96b`. Batch D branch:
 `codex/fonso-stabilization-batch-d`, based on
 `75328370f0703ab7907dda9dc833f8aab93c21f9`. Checked 28 November 2026 UTC.

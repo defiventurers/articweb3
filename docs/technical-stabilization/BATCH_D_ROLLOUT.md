@@ -1,5 +1,11 @@
 # Batch D — review, release and rollback gates
 
+**30 November continuation:** a separately identified unsigned 5.11.2/code112
+package is now prepared. Original signed 5.11.1 remains unchanged; this document
+retains its original evidence scope. Use [release preparation](RELEASE_PREPARATION.md)
+and the [owner session](RELEASE_ACCEPTANCE_SESSION.md) for the new artifact
+identity and approval gates. No corrected signed/physical acceptance is implied.
+
 Batch D does not deploy a backend, publish a new APK, accept a device, activate a
 funded match or authorize a live account/collectible operation. The retained APKs
 are inspection inputs. The backend candidate must retain every A/B/C safeguard.

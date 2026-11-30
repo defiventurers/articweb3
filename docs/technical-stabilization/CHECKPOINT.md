@@ -1,5 +1,84 @@
 # FONSO technical stabilization checkpoint
 
+## Release acceptance resumed — 30 November 2026 (Asia/Kolkata)
+
+**Unsigned guarded preparation and all 12 new CI workflows passed. Signing,
+physical/live acceptance and production remain separate owner gates.**
+
+- Resumed `codex/fonso-stabilization-batch-d` at
+  `507e7df3e36246bb447a60f3c8ae8f4065a9dfa4`.
+- Current main remains `f696f57637ec8a1433bcaeafcd0ebc494fcba96b`.
+  PR #125 and #124/#123/#121 remain open/draft; #122 was merged only into A.
+- All 12 workflows on prior executable candidate
+  `acb88254cb83b6655de8e1e975b3ed75d5c64df5` were reverified successful.
+  Completed A–D audits were not restarted.
+- New scoped implementation: `a183eb12fc1966ecc89c170715734741eb9559c9`,
+  tree `41d133edec301a88b113623655dd74366405568b`. This adds guarded unsigned
+  packaging, future signed verification, explicit candidate test coverage and
+  public-fixture CI. All 12 workflows passed on this exact commit, including
+  [D acceptance run46341532307](https://github.com/defiventurers/articweb3/actions/runs/46341532307).
+  No backend/application rules or original builders changed.
+
+### Current results
+
+| Item | Status and observed evidence |
+| --- | --- |
+| Guarded unsigned 5.11.2/code112 preparation | **FIXED AND TESTED LOCALLY**. Two independent preparations produce the same SHA-256; official SDK/payload/CRC/alignment checks pass. |
+| Package regressions | **FIXED AND TESTED LOCALLY**. 20/20 normal and optimized Python; original 11+5+8 verifier/layout/staging gates still pass. |
+| Candidate runtime | **FIXED AND TESTED LOCALLY**. 6 bounded UI/worker/save/auth groups and 9 navigation groups pass. Both originals still pass their 6 groups. |
+| Corrected browser candidate | **FIXED AND VERIFIED IN TEST ENVIRONMENT**. 24 existing + 18 strict browser groups pass on proposed 112 metadata; zero issues and all 6 Home pairs pixel-identical. |
+| Corrected signed APK / physical and live acceptance | **OWNER ACTION REQUIRED**. Candidate remains unsigned; no physical/live result recorded. |
+| Production | **PRODUCTION VERIFICATION PENDING**. No main merge or deployment. |
+
+Unsigned filename: `AntarcticKingdoms-v5.11.2-unsigned.apk`, **52,158,071 bytes**.
+SHA-256: `3e6b91ed9fd5f7626770d2fd331a99d60b67bd8d46f3a2aed62c71f727c95a33`.
+It is saved for owner review. The signed file will need a different recorded
+SHA-256. Exactly six payload entries change from original 5.11.1; 438 entries
+and all 416 artwork entries remain identical. All 428 reconstructed public
+candidate assets match those extracted from the actual unsigned package.
+
+Both original APK hashes/signatures/payloads are reverified and unchanged.
+Original signed 5.11.1 still has its recorded presentation defects. The proposed
+5.11.2 package includes the pinned correction plus refreshed manifest/app/cache/
+preload metadata; it is distinct from the earlier browser-only correction.
+The original builder and original pair verifier remain unchanged.
+
+### Owner handoff and continuation
+
+1. Review the exact unsigned digest and proposed 5.11.2/code112 identity. Approve
+   compatible signing separately and retain the original keystore privately.
+   The new read-only `verify-signed` command must pass before installation.
+2. Provide installed app version, phone/Android/WebView versions, preserved game
+   and mode plus whether it resumes, and spare-device/empty-profile availability.
+   Keep the original app/save; no uninstall, clear-data, forced downgrade or new
+   game in its slot. Installation requires the exact signed artifact approval.
+3. Use the session protocol and blank result template for actual observations.
+   Keep native/physical, real Para, free-network and production evidence separate.
+4. Preserve current authority/historical hold and all A/B/C/D safeguards, active
+   database/sender holds, pending-link/receipt constraints and known persistence
+   limits. No live account/mint, contract/DNS/billing change, held private-package
+   publication or irreversible database operation was performed.
+
+Records: [release preparation](RELEASE_PREPARATION.md),
+[combined evidence](RELEASE_PREPARATION_EVIDENCE.json),
+[founder session](RELEASE_ACCEPTANCE_SESSION.md),
+[blank results](RELEASE_ACCEPTANCE_RESULT.template.json).
+
+> Resume release acceptance only from `codex/fonso-stabilization-batch-d` and
+> PR #125. Read this current section, `RELEASE_PREPARATION.md`,
+> `RELEASE_PREPARATION_EVIDENCE.json`, `RELEASE_ACCEPTANCE_SESSION.md` and the
+> preserved Batch D rollout/acceptance records. Verify current main/PR/CI state.
+> Preserve both original APKs and the existing phone/save. Proposed5.11.2/code112
+> unsigned SHA is `3e6b91ed9fd5f7626770d2fd331a99d60b67bd8d46f3a2aed62c71f727c95a33`.
+> Continue compatible signing only after the owner's exact approval, then run
+> read-only signed-payload verification before any approved installation.
+> Record founder-assisted physical/live observations; do not infer them from
+> CI or reset saved data. Keep all inherited holds. No main merge, production
+> deployment, live accounts/mints, contracts/DNS/billing, held private-package
+> publication or irreversible database operation without separate authorization.
+
+## Preserved Batch D implementation handoff
+
 Updated: **28 November 2026 (Asia/Kolkata)**. **Batch D implementation, local
 and CI verification complete. All 12 final workflows passed. Stop after D.**
 Physical Android, live Para/free-network acceptance and production remain owner gates.
