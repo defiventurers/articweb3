@@ -53,6 +53,7 @@ let metricsSending=false;
 async function flushMetrics(){if(metricsSending||!current.session||!read('usage-sharing',false))return;metricsSending=true;const events=read('usage-queue',[]);try{if(events.length){await cloudRequest('/metrics',{method:'POST',data:{consent:true,events}});const sent=new Set(events.map(e=>e.id));write('usage-queue',read('usage-queue',[]).filter(e=>!sent.has(e.id)));}}finally{metricsSending=false;}}
 export function startCloud(){const changed=e=>{if(!applying&&current.session?.session&&PROGRESS_KEYS.includes(e.detail.key)){clearTimeout(timer);timer=setTimeout(()=>syncCloud().catch(()=>{}),3000);}};const online=()=>{syncCloud().catch(()=>{});flushMetrics().catch(()=>{});};window.addEventListener('arctic-storage',changed);window.addEventListener('online',online);const visible=()=>{if(document.visibilityState==='visible'&&current.session?.session)online();};document.addEventListener('visibilitychange',visible);if(current.session?.session)online();measure('app_open');return()=>{clearTimeout(timer);window.removeEventListener('arctic-storage',changed);window.removeEventListener('online',online);document.removeEventListener('visibilitychange',visible);};}
 
+function isFonsoAndroid(){try{return JSON.parse(window.Android?.getAppInfo?.()||'{}').packageName==='antarcticgaming.co.fonso';}catch{return false;}}
 function b64url(bytes){return btoa(String.fromCharCode(...bytes)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');}
 export async function startGoogleSignIn(){return startGameWallet('login');}
 export async function startParaSignIn(){return startGameWallet(current.session?.session?'link':'login');}
@@ -61,7 +62,7 @@ export async function startGameWallet(purpose='manage'){
  const verifier=b64url(crypto.getRandomValues(new Uint8Array(32))),challenge=b64url(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(verifier))));
  harborConnection.assertIntent(harborIntent);
  if(!write('auth-handoff',{verifier,at:Date.now()}))throw Error('This phone could not save sign-in. Free some storage and try again.');
- const value=await cloudRequest('/auth/para/start',{method:'POST',data:{challenge,purpose,platform:window.Android?'android':'web',returnPath:location.pathname.startsWith('/play/')?'/play/':'/arctic-play/app/'},auth:purpose!=='login',timeoutMs:20000});
+ const value=await cloudRequest('/auth/para/start',{method:'POST',data:{challenge,purpose,platform:window.Android?(isFonsoAndroid()?'android-fonso':'android'):'web',returnPath:location.pathname.startsWith('/play/')?'/play/':'/arctic-play/app/'},auth:purpose!=='login',timeoutMs:20000});
  const u=new URL(value.url);if(u.origin!=='https://articweb3.onrender.com'||u.pathname!=='/arctic-play/wallet/'||!/^[A-Za-z0-9_-]{43}$/.test(u.searchParams.get('attempt')||''))throw Error('Sign-in could not be opened.');
  if(window.Android){if(typeof window.Android.openAuth!=='function')throw Error('Sign-in is unavailable in this installation. Reopen the app and try again.');if(!window.Android.openAuth(value.url))throw Error('The app could not open sign-in. Try again or use a recovery code.');}else location.assign(value.url);
 }

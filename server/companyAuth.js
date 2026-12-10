@@ -1,3 +1,4 @@
+const {authPlatform,androidAuthReturn}=require('./androidAuthReturn');
 // Verified Google OIDC and email codes. Provider credentials remain on the server.
 const {randomBytes,randomUUID,randomInt,createHash,createPublicKey,verify,timingSafeEqual,scrypt:derive}=require('node:crypto');
 const digest=x=>createHash('sha256').update(String(x)).digest('hex'),random=()=>randomBytes(32).toString('base64url');
@@ -80,7 +81,7 @@ function createCompanyAuth({googleClientId=process.env.AK_GOOGLE_CLIENT_ID,googl
   if(path==='/auth/google/start'&&method==='POST'){
    if(!google||!store.configured)throw error('Google sign-in is awaiting service setup.',503);
    const b=await body(req);if(!validSecret(b.challenge))throw error('Start sign-in again.');
-   const state=random(),nonce=random(),verifier=random();await store.transact('oauth-attempt',digest(state),()=>({nonce,verifier,challenge:b.challenge,platform:b.platform==='android'?'android':b.platform==='website'?'website':'web',expires:now()+600000}));
+   const state=random(),nonce=random(),verifier=random();await store.transact('oauth-attempt',digest(state),()=>({nonce,verifier,challenge:b.challenge,platform:authPlatform(b.platform),expires:now()+600000}));
    const u=new URL('https://accounts.google.com/o/oauth2/v2/auth');u.search=new URLSearchParams({client_id:googleClientId,redirect_uri:redirectUri,response_type:'code',scope:'openid email profile',state,nonce,code_challenge:createHash('sha256').update(verifier).digest('base64url'),code_challenge_method:'S256',prompt:'select_account'});return {url:u.href};
   }
   if(path==='/auth/google/callback'&&method==='GET'){
@@ -88,7 +89,7 @@ function createCompanyAuth({googleClientId=process.env.AK_GOOGLE_CLIENT_ID,googl
    let attempt;await store.transact('oauth-attempt',digest(state),v=>{if(!v||v.expires<=now()||v.used)throw error('Start Google sign-in again.',401);attempt={...v};return {...v,used:true};});
    const r=await fetcher('https://oauth2.googleapis.com/token',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({code,client_id:googleClientId,client_secret:googleClientSecret,redirect_uri:redirectUri,grant_type:'authorization_code',code_verifier:attempt.verifier}),signal:AbortSignal.timeout(12000)});if(!r.ok)throw error('Google sign-in failed. Please try again.',401);const tokens=await r.json(),claims=await googleClaims(tokens.id_token,attempt.nonce,now,error),ticket=random();
    await store.transact('auth-ticket',digest(ticket),()=>({provider:'google',key:claims.sub,email:emailOf(claims.email),displayName:claims.name,challenge:attempt.challenge,expires:now()+120000}));
-   return {redirect:attempt.platform==='android'?'arcticplay://auth?ticket='+ticket:attempt.platform==='website'?websiteReturn.href+'?auth_ticket='+ticket:'/arctic-play/app/?auth_ticket='+ticket};
+   return {redirect:androidAuthReturn(attempt.platform,ticket)||(attempt.platform==='website'?websiteReturn.href+'?auth_ticket='+ticket:'/arctic-play/app/?auth_ticket='+ticket)};
   }
   if(path==='/auth/exchange'&&method==='POST'){
    const b=await body(req);if(!validSecret(b.ticket)||!validSecret(b.verifier))throw error('Start sign-in again.',401);let ticket;

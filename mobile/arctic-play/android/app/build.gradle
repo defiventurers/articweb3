@@ -1,9 +1,16 @@
 plugins { id 'com.android.application' }
-def releaseConfig = new groovy.json.JsonSlurper().parse(file('../../release-config.json'))
+// Historical direct-APK default stays unchanged. FONSO is opt-in and uses staged retained assets.
+def migration = project.hasProperty('fonsoMigration')
+def releaseConfig = new groovy.json.JsonSlurper().parse(file(migration ? '../../release-config.fonso.json' : '../../release-config.json'))
+if (migration && !project.hasProperty('fonsoAssets')) throw new GradleException('Provide independently verified FONSO assets; use scripts/build-fonso-package.py for the guarded review build.')
 android {
     namespace 'xyz.arcticdominion.play'
     compileSdk 36
-    defaultConfig { applicationId 'xyz.arcticdominion.play'; minSdk 24; targetSdk 36; versionCode releaseConfig.versionCode; versionName releaseConfig.versionName }
+    if (migration) {
+        sourceSets.main.manifest.srcFile 'src/fonso/AndroidManifest.xml'
+        sourceSets.main.assets.srcDirs = [file(project.property('fonsoAssets'))]
+    }
+    defaultConfig { applicationId releaseConfig.packageName; minSdk 24; targetSdk 36; versionCode releaseConfig.versionCode; versionName releaseConfig.versionName }
     compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
     buildTypes { release { minifyEnabled false } }
 }
