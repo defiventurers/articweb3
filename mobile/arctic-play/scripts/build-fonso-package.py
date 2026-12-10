@@ -37,10 +37,20 @@ def verify_manifest(root):
     activity=app.find('activity')
     require(activity.get(NS+'name')==C['namespace']+'.MainActivity','Native activity namespace differs')
     require([(x.get(NS+'scheme'),x.get(NS+'host')) for x in activity.findall('intent-filter/data') if x.get(NS+'host')=='auth']==[(C['packageName'],'auth')],'Authentication callback collision')
+def verify_badging(badging):
+    require(re.findall(r"^package: name='([^']+)' versionCode='([^']+)' versionName='([^']+)'",badging,re.M)==[(C['packageName'],str(C['versionCode']),C['versionName'])],'APK identity mismatch')
+    # Official aapt2 outputs differ in the minimum SDK field name across versions.
+    # Check the complete, unique values rather than substring matches.
+    require(re.findall(r"^(?:minSdkVersion|sdkVersion):'(\d+)'$",badging,re.M)==[str(C['minSdk'])],'APK minimum SDK mismatch')
+    require(re.findall(r"^targetSdkVersion:'(\d+)'$",badging,re.M)==[str(C['targetSdk'])],'APK target SDK mismatch')
+    require(re.findall(r"^application-label:'([^']*)'$",badging,re.M)==[C['appName']],'APK application label mismatch')
 def verify_apk(apk,tools,expected):
     badging=run(tools/'aapt2','dump','badging',apk)
-    require(re.findall(r"^package: name='([^']+)' versionCode='([^']+)' versionName='([^']+)'",badging,re.M)==[(C['packageName'],str(C['versionCode']),C['versionName'])],'APK identity mismatch')
-    require("targetSdkVersion:'36'" in badging and "sdkVersion:'24'" in badging and "application-label:'FONSO'" in badging,'APK SDK or label mismatch')
+    try:
+        verify_badging(badging)
+    except ValueError:
+        print(badging,flush=True)
+        raise
     tree=run(tools/'aapt2','dump','xmltree','--file','AndroidManifest.xml',apk)
     for value in (C['packageName']+'.apk',C['packageName']+'.postcards',C['namespace']+'.MainActivity'):
         require(value in tree,'APK manifest missing '+value)

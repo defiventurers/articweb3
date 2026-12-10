@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: '22'
-      - name: Resolve patched ws from official npm registry only
+      - name: Verify committed patched dependency and immutable lock
         working-directory: server
         run: |
           set -euo pipefail
@@ -41,7 +41,7 @@ jobs:
           console.log('FONSO_RESOLVED_WS='+JSON.stringify(ws));
           console.log('FONSO_ROOT_LOCK='+JSON.stringify(next.packages['']));
           JS
-          git diff -- package.json package-lock.json
+          git diff --exit-code -- package.json package-lock.json
           npm ci --ignore-scripts --no-audit --no-fund
           npm ls ws --all
           npm audit --omit=dev --audit-level=high
