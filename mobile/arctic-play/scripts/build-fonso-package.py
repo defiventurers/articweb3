@@ -14,9 +14,17 @@ NS='{http://schemas.android.com/apk/res/android}'
 CERT='20d0b3350e4ce0db32b5df678dbaea4967de560ac4da59db0a57154213c7ec37'
 BUNDLETOOL_SHA='a099cfa1543f55593bc2ed16a70a7c67fe54b1747bb7301f37fdfd6d91028e29'
 
-def digest(p): return hashlib.file_digest(p.open('rb'),'sha256').hexdigest()
+def digest(p):
+    with p.open('rb') as stream:
+        return hashlib.file_digest(stream,'sha256').hexdigest()
 def require(ok,message): ASSETS.require(ok,message)
-def run(*args): return subprocess.check_output([str(x) for x in args],stderr=subprocess.STDOUT,text=True)
+def run(*args):
+    try:
+        return subprocess.check_output([str(x) for x in args],stderr=subprocess.STDOUT,text=True)
+    except subprocess.CalledProcessError as error:
+        # Every command in this unsigned-only builder uses public tools and inputs.
+        print(error.output, flush=True)
+        raise
 def verify_manifest(root):
     require(root.attrib['package']==C['packageName'],'Manifest package mismatch')
     require(root.get(NS+'versionName')==C['versionName'] and int(root.get(NS+'versionCode'))==C['versionCode'],'Version mismatch')

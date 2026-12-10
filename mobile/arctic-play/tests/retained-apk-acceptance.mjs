@@ -6,6 +6,9 @@ import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import {createHash,webcrypto} from 'node:crypto';
 import {createRequire} from 'node:module';
+import {spawnSync} from 'node:child_process';
+import os from 'node:os';
+import {fileURLToPath} from 'node:url';
 import {verifiedAccount} from './account-fixture.mjs';
 
 const require=createRequire(new URL('../build-deps/package.json',import.meta.url));
@@ -20,6 +23,22 @@ const versions={
  '982f167b4e4bcd9be7a11366d0ed36893dc9adcfc7595437ab49337e12b12d3e':'5.11.1',
  '7e2e25a06577262bd2cfba8ff753a0e1608f3df6037aa6bcda2afbb74bd0081f':'5.11.2',
 };
+const migrationReference=process.argv[3]&&path.resolve(process.argv[3]);
+const migration=!!migrationReference;
+if(migration){
+ const folder=fs.mkdtempSync(path.join(os.tmpdir(),'fonso-runtime-reference-')),out=path.join(folder,'staged');
+ try{
+  const script=fileURLToPath(new URL('../scripts/prepare-fonso-assets.py',import.meta.url));
+  const run=spawnSync('python3',[script,'--source',migrationReference,'--output',out],{encoding:'utf8'});
+  assert.equal(run.status,0,run.stderr||run.error?.message);
+  const report=JSON.parse(run.stdout),actual={};
+  function walk(dir){for(const item of fs.readdirSync(dir,{withFileTypes:true})){const f=path.join(dir,item.name);assert.ok(!item.isSymbolicLink(),'Symlink rejected');if(item.isDirectory())walk(f);else if(item.isFile())actual[path.relative(assets,f).split(path.sep).join('/')]=sha(fs.readFileSync(f));}}
+  walk(assets);
+  assert.deepEqual(actual,report.sha256ByAsset,'Migrated APK assets must equal the independently staged exact fixture');
+  assert.equal(actual['app.js'],appHash);
+  versions[appHash]='5.12.0';
+ }finally{fs.rmSync(folder,{recursive:true,force:true});}
+}
 assert.ok(versions[appHash],'This harness requires an exact pinned app.js; unknown inputs are rejected.');
 const unsignedPreparation=versions[appHash]==='5.11.2';
 if(unsignedPreparation){
@@ -68,7 +87,7 @@ function open({stored={},signedIn=true,unavailable=false}={}){
    w.XMLHttpRequest=class{open(){throw Error('External XHR is prohibited in retained APK fixtures.');}};
    w.HTMLElement.prototype.scrollIntoView=function(){};
    w.HTMLElement.prototype.scrollTo=function(){};
-   w.Android={appReady(){},setDarkTheme(){},openAuth(url){authOpens.push(url);return true;}};
+   w.Android={appReady(){},setDarkTheme(){},...(migration?{getAppInfo:()=>JSON.stringify({packageName:'antarcticgaming.co.fonso',versionName:'5.12.0',versionCode:120})}:{}),openAuth(url){if(migration){const u=new URL(url);assert.equal(u.searchParams.get('client'),'fonso');assert.equal(u.searchParams.get('provider'),'para');}authOpens.push(url);return true;}};
    w.Image=class{
     constructor(){this.complete=true;this.naturalWidth=1200;this.naturalHeight=800;}
     set src(value){this._src=value;queueMicrotask(()=>this.onload?.());}
@@ -92,9 +111,9 @@ function open({stored={},signedIn=true,unavailable=false}={}){
     if(endpoint==='/auth/para/config')return ok({enabled:true,environment:'BETA',chain:{id:46630,name:'Robinhood Chain Testnet'}});
     if(endpoint==='/auth/providers')return ok({paraWallet:true,google:false,email:false,recovery:true});
     if(endpoint==='/auth/para/start'){
-     const body=JSON.parse(options.body);assert.equal(body.platform,'android');assert.equal(body.purpose,'login');
+     const body=JSON.parse(options.body);assert.equal(body.platform,migration?'android-fonso':'android');assert.equal(body.purpose,'login');
      assert.match(body.challenge,/^[\w-]{43}$/);
-     return ok({url:'https://articweb3.onrender.com/arctic-play/wallet/?attempt='+'a'.repeat(43)});
+     return ok({url:'https://articweb3.onrender.com/arctic-play/wallet/?attempt='+'a'.repeat(43)+(migration?'&provider=para&client=fonso':'')});
     }
     if(endpoint==='/auth/exchange'){
      exchanges++;const body=JSON.parse(options.body);
@@ -214,5 +233,5 @@ try{
  assert.ok(held.requests.some(request=>request.endpoint==='/capabilities'));
  checks.push('Unavailable account service cannot expose Home or open an authentication browser.');
  for(const h of [restored,login,held])assert.deepEqual(h.errors,[]);
- console.log(JSON.stringify({version:versions[appHash],inputProfile:unsignedPreparation?'unsigned-corrective-preparation':'original-retained-apk',appSha256:appHash,workerSha256:Object.fromEntries(Object.entries(workerSources).map(([name,value])=>[name,sha(value)])),passed:checks.length,checks,pinnedRuntimeJavaScript:true,actualAPKJavaScript:!unsignedPreparation,actualAPKWorkers:true,imagesDecoded:false,nativeAndroidExecuted:false,physicalDevice:false,livePara:false,network:'fixtures only; WebSocket and XMLHttpRequest disabled'},null,2));
+ console.log(JSON.stringify({version:versions[appHash],inputProfile:migration?'fonso-package-migration-fixture':unsignedPreparation?'unsigned-corrective-preparation':'original-retained-apk',appSha256:appHash,workerSha256:Object.fromEntries(Object.entries(workerSources).map(([name,value])=>[name,sha(value)])),passed:checks.length,checks,pinnedRuntimeJavaScript:true,actualAPKJavaScript:!unsignedPreparation&&!migration,actualAPKWorkers:true,imagesDecoded:false,nativeAndroidExecuted:false,physicalDevice:false,livePara:false,network:'fixtures only; WebSocket and XMLHttpRequest disabled'},null,2));
 }finally{for(const h of [first,restored,login,held])h?.dom.window.close();}
