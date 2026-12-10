@@ -34,6 +34,8 @@ import org.json.JSONObject;
 public final class MainActivity extends Activity {
     private static final String HOST = "appassets.androidplatform.net";
     private static final String HOME = "https://" + HOST + "/assets/index.html";
+    private static final String FONSO_PACKAGE = "antarcticgaming.co.fonso";
+    private boolean isFonso() { return FONSO_PACKAGE.equals(getPackageName()); }
     private WebView web;
     private FrameLayout root;
     private boolean ready;
@@ -88,6 +90,12 @@ public final class MainActivity extends Activity {
         web.setWebViewClient(new WebViewClient() {
             @Override public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
                 Uri uri = request.getUrl();
+                // The original direct-APK feed must never offer an update to the new package.
+                if (isFonso() && "https".equals(uri.getScheme()) && "raw.githubusercontent.com".equals(uri.getHost())
+                        && uri.getPath() != null && uri.getPath().startsWith("/defiventurers/articweb3/arctic-play-releases/releases/")) {
+                    return new WebResourceResponse("text/plain", "UTF-8", 410, "Play-managed updates",
+                            Collections.emptyMap(), new ByteArrayInputStream(new byte[0]));
+                }
                 if (!"https".equals(uri.getScheme()) || !HOST.equals(uri.getHost())) return null;
                 String path = uri.getPath();
                 if (path == null || !path.startsWith("/assets/") || path.contains("..") || path.indexOf('\0') >= 0) return blocked();
@@ -103,7 +111,7 @@ public final class MainActivity extends Activity {
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
                 Uri uri = request.getUrl();
                 if ("https".equals(uri.getScheme()) && HOST.equals(uri.getHost()) && uri.getPath() != null && uri.getPath().startsWith("/assets/")) return false;
-                if ("arcticplay".equals(uri.getScheme()) || "antarctickingdoms".equals(uri.getScheme())) { receiveRoom(uri); return true; }
+                if ("arcticplay".equals(uri.getScheme()) || "antarctickingdoms".equals(uri.getScheme()) || FONSO_PACKAGE.equals(uri.getScheme())) { receiveRoom(uri); return true; }
                 if ("https".equals(uri.getScheme()) || "http".equals(uri.getScheme())) {
                     try { startActivity(new Intent(Intent.ACTION_VIEW, uri)); } catch (Exception ignored) { }
                 }
@@ -119,7 +127,7 @@ public final class MainActivity extends Activity {
     private WebResourceResponse blocked() { return new WebResourceResponse("text/plain", "UTF-8", new ByteArrayInputStream("Not available".getBytes())); }
     @Override protected void onNewIntent(Intent intent) { super.onNewIntent(intent); setIntent(intent); receiveRoom(intent.getData()); }
     private void receiveRoom(Uri uri) {
-        if(uri!=null&&"arcticplay".equals(uri.getScheme())&&"auth".equals(uri.getHost())){String ticket=uri.getQueryParameter("ticket");if(ticket!=null&&ticket.matches("[A-Za-z0-9_-]{43}")){pendingAuth=ticket;deliverRoom();}return;}
+        if(uri!=null&&(isFonso()?FONSO_PACKAGE:"arcticplay").equals(uri.getScheme())&&"auth".equals(uri.getHost())){String ticket=uri.getQueryParameter("ticket");if(ticket!=null&&ticket.matches("[A-Za-z0-9_-]{43}")){pendingAuth=ticket;deliverRoom();}return;}
         if(uri!=null&&("arcticplay".equals(uri.getScheme())||"antarctickingdoms".equals(uri.getScheme()))&&"camp".equals(uri.getHost())&&"restore".equals(uri.getLastPathSegment())){pendingCamp=true;deliverRoom();return;}
         if(uri!=null&&("arcticplay".equals(uri.getScheme())||"antarctickingdoms".equals(uri.getScheme()))&&"challenge".equals(uri.getHost())){String value=uri.getLastPathSegment();if(value!=null&&value.matches("[A-Za-z0-9_-]{24}")){pendingChallenge=value;deliverRoom();}return;}
         if (uri == null || !("arcticplay".equals(uri.getScheme()) || "antarctickingdoms".equals(uri.getScheme())) || !"room".equals(uri.getHost())) return;
@@ -163,6 +171,7 @@ public final class MainActivity extends Activity {
         @JavascriptInterface public String newUuid(){return java.util.UUID.randomUUID().toString();}
         @JavascriptInterface public void openBoardEditor(){runOnUiThread(()->{try{startActivity(new Intent(Intent.ACTION_VIEW,Uri.parse("https://arcticdominion.xyz/assets/heritage-arcade/sanyou-piece-placement.html")).addCategory(Intent.CATEGORY_BROWSABLE));}catch(Exception e){Toast.makeText(MainActivity.this,"A browser is needed to open the board editor.",Toast.LENGTH_LONG).show();}});}
         @JavascriptInterface public boolean openCheckout(String url){
+            if(isFonso())return false; // Play/payment policy acceptance is a separate gate.
             if(url==null||!url.matches("https://(rzp[.]io|rzp[.]co|pages[.]razorpay[.]com)/[A-Za-z0-9_/?=&%-]+"))return false;
             try{if("com.android.vending".equals(getPackageManager().getInstallerPackageName(getPackageName())))return false;}catch(Exception ignored){}
             runOnUiThread(()->{try{startActivity(new Intent(Intent.ACTION_VIEW,Uri.parse(url)).addCategory(Intent.CATEGORY_BROWSABLE));}catch(Exception e){Toast.makeText(MainActivity.this,"A browser is needed to open checkout.",Toast.LENGTH_LONG).show();}});return true;
@@ -170,6 +179,10 @@ public final class MainActivity extends Activity {
         @JavascriptInterface public String getInstallationId(){android.content.SharedPreferences prefs=getSharedPreferences("ak-install-v1",MODE_PRIVATE);String id=prefs.getString("id",null);if(id==null){id=java.util.UUID.randomUUID().toString();prefs.edit().putString("id",id).commit();}return id;}
         @JavascriptInterface public boolean openAuth(String url){
             if(!AuthBrowserUrl.allowed(url))return false;
+            Uri target=Uri.parse(url);
+            // An older server ignores android-fonso. Do not open its legacy callback.
+            if(isFonso() && (!"articweb3.onrender.com".equals(target.getHost()) || !"fonso".equals(target.getQueryParameter("client"))))return false;
+            if(!isFonso() && target.getQueryParameter("client")!=null)return false;
             final Intent tab=AuthTabIntent.create(MainActivity.this,url);
             if(tab==null)return false;
             runOnUiThread(()->{try{authInProgress=true;startActivity(tab);}catch(Exception e){authInProgress=false;web.evaluateJavascript("window.dispatchEvent(new CustomEvent('arctic-auth-error',{detail:{message:'Sign-in could not open. Try again or use recovery.'}}))",null);}});
@@ -184,6 +197,7 @@ public final class MainActivity extends Activity {
             } catch (Exception error) { return "{}"; }
         }
         @JavascriptInterface public boolean downloadUpdate(String url) {
+            if(isFonso())return false;
             if (url == null || !url.matches("https://raw[.]githubusercontent[.]com/defiventurers/articweb3/arctic-play-releases/releases/ArcticPlay-v[0-9]+[.][0-9]+[.][0-9]+[.]apk")) return false;
             runOnUiThread(() -> {
                 try { startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url)).addCategory(Intent.CATEGORY_BROWSABLE)); }
@@ -213,12 +227,14 @@ public final class MainActivity extends Activity {
                 File directory=new File(getCacheDir(),"postcards");if(!directory.isDirectory()&&!directory.mkdirs())return false;
                 File[] old=directory.listFiles();if(old!=null&&old.length>20){java.util.Arrays.sort(old,(a,b)->Long.compare(a.lastModified(),b.lastModified()));for(int i=0;i<old.length-20;i++)if(old[i].getName().matches("postcard-[0-9]+\\.png"))old[i].delete();}
                 File file=new File(directory,"postcard-"+String.valueOf(System.nanoTime()).replace("-","")+".png");try(FileOutputStream stream=new FileOutputStream(file)){stream.write(bytes);}
-                final Uri uri=Uri.parse("content://xyz.arcticdominion.play.postcards/"+file.getName());
+                final Uri uri=Uri.parse("content://"+getPackageName()+".postcards/"+file.getName());
                 runOnUiThread(()->{Intent send=new Intent(Intent.ACTION_SEND).setType("image/png").putExtra(Intent.EXTRA_STREAM,uri).putExtra(Intent.EXTRA_TEXT,text);send.setClipData(ClipData.newRawUri("Antarctic Kingdoms postcard",uri));send.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);try{startActivity(Intent.createChooser(send,"Share your penguin postcard"));}catch(Exception error){Toast.makeText(MainActivity.this,"No sharing app is available.",Toast.LENGTH_SHORT).show();}});return true;
             }catch(Exception error){return false;}
         }
         @JavascriptInterface public void shareApp() { runOnUiThread(() -> {
-            Uri uri = Uri.parse("content://xyz.arcticdominion.play.apk/AntarcticKingdoms.apk");
+            // A Play App Bundle may install split APKs; sharing base.apk is not a valid installer.
+            if(isFonso()){Toast.makeText(MainActivity.this,"Share a game invitation instead. FONSO distribution requires release approval.",Toast.LENGTH_LONG).show();return;}
+            Uri uri = Uri.parse("content://"+getPackageName()+".apk/AntarcticKingdoms.apk");
             Intent send = new Intent(Intent.ACTION_SEND).setType("application/vnd.android.package-archive").putExtra(Intent.EXTRA_STREAM, uri).putExtra(Intent.EXTRA_TEXT, "Install Antarctic Kingdoms, then join my private game room.");
             send.setClipData(ClipData.newRawUri("Antarctic Kingdoms APK", uri));send.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
             try { startActivity(Intent.createChooser(send, "Share Antarctic Kingdoms APK")); } catch (Exception error) { Toast.makeText(MainActivity.this, "No app can share this APK. Share the downloaded installation file instead.", Toast.LENGTH_LONG).show(); }

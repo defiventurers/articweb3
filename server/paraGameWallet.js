@@ -1,3 +1,4 @@
+const {FONSO_PLATFORM,authPlatform,androidAuthReturn}=require('./androidAuthReturn');
 // Para attestations are verified on the server. Only PKCE tickets return to Android.
 const {randomBytes,createHash,createPublicKey,verify}=require('node:crypto');
 const {getAddress,verifyMessage}=require('ethers');
@@ -42,8 +43,8 @@ function createParaGameWallet({enabled=process.env.AK_PARA_ENABLED!=='false',api
    const actor=purpose!=='login'?await authenticated(req,(a,c)=>({accountId:a.id,sessionHash:hash(c.key)})):{};
    const allowedWebOrigin=['https://antarcticgaming.co','https://www.antarcticgaming.co','https://arcticdominion.xyz','https://www.arcticdominion.xyz'].includes(req.headers.origin)?req.headers.origin:null;
    const browserReturn=allowedWebOrigin&&['/play/','/early/'].includes(b.returnPath)?allowedWebOrigin+b.returnPath:req.headers.origin==='https://articweb3.onrender.com'&&b.returnPath==='/arctic-play/passport-check/'?'https://articweb3.onrender.com/arctic-play/passport-check/':null;
-   const attempt=secret(),expires=now()+600000;await store.transact('para-wallet-attempt',hash(attempt),()=>({challenge:b.challenge,platform:['android','website'].includes(b.platform)?b.platform:'web',browserReturn,purpose,...actor,...(earlyEnrollment?{earlyEnrollment}:{}),expires}));
-   return {url:'https://articweb3.onrender.com/arctic-play/wallet/?attempt='+attempt+'&provider=para'};
+   const attempt=secret(),expires=now()+600000;await store.transact('para-wallet-attempt',hash(attempt),()=>({challenge:b.challenge,platform:authPlatform(b.platform),browserReturn,purpose,...actor,...(earlyEnrollment?{earlyEnrollment}:{}),expires}));
+   return {url:'https://articweb3.onrender.com/arctic-play/wallet/?attempt='+attempt+'&provider=para'+(b.platform===FONSO_PLATFORM?'&client=fonso':'')};
   }
   if(path==='/auth/para/attempt'&&method==='POST'){
    const b=await body(req);if(!ready||!valid(b.attempt))throw error('Open sign-in from the app again.',401);const a=await store.get('para-wallet-attempt',hash(b.attempt));if(!a||a.used||a.expires<=now())throw error('This sign-in expired. Start again in the app.',401);
@@ -62,7 +63,7 @@ function createParaGameWallet({enabled=process.env.AK_PARA_ENABLED!=='false',api
    const wallet={provider:'para',address:v.address,identity:v.key,walletId:v.walletId,network:environment,chainId};
    if(a.purpose==='manage')return {managed:true,wallet,collectibles:ctx.walletInventory?await ctx.walletInventory(a.accountId):[]};
    const ticket=secret();await store.transact('auth-ticket',hash(ticket),()=>({provider:'para-wallet',key:v.key,email:v.email,displayName:v.name,wallet,challenge:a.challenge,...(a.earlyEnrollment?{earlyEnrollment:a.earlyEnrollment}:{}),...(a.accountId?{accountId:a.accountId,linkSessionHash:a.sessionHash}:{}),expires:now()+120000}));
-   return {returnTo:a.platform==='android'?'arcticplay://auth?ticket='+ticket:a.platform==='website'?web.href+'?auth_ticket='+ticket:(a.browserReturn||'/arctic-play/app/')+'?auth_ticket='+ticket};
+   return {returnTo:androidAuthReturn(a.platform,ticket)||(a.platform==='website'?web.href+'?auth_ticket='+ticket:(a.browserReturn||'/arctic-play/app/')+'?auth_ticket='+ticket)};
   }
  }
  return {route,config,claimsOf};

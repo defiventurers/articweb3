@@ -1,0 +1,15 @@
+{
+  "packageName": "antarcticgaming.co.fonso",
+  "namespace": "xyz.arcticdominion.play",
+  "appName": "FONSO",
+  "publisher": "Antarctic Gaming Co.",
+  "versionName": "5.12.0",
+  "versionCode": 120,
+  "minSdk": 24,
+  "targetSdk": 36,
+  "distribution": "google-play-review",
+  "retainedAssetTreeSha256": "7c9e0d7c2ec2747fcca3478b148248f7ac7067290ae3118ea19e2fae911917af",
+  "retainedUnsignedApkSha256": "3e6b91ed9fd5f7626770d2fd331a99d60b67bd8d46f3a2aed62c71f727c95a33",
+  "retainedVersion": "5.11.2",
+  "releaseStatus": "unsigned-provisional-review-only"
+}

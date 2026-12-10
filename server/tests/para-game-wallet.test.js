@@ -15,7 +15,7 @@ function token(extra={},data={},header={}){const h=Buffer.from(JSON.stringify({a
 async function setup(t,options={}){const dir=await fs.mkdtemp(path.join(os.tmpdir(),'para-wallet-')),store=createCompanyStore({file:path.join(dir,'state.json'),development:true}),service=createCompanyService({store,now:options.serviceNow||Date.now,passportOptions:{store:{configured:true,get:async()=>null,close:async()=>{}}},authOptions:{walletOptions:{enabled:false},paraOptions:{enabled:true,apiKey:'beta_qa-key',audience:'qa-app-key',fetcher:async url=>{assert.equal(url,'https://api.beta.getpara.com/.well-known/jwks.json');return {ok:true,json:async()=>({keys:[jwk]})};},...options}}}),server=http.createServer(service.handleHttp);await new Promise(r=>server.listen(0,'127.0.0.1',r));
 const call=async(p,data,bearer,origin)=>{const r=await fetch('http://127.0.0.1:'+server.address().port+'/arctic-play/v3'+p,{method:data?'POST':'GET',headers:{'Content-Type':'application/json',...(bearer?{Authorization:'Bearer '+bearer}:{}),...(origin?{Origin:origin}:{})},body:data?JSON.stringify(data):undefined});return {status:r.status,...await r.json()};};
 t.after(async()=>{await new Promise(r=>server.close(r));await service.close();await fs.rm(dir,{recursive:true,force:true});});
-const begin=async(purpose='login',bearer)=>{const verifier=randomBytes(32).toString('base64url'),challenge=createHash('sha256').update(verifier).digest('base64url'),s=await call('/auth/para/start',{purpose,challenge,platform:'android'},bearer);assert.equal(s.status,200);const attempt=new URL(s.url).searchParams.get('attempt'),c=await call('/auth/para/attempt',{attempt});assert.equal(c.loginMethods,'dashboard');assert.equal(c.chain.id,46630);return {attempt,verifier,message:c.message,signature:await wallet.signMessage(c.message)};};
+const begin=async(purpose='login',bearer,platform='android')=>{const verifier=randomBytes(32).toString('base64url'),challenge=createHash('sha256').update(verifier).digest('base64url'),s=await call('/auth/para/start',{purpose,challenge,platform},bearer);assert.equal(s.status,200);assert.equal(new URL(s.url).searchParams.get('client'),platform==='android-fonso'?'fonso':null);const attempt=new URL(s.url).searchParams.get('attempt'),c=await call('/auth/para/attempt',{attempt});assert.equal(c.loginMethods,'dashboard');assert.equal(c.chain.id,46630);return {attempt,verifier,message:c.message,signature:await wallet.signMessage(c.message)};};
 const complete=(b,idToken=token(),address=wallet.address,signature=b.signature)=>call('/auth/para/complete',{attempt:b.attempt,idToken,address,signature});
 const exchange=(r,b)=>call('/auth/exchange',{ticket:new URL(r.returnTo).searchParams.get('ticket'),verifier:b.verifier});
 const login=async(idToken)=>{const b=await begin(),r=await complete(b,idToken);assert.equal(r.status,200);return exchange(r,b);};return {call,store,begin,complete,exchange,login};}
@@ -124,4 +124,21 @@ test('v5.10.2 Android readiness, sign-in, access and progress work during the re
  }
  assert.equal((await f.call('/logout',{},a.session)).status,200);
  assert.equal((await f.call('/play-access',{installation},a.session)).status,401);
+});
+
+test('FONSO and legacy Para callbacks are distinct but recover one account and wallet',async t=>{
+ const f=await setup(t),old=await f.begin(),oldReply=await f.complete(old),account=await f.exchange(oldReply,old);
+ assert.match(oldReply.returnTo,/^arcticplay:\/\/auth\?ticket=/);
+ await f.store.transact('account',account.accountId,v=>({...v,progress:{migrationKeep:true}}));
+ const next=await f.begin('login',undefined,'android-fonso'),reply=await f.complete(next);
+ assert.match(reply.returnTo,/^antarcticgaming\.co\.fonso:\/\/auth\?ticket=/);
+ const ticket=new URL(reply.returnTo).searchParams.get('ticket');
+ assert.equal((await f.call('/auth/exchange',{ticket,verifier:old.verifier})).status,401);
+ const restored=await f.exchange(reply,next);
+ assert.equal(restored.accountId,account.accountId);assert.equal(restored.wallet.address,account.wallet.address);
+ assert.deepEqual((await f.store.get('account',account.accountId)).progress,{migrationKeep:true});
+ assert.equal((await f.exchange(reply,next)).status,401);
+ const {isAllowedWalletReturn:allowed}=await import('../wallet-build/auth-return.mjs');
+ assert.equal(allowed(reply.returnTo,'https://articweb3.onrender.com'),true);
+ for(const url of ['antarcticgaming.co.fonso://other?ticket=qa','antarcticgaming.co.fonso://auth/unexpected?ticket=qa','antarcticgaming.co.fonso://user@auth?ticket=qa','antarcticgaming.co.fonso://auth#ticket=qa'])assert.equal(allowed(url,'https://articweb3.onrender.com'),false,url);
 });
