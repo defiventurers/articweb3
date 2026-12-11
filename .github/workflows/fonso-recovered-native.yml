@@ -1,0 +1,38 @@
+name: FONSO recovered-runtime native component preparation
+on:
+  push:
+    branches: ['codex/fonso-final-recovered-runtime']
+    paths:
+      - 'mobile/arctic-play/android/**'
+      - 'mobile/arctic-play/scripts/build-fonso-native-components.py'
+      - '.github/workflows/fonso-recovered-native.yml'
+permissions:
+  contents: read
+jobs:
+  native-components:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Prepare official Android SDK 36 and pinned bundletool
+        run: |
+          set -euo pipefail
+          sdk="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          if [ ! -f "$sdk/platforms/android-36/android.jar" ] || [ ! -x "$sdk/build-tools/36.0.0/aapt2" ]; then
+            yes | sdkmanager --licenses >/dev/null || true
+            sdkmanager --install 'platforms;android-36' 'build-tools;36.0.0'
+          fi
+          echo "ANDROID_HOME=$sdk" >> "$GITHUB_ENV"
+          curl --fail --location --silent --show-error https://github.com/google/bundletool/releases/download/1.18.3/bundletool-all-1.18.3.jar -o "$RUNNER_TEMP/bundletool.jar"
+          echo "a099cfa1543f55593bc2ed16a70a7c67fe54b1747bb7301f37fdfd6d91028e29  $RUNNER_TEMP/bundletool.jar" | sha256sum -c -
+      - name: Compile native shell components only; do not read or upload private APKs or web payloads
+        run: |
+          python3 mobile/arctic-play/scripts/build-fonso-native-components.py --sdk "$ANDROID_HOME" --jdk "$JAVA_HOME" --bundletool "$RUNNER_TEMP/bundletool.jar" --output "$RUNNER_TEMP/fonso-native-components" --commit "$GITHUB_SHA"
+      - name: Upload non-installable native build components (no APK, AAB, credentials or recovered assets)
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: fonso-native-components-${{ github.sha }}
+          path: ${{ runner.temp }}/fonso-native-components/
+          retention-days: 1
+          if-no-files-found: error
+          compression-level: 0
