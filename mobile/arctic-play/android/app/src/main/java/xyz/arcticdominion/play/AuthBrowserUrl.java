@@ -22,11 +22,11 @@ public final class AuthBrowserUrl {
                 String[] pair = part.split("=", 2);
                 if (pair.length != 2) return false;
                 String key = URLDecoder.decode(pair[0], "UTF-8"), val = URLDecoder.decode(pair[1], "UTF-8");
-                if (!("attempt".equals(key) || "provider".equals(key)) || params.containsKey(key)) return false;
+                if (!("attempt".equals(key) || "provider".equals(key) || "client".equals(key)) || params.containsKey(key)) return false;
                 params.put(key, val);
             }
             String attempt = params.get("attempt");
-            return attempt != null && attempt.matches("[A-Za-z0-9_-]{43}") && (!params.containsKey("provider") || "para".equals(params.get("provider")));
+            return attempt != null && attempt.matches("[A-Za-z0-9_-]{43}") && (!params.containsKey("provider") || "para".equals(params.get("provider"))) && (!params.containsKey("client") || ("fonso".equals(params.get("client")) && "para".equals(params.get("provider"))));
         } catch (Exception ignored) { return false; }
     }
 }

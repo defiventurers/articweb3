@@ -1,0 +1,101 @@
+name: FONSO isolated release gates
+on:
+  push:
+    branches: ['codex/fonso-release-gate-20261211']
+permissions:
+  contents: read
+concurrency:
+  group: fonso-release-gates-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  dependency-resolution:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - name: Verify committed patched dependency and immutable lock
+        working-directory: server
+        run: |
+          set -euo pipefail
+          npm view ws@8.23.2 version dist.integrity dist.tarball --json --registry=https://registry.npmjs.org
+          cp package-lock.json "$RUNNER_TEMP/old-server-lock.json"
+          node - <<'JS'
+          const fs=require('node:fs'),p=JSON.parse(fs.readFileSync('package.json'));
+          p.dependencies.ws='8.23.2';
+          p.overrides={...p.overrides,ws:'$ws'};
+          fs.writeFileSync('package.json',JSON.stringify(p,null,2)+'\n');
+          JS
+          npm install --package-lock-only --ignore-scripts --no-audit --no-fund --registry=https://registry.npmjs.org
+          node - <<'JS'
+          const assert=require('node:assert/strict'),fs=require('node:fs');
+          const old=JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP+'/old-server-lock.json'));
+          const next=JSON.parse(fs.readFileSync('package-lock.json'));
+          const nonWs=entries=>Object.fromEntries(Object.entries(entries).filter(([k])=>k&&!/(^|\/)node_modules\/ws$/.test(k)));
+          assert.deepEqual(nonWs(next.packages),nonWs(old.packages),'Unrelated dependency change');
+          const ws=Object.fromEntries(Object.entries(next.packages).filter(([k])=>/(^|\/)node_modules\/ws$/.test(k)));
+          assert.ok(Object.keys(ws).length);
+          for(const item of Object.values(ws)){assert.equal(item.version,'8.23.2');assert.equal(item.resolved,'https://registry.npmjs.org/ws/-/ws-8.23.2.tgz');assert.match(item.integrity,/^sha512-/);}
+          console.log('FONSO_RESOLVED_WS='+JSON.stringify(ws));
+          console.log('FONSO_ROOT_LOCK='+JSON.stringify(next.packages['']));
+          JS
+          git diff --exit-code -- package.json package-lock.json
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm ls ws --all
+          npm audit --omit=dev --audit-level=high
+      - name: Check unchanged rule authority and run security and account tests on resolved tree
+        run: |
+          npm ci --prefix shared/fair-play --ignore-scripts --no-audit --no-fund
+          node shared/fair-play/check-rules-integrity.mjs
+          node --test server/tests/security-hardening.test.js server/tests/para-game-wallet.test.js server/tests/google-game-wallet.test.js server/tests/room-store-ordering.test.js
+  android-migration:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.22.3'
+      - name: Run migration and legacy package regression tests
+        run: |
+          python3 -m unittest discover -s mobile/arctic-play/tests -p 'test_fonso_migration.py' -v
+          python3 -O -m unittest discover -s mobile/arctic-play/tests -p 'test_fonso_migration.py' -v
+          python3 -m unittest discover -s mobile/arctic-play/tests -p 'test_apk_layout.py'
+          python3 -m unittest discover -s mobile/arctic-play/tests -p 'test_retained_apks.py'
+          python3 -m unittest discover -s mobile/arctic-play/tests -p 'test_storybook_release.py'
+      - name: Install fixture runtime test dependencies and reconstruct approved assets
+        run: |
+          npm ci --prefix mobile/arctic-play/build-deps --ignore-scripts --no-audit --no-fund
+          python3 mobile/arctic-play/tests/storybook-release-fixture.py --output "$RUNNER_TEMP/fonso-retained-fixture"
+          python3 mobile/arctic-play/scripts/prepare-fonso-assets.py --source "$RUNNER_TEMP/fonso-retained-fixture/after" --output "$RUNNER_TEMP/fonso-staged" > "$RUNNER_TEMP/fonso-staged-evidence.json"
+          node mobile/arctic-play/tests/retained-apk-acceptance.mjs "$RUNNER_TEMP/fonso-staged" "$RUNNER_TEMP/fonso-retained-fixture/after"
+      - name: Provision official Android SDK and verify bundletool
+        run: |
+          set -euo pipefail
+          sdk="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          if [ ! -f "$sdk/platforms/android-36/android.jar" ] || [ ! -x "$sdk/build-tools/36.0.0/aapt2" ]; then
+            command -v sdkmanager
+            yes | sdkmanager --licenses >/dev/null || true
+            sdkmanager --install 'platforms;android-36' 'build-tools;36.0.0'
+          fi
+          test -x "$JAVA_HOME/bin/javac"
+          echo "ANDROID_HOME=$sdk" >> "$GITHUB_ENV"
+          curl --fail --location --silent --show-error https://github.com/google/bundletool/releases/download/1.18.3/bundletool-all-1.18.3.jar -o "$RUNNER_TEMP/bundletool.jar"
+          echo "a099cfa1543f55593bc2ed16a70a7c67fe54b1747bb7301f37fdfd6d91028e29  $RUNNER_TEMP/bundletool.jar" | sha256sum -c -
+      - name: Build unsigned provisional APK and AAB; independently inspect both manifests
+        run: |
+          python3 mobile/arctic-play/scripts/build-fonso-package.py --retained-assets "$RUNNER_TEMP/fonso-retained-fixture/after" --sdk "$ANDROID_HOME" --jdk "$JAVA_HOME" --bundletool "$RUNNER_TEMP/bundletool.jar" --output "$RUNNER_TEMP/fonso-review"
+          python3 - <<'PY'
+          import os, pathlib, zipfile
+          root=pathlib.Path(os.environ['RUNNER_TEMP'])
+          with zipfile.ZipFile(root/'fonso-review/FONSO-v5.12.0-unsigned.apk') as apk:
+              for entry in apk.infolist():
+                  if entry.filename.startswith('assets/') and not entry.is_dir():
+                      apk.extract(entry,root/'fonso-actual')
+          PY
+          node mobile/arctic-play/tests/retained-apk-acceptance.mjs "$RUNNER_TEMP/fonso-actual/assets" "$RUNNER_TEMP/fonso-retained-fixture/after"
+      - name: Remove held binary outputs; no publication or signing
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/fonso-review" "$RUNNER_TEMP/fonso-actual" "$RUNNER_TEMP/fonso-staged" "$RUNNER_TEMP/fonso-retained-fixture"

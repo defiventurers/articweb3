@@ -1,0 +1,829 @@
+{
+  "observedAt": "2026-11-30T02:43:14Z",
+  "reviewedMain": "f696f57637ec8a1433bcaeafcd0ebc494fcba96b",
+  "resumedHead": "507e7df3e36246bb447a60f3c8ae8f4065a9dfa4",
+  "implementationCommit": "a183eb12fc1966ecc89c170715734741eb9559c9",
+  "implementationTree": "41d133edec301a88b113623655dd74366405568b",
+  "ci": {
+    "observedAt": "2026-11-30T02:43:14Z",
+    "candidate": "a183eb12fc1966ecc89c170715734741eb9559c9",
+    "candidateTree": "41d133edec301a88b113623655dd74366405568b",
+    "status": "completed-success",
+    "workflowCount": 12,
+    "runs": [
+      {
+        "id": 46341532139,
+        "name": "Prize Policy Evidence Test",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/defiventurers/articweb3/actions/runs/46341532139"
+      },
+      {
+        "id": 46341532177,
+        "name": "Launch source and proof checks",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/defiventurers/articweb3/actions/runs/46341532177"
+      },
+      {
+        "id": 46341532336,
+        "name": "Launch And Runtime Evidence Test",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/defiventurers/articweb3/actions/runs/46341532336"
+      },
+      {
+        "id": 46341532311,
+        "name": "Security regression checks",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/defiventurers/articweb3/actions/runs/46341532311"
+      },
+      {
+        "id": 46341532254,
+        "name": "FONSO security and rules authority",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/defiventurers/articweb3/actions/runs/46341532254"
+      },
+      {
+        "id": 46341532115,
+        "name": "FONSO runtime compatibility and recovery",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/defiventurers/articweb3/actions/runs/46341532115"
+      },
+      {
+        "id": 46341532201,
+        "name": "Shanshui Xiangqi",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/defiventurers/articweb3/actions/runs/46341532201"
+      },
+      {
+        "id": 46341532127,
+        "name": "FONSO collectible and signup recovery",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/defiventurers/articweb3/actions/runs/46341532127"
+      },
+      {
+        "id": 46341532178,
+        "name": "Heritage Games Server",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/defiventurers/articweb3/actions/runs/46341532178"
+      },
+      {
+        "id": 46341532281,
+        "name": "Sanguo Qi",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/defiventurers/articweb3/actions/runs/46341532281"
+      },
+      {
+        "id": 46341532138,
+        "name": "Retained APK Games visual review",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/defiventurers/articweb3/actions/runs/46341532138"
+      },
+      {
+        "id": 46341532307,
+        "name": "FONSO retained APK and free multiplayer acceptance",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/defiventurers/articweb3/actions/runs/46341532307"
+      }
+    ],
+    "jobs": [
+      {
+        "id": 141594102907,
+        "name": "free-multiplayer (24.22.3)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 141594103234,
+        "name": "free-multiplayer (20.20.2)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 141594103254,
+        "name": "retained-android-runtime",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "browserArtifact": {
+      "id": 15341754566,
+      "name": "release-preparation-browser-evidence",
+      "bytes": 15305988,
+      "sha256": "4f566c7261991a119cf24d45cea34addff35105c3cb8d27ae0e62447e768842f",
+      "downloadedAndSha256Verified": true,
+      "zipCrcVerified": true,
+      "pngCount": 54
+    },
+    "multiplayer": [
+      {
+        "node": "20.20.2",
+        "jobId": 141594103234,
+        "passed": 20,
+        "failed": 0,
+        "skipped": 0
+      },
+      {
+        "node": "24.22.3",
+        "jobId": 141594102907,
+        "passed": 20,
+        "failed": 0,
+        "skipped": 0
+      }
+    ],
+    "credentialScan": {
+      "fullCheckoutTextFiles": 1780,
+      "findings": 0
+    },
+    "currentPullRequestsBeforeDocumentationHandoff": [
+      {
+        "number": 125,
+        "state": "open",
+        "draft": true,
+        "merged": false,
+        "head": "a183eb12fc1966ecc89c170715734741eb9559c9",
+        "base": "codex/fonso-stabilization-batch-c",
+        "baseSha": "75328370f0703ab7907dda9dc833f8aab93c21f9",
+        "url": "https://github.com/defiventurers/articweb3/pull/125"
+      },
+      {
+        "number": 124,
+        "state": "open",
+        "draft": true,
+        "merged": false,
+        "head": "75328370f0703ab7907dda9dc833f8aab93c21f9",
+        "base": "codex/fonso-stabilization-batch-b",
+        "baseSha": "30ab0a5d346bb6087da13ea0322e08c8b24a1a80",
+        "url": "https://github.com/defiventurers/articweb3/pull/124"
+      },
+      {
+        "number": 123,
+        "state": "open",
+        "draft": true,
+        "merged": false,
+        "head": "30ab0a5d346bb6087da13ea0322e08c8b24a1a80",
+        "base": "codex/fonso-stabilization-batch-a",
+        "baseSha": "148e319c129d91421c21466c8567ddcc10ec145e",
+        "url": "https://github.com/defiventurers/articweb3/pull/123"
+      },
+      {
+        "number": 122,
+        "state": "closed",
+        "draft": false,
+        "merged": true,
+        "head": "6c71981b08c6036a844fa67ed7381f70964a031b",
+        "base": "codex/fonso-stabilization-batch-a",
+        "baseSha": "19ceaa6c2d66ce726f9050ef1c674c3d06553e19",
+        "url": "https://github.com/defiventurers/articweb3/pull/122"
+      },
+      {
+        "number": 121,
+        "state": "open",
+        "draft": true,
+        "merged": false,
+        "head": "148e319c129d91421c21466c8567ddcc10ec145e",
+        "base": "main",
+        "baseSha": "f696f57637ec8a1433bcaeafcd0ebc494fcba96b",
+        "url": "https://github.com/defiventurers/articweb3/pull/121"
+      }
+    ]
+  },
+  "schema": 1,
+  "scope": "guarded-unsigned-release-preparation-and-owner-acceptance",
+  "previousExecutableCandidate": "acb88254cb83b6655de8e1e975b3ed75d5c64df5",
+  "previousExecutableWorkflowsReverified": 12,
+  "statuses": {
+    "unsignedPreparation": "FIXED AND TESTED LOCALLY",
+    "signedCorrection": "OWNER ACTION REQUIRED",
+    "physicalAndroid": "OWNER ACTION REQUIRED",
+    "liveParaAndFreeMatch": "OWNER ACTION REQUIRED",
+    "production": "PRODUCTION VERIFICATION PENDING",
+    "proposedReleaseBrowser": "FIXED AND VERIFIED IN TEST ENVIRONMENT"
+  },
+  "binaryPreparation": {
+    "schema": 1,
+    "kind": "unsigned-guarded-release-preparation",
+    "observedAt": "2026-11-30T02:28:31.715647+00:00",
+    "releaseIdentity": "proposed-owner-signing-and-acceptance-required",
+    "candidate": {
+      "package": "xyz.arcticdominion.play",
+      "versionName": "5.11.2",
+      "versionCode": 112,
+      "minSdk": 24,
+      "targetSdk": 35,
+      "permissions": [
+        "android.permission.INTERNET"
+      ],
+      "sha256": "3e6b91ed9fd5f7626770d2fd331a99d60b67bd8d46f3a2aed62c71f727c95a33",
+      "bytes": 52158071,
+      "zipEntries": 444,
+      "layout": {
+        "resourcesCompression": "stored",
+        "resourcesOffset": 565228,
+        "resourcesAligned": true,
+        "zipIntegrity": "passed"
+      },
+      "zipalignVerified": true,
+      "comparisonToOriginalReview": {
+        "payloadEntries": 444,
+        "changedEntries": [
+          "AndroidManifest.xml",
+          "assets/app-version.json",
+          "assets/app.css",
+          "assets/app.js",
+          "assets/game-assets-sw.js",
+          "assets/game-assets.json"
+        ],
+        "unchangedEntries": 438,
+        "identicalArtworkEntries": 416,
+        "exactGuardedReproduction": true,
+        "protectedEntrySha256": {
+          "resources.arsc": "b4fb5348dba2e23ade6d28894d5c5ede22d83e7c85eb5da6509a7d1d5bafbd36",
+          "assets/bot.js": "d59a9487d7e41b4d3b7bd53c28fdbf844d3518fe91af140638c6ba404482336d",
+          "assets/co-tu-lenh-bot.js": "d8e4b288fc0fc66cb4832ad376489c039f625a3f834e53cada11da71b83baccc",
+          "assets/fair-worker.js": "207b1f4776f67b4eae1b9bacecc0d71a19687399274a6e44bede88071d2a619e",
+          "assets/index.html": "60cd5d4f3d26b157cfee95b94a840401f550ba618e6c91295996d0b606289962",
+          "assets/learn.js": "2da2a951aab162694bfb173f2d4c8cc9469d6f941b5194f96673a93d6407f65f",
+          "assets/shanshui-bot.js": "994891da67d3801fe1b7451c557923c1ded11eb5a40b28cf5bba2863d014dd8f",
+          "assets/startup.js": "a1d187c953f6c1689d66d01c3d390c60242af4354a37875f87b2010c888d5fa6",
+          "assets/verifier.js": "d0b2aba3bc94d694a65838708d1cc6435c6e62504844dfe10027df519d96c506",
+          "classes.dex": "40d2d507903e1bd0328bf010d2d289dc50c2d3eff07c7a5d563e3183e10fe54d"
+        },
+        "changedEntrySha256": {
+          "AndroidManifest.xml": {
+            "baseline": "44728c19433bac88190d839851cc8270ccace524116f7888fdcccf878c4f3cb4",
+            "review": "edf4ed5e7f1102496bda439aa1e908167a098da6bbe5bfc3b708b746b5428e30"
+          },
+          "assets/app-version.json": {
+            "baseline": "7c8f0bd4768cbd9a83dd3c64ba2e42df355e9a9a7bdc7c1df8816087e6b42069",
+            "review": "dbded495d4de38f21973791ea87e418871bcabbb386d318ae745b3d79c12e272"
+          },
+          "assets/app.css": {
+            "baseline": "b50756be7173df93e6d51c058375d7fa29660bafba51666f796b7d05c3a1022f",
+            "review": "19b95ee469b9bc1a1239e4c36336b381d5b5d5d2c1a48e2f0a85f2c2f8a7c078"
+          },
+          "assets/app.js": {
+            "baseline": "982f167b4e4bcd9be7a11366d0ed36893dc9adcfc7595437ab49337e12b12d3e",
+            "review": "7e2e25a06577262bd2cfba8ff753a0e1608f3df6037aa6bcda2afbb74bd0081f"
+          },
+          "assets/game-assets-sw.js": {
+            "baseline": "bcfd3424aaa241eea33416c12a72aa9a4e6e4e281583db3471df7aa6024ef270",
+            "review": "f047dc596aa5e892a7ce31733a2b4ce23b545ba2daf1d844e35c2d21d611836d"
+          },
+          "assets/game-assets.json": {
+            "baseline": "98e121be44918636aeab6df9a74c363073656ac86ce54f8702cb633be0d324f8",
+            "review": "9a6a7d6921ebabfef67b2bf05414f62328853fdbd5c2be43fe14f8176350f45b"
+          }
+        }
+      },
+      "filename": "AntarcticKingdoms-v5.11.2-unsigned.apk",
+      "signed": false,
+      "signatureMetadataAbsent": true
+    },
+    "retainedInputs": {
+      "schema": 1,
+      "observedAt": "2026-11-30T02:28:29.825071+00:00",
+      "artifacts": {
+        "5.10.2": {
+          "package": "xyz.arcticdominion.play",
+          "versionName": "5.10.2",
+          "versionCode": 106,
+          "minSdk": 24,
+          "targetSdk": 35,
+          "permissions": [
+            "android.permission.INTERNET"
+          ],
+          "certificateSha256": "20d0b3350e4ce0db32b5df678dbaea4967de560ac4da59db0a57154213c7ec37",
+          "signerCount": 1,
+          "schemes": {
+            "v2": true,
+            "v3": true
+          },
+          "sha256": "275cf9bf69aadfa4f4d844ff412e0885d8a5a656539f4bb583af27bfc95e8ecd",
+          "bytes": 52201720,
+          "zipEntries": 447,
+          "layout": {
+            "resourcesCompression": "stored",
+            "resourcesOffset": 565236,
+            "resourcesAligned": true,
+            "zipIntegrity": "passed"
+          },
+          "zipalignVerified": true
+        },
+        "5.11.1": {
+          "package": "xyz.arcticdominion.play",
+          "versionName": "5.11.1",
+          "versionCode": 111,
+          "minSdk": 24,
+          "targetSdk": 35,
+          "permissions": [
+            "android.permission.INTERNET"
+          ],
+          "certificateSha256": "20d0b3350e4ce0db32b5df678dbaea4967de560ac4da59db0a57154213c7ec37",
+          "signerCount": 1,
+          "schemes": {
+            "v2": true,
+            "v3": true
+          },
+          "sha256": "91fbc8cd0578462511356888e8fab5e6008f9008e555571dbf93473783488f3e",
+          "bytes": 52201720,
+          "zipEntries": 447,
+          "layout": {
+            "resourcesCompression": "stored",
+            "resourcesOffset": 565236,
+            "resourcesAligned": true,
+            "zipIntegrity": "passed"
+          },
+          "zipalignVerified": true
+        }
+      },
+      "comparison": {
+        "payloadEntries": 444,
+        "changedEntries": [
+          "AndroidManifest.xml",
+          "assets/app-version.json",
+          "assets/app.css",
+          "assets/app.js",
+          "assets/game-assets-sw.js",
+          "assets/game-assets.json"
+        ],
+        "unchangedEntries": 438,
+        "identicalArtworkEntries": 416,
+        "exactGuardedReproduction": true,
+        "protectedEntrySha256": {
+          "resources.arsc": "b4fb5348dba2e23ade6d28894d5c5ede22d83e7c85eb5da6509a7d1d5bafbd36",
+          "assets/bot.js": "d59a9487d7e41b4d3b7bd53c28fdbf844d3518fe91af140638c6ba404482336d",
+          "assets/co-tu-lenh-bot.js": "d8e4b288fc0fc66cb4832ad376489c039f625a3f834e53cada11da71b83baccc",
+          "assets/fair-worker.js": "207b1f4776f67b4eae1b9bacecc0d71a19687399274a6e44bede88071d2a619e",
+          "assets/index.html": "60cd5d4f3d26b157cfee95b94a840401f550ba618e6c91295996d0b606289962",
+          "assets/learn.js": "2da2a951aab162694bfb173f2d4c8cc9469d6f941b5194f96673a93d6407f65f",
+          "assets/shanshui-bot.js": "994891da67d3801fe1b7451c557923c1ded11eb5a40b28cf5bba2863d014dd8f",
+          "assets/startup.js": "a1d187c953f6c1689d66d01c3d390c60242af4354a37875f87b2010c888d5fa6",
+          "assets/verifier.js": "d0b2aba3bc94d694a65838708d1cc6435c6e62504844dfe10027df519d96c506",
+          "classes.dex": "40d2d507903e1bd0328bf010d2d289dc50c2d3eff07c7a5d563e3183e10fe54d"
+        },
+        "changedEntrySha256": {
+          "AndroidManifest.xml": {
+            "baseline": "f0b9236758fb7944bc102940356e45235b5ad611935230ae7a06e4bd1671701d",
+            "review": "44728c19433bac88190d839851cc8270ccace524116f7888fdcccf878c4f3cb4"
+          },
+          "assets/app-version.json": {
+            "baseline": "22e3d5abbf1f98b41063ec41a9ddc7804287b5eaccea9590372ecfe3c6582b43",
+            "review": "7c8f0bd4768cbd9a83dd3c64ba2e42df355e9a9a7bdc7c1df8816087e6b42069"
+          },
+          "assets/app.css": {
+            "baseline": "4f41a6b510577553e89c9ae8e951b389dd61e9c2ee020fcf93120ca88a5251ff",
+            "review": "b50756be7173df93e6d51c058375d7fa29660bafba51666f796b7d05c3a1022f"
+          },
+          "assets/app.js": {
+            "baseline": "d54a6d6e9d10fccf9b15736d80c2950c4174e75cd8722595ee2b186f94eea826",
+            "review": "982f167b4e4bcd9be7a11366d0ed36893dc9adcfc7595437ab49337e12b12d3e"
+          },
+          "assets/game-assets-sw.js": {
+            "baseline": "fb7685da18c1ea6840acd6f610fcb2648e205042331824614f5a20e0c0cfab43",
+            "review": "bcfd3424aaa241eea33416c12a72aa9a4e6e4e281583db3471df7aa6024ef270"
+          },
+          "assets/game-assets.json": {
+            "baseline": "71a1380fc63d171798e813b1957c50099583d298df3173ff219f9c409b4841f9",
+            "review": "98e121be44918636aeab6df9a74c363073656ac86ce54f8702cb633be0d324f8"
+          }
+        }
+      },
+      "inputApksUnchanged": true,
+      "guardedPatchSourceSha256": {
+        "mobile/arctic-play/scripts/patch-storybook-v5102.mjs": "e3f01d02b118506c5b89a5dae53fe74d63c1aa050d10f8ed116354e5fd01a178",
+        "mobile/arctic-play/src/storybookGames.js": "82846da8926dd8bf92a3094d7d9a80f8248ba73472ddfb3d837c62a99f323d65",
+        "mobile/arctic-play/src/storybook-games.css": "44326cc69c408be3459493cebc1dd197be24c9c70d61890fc0bf377a4672e83f"
+      },
+      "apkBuiltSignedOrInstalled": false,
+      "emulatorTested": false,
+      "physicalDeviceAccepted": false,
+      "realParaSignInTested": false,
+      "originalBaselineSigningCheckout": "unresolved"
+    },
+    "sourceSha256": {
+      "mobile/arctic-play/scripts/prepare-storybook-release.py": "d920e93f43ff19c40e78f538628afd21d2a031ec939b84b327dbc1f6dbe37705",
+      "mobile/arctic-play/src/storybook-accessibility-review.css": "0c8406b13feb9afbfba5855aaf8cca185a7d11b0ef44adb0c5871e5ffb87f0a9",
+      "mobile/arctic-play/scripts/verify-retained-apks.py": "265e5d712810a0bef1c36250f72c711378fff635df128f82018dfb76892cacab",
+      "mobile/arctic-play/scripts/apk_layout.py": "313e33c1c3646a80be1f352503b79ca34eae09b50b5a6f8d77b143f83dcde914"
+    },
+    "originalApksUnchanged": true,
+    "apkSigned": false,
+    "apkInstalled": false,
+    "physicalDeviceAccepted": false,
+    "realParaSignInTested": false,
+    "productionDeployed": false,
+    "liveAccountsOrMintsCreated": false,
+    "requiredSignerCertificateSha256": "20d0b3350e4ce0db32b5df678dbaea4967de560ac4da59db0a57154213c7ec37"
+  },
+  "repeatAndSignedRejection": {
+    "independentUnsignedBuildsMatch": true,
+    "sha256": "3e6b91ed9fd5f7626770d2fd331a99d60b67bd8d46f3a2aed62c71f727c95a33",
+    "unsignedRejectedBySignedVerifier": true,
+    "rejectionExit": 1
+  },
+  "runtimeTests": {
+    "comparedAssetCount": 428,
+    "fixtureMatchesActualApk": true,
+    "retainedScenarios": [
+      {
+        "input": "baseline",
+        "passedScenarioGroups": 6,
+        "version": "5.10.2",
+        "inputProfile": "original-retained-apk",
+        "physicalDevice": false,
+        "livePara": false
+      },
+      {
+        "input": "original-review",
+        "passedScenarioGroups": 6,
+        "version": "5.11.1",
+        "inputProfile": "original-retained-apk",
+        "physicalDevice": false,
+        "livePara": false
+      },
+      {
+        "input": "candidate",
+        "passedScenarioGroups": 6,
+        "version": "5.11.2",
+        "inputProfile": "unsigned-corrective-preparation",
+        "physicalDevice": false,
+        "livePara": false
+      }
+    ],
+    "storybookExit": 0
+  },
+  "publicFixture": {
+    "schema": 1,
+    "kind": "public-reconstructed-browser-fixture",
+    "releaseIdentity": "proposed-owner-signing-and-acceptance-required",
+    "version": "5.11.2",
+    "versionCode": 112,
+    "baselineSha256": "275cf9bf69aadfa4f4d844ff412e0885d8a5a656539f4bb583af27bfc95e8ecd",
+    "verifiedPublicParts": 7,
+    "assetTreeSha256": {
+      "before": "d1f045ab3635f3e3e104714b06fc9a4dc2ac84d1c18fbfce7febfb89186fd911",
+      "originalReview": "9a4a3d51b27d745ee71b81002c0cf4ad530003c1d99441615381dc678c11a043",
+      "after": "7c9e0d7c2ec2747fcca3478b148248f7ac7067290ae3118ea19e2fae911917af"
+    },
+    "assetCounts": {
+      "before": 428,
+      "after": 428
+    },
+    "candidateAppJsSha256": "7e2e25a06577262bd2cfba8ff753a0e1608f3df6037aa6bcda2afbb74bd0081f",
+    "candidateCssSha256": "19b95ee469b9bc1a1239e4c36336b381d5b5d5d2c1a48e2f0a85f2c2f8a7c078",
+    "comparisonToOriginalReview": {
+      "payloadEntries": 444,
+      "changedEntries": [
+        "AndroidManifest.xml",
+        "assets/app-version.json",
+        "assets/app.css",
+        "assets/app.js",
+        "assets/game-assets-sw.js",
+        "assets/game-assets.json"
+      ],
+      "unchangedEntries": 438,
+      "identicalArtworkEntries": 416,
+      "exactGuardedReproduction": true,
+      "protectedEntrySha256": {
+        "resources.arsc": "b4fb5348dba2e23ade6d28894d5c5ede22d83e7c85eb5da6509a7d1d5bafbd36",
+        "assets/bot.js": "d59a9487d7e41b4d3b7bd53c28fdbf844d3518fe91af140638c6ba404482336d",
+        "assets/co-tu-lenh-bot.js": "d8e4b288fc0fc66cb4832ad376489c039f625a3f834e53cada11da71b83baccc",
+        "assets/fair-worker.js": "207b1f4776f67b4eae1b9bacecc0d71a19687399274a6e44bede88071d2a619e",
+        "assets/index.html": "60cd5d4f3d26b157cfee95b94a840401f550ba618e6c91295996d0b606289962",
+        "assets/learn.js": "2da2a951aab162694bfb173f2d4c8cc9469d6f941b5194f96673a93d6407f65f",
+        "assets/shanshui-bot.js": "994891da67d3801fe1b7451c557923c1ded11eb5a40b28cf5bba2863d014dd8f",
+        "assets/startup.js": "a1d187c953f6c1689d66d01c3d390c60242af4354a37875f87b2010c888d5fa6",
+        "assets/verifier.js": "d0b2aba3bc94d694a65838708d1cc6435c6e62504844dfe10027df519d96c506",
+        "classes.dex": "40d2d507903e1bd0328bf010d2d289dc50c2d3eff07c7a5d563e3183e10fe54d"
+      },
+      "changedEntrySha256": {
+        "AndroidManifest.xml": {
+          "baseline": "44728c19433bac88190d839851cc8270ccace524116f7888fdcccf878c4f3cb4",
+          "review": "edf4ed5e7f1102496bda439aa1e908167a098da6bbe5bfc3b708b746b5428e30"
+        },
+        "assets/app-version.json": {
+          "baseline": "7c8f0bd4768cbd9a83dd3c64ba2e42df355e9a9a7bdc7c1df8816087e6b42069",
+          "review": "dbded495d4de38f21973791ea87e418871bcabbb386d318ae745b3d79c12e272"
+        },
+        "assets/app.css": {
+          "baseline": "b50756be7173df93e6d51c058375d7fa29660bafba51666f796b7d05c3a1022f",
+          "review": "19b95ee469b9bc1a1239e4c36336b381d5b5d5d2c1a48e2f0a85f2c2f8a7c078"
+        },
+        "assets/app.js": {
+          "baseline": "982f167b4e4bcd9be7a11366d0ed36893dc9adcfc7595437ab49337e12b12d3e",
+          "review": "7e2e25a06577262bd2cfba8ff753a0e1608f3df6037aa6bcda2afbb74bd0081f"
+        },
+        "assets/game-assets-sw.js": {
+          "baseline": "bcfd3424aaa241eea33416c12a72aa9a4e6e4e281583db3471df7aa6024ef270",
+          "review": "f047dc596aa5e892a7ce31733a2b4ce23b545ba2daf1d844e35c2d21d611836d"
+        },
+        "assets/game-assets.json": {
+          "baseline": "98e121be44918636aeab6df9a74c363073656ac86ce54f8702cb633be0d324f8",
+          "review": "9a6a7d6921ebabfef67b2bf05414f62328853fdbd5c2be43fe14f8176350f45b"
+        }
+      }
+    },
+    "privateSignedApkUsed": false,
+    "correctedApkProduced": false,
+    "apkSigned": false,
+    "apkInstalled": false,
+    "physicalDeviceAccepted": false,
+    "realParaSignInTested": false,
+    "productionDeployed": false,
+    "networkAccess": false
+  },
+  "localToolchain": {
+    "node": "24.22.3",
+    "python": "3.12.14",
+    "androidBuildTools": "35.0.0",
+    "officialArchiveBytes": 61958799,
+    "officialArchiveSha256": "bd3a4966912eb8b30ed0d00b0cda6b6543b949d5ffe00bea54c04c81e1561d88"
+  },
+  "tests": [
+    {
+      "command": "python3 -m unittest discover -s mobile/arctic-play/tests -p 'test_storybook_release.py'",
+      "passed": 20,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "command": "python3 -O -m unittest discover -s mobile/arctic-play/tests -p 'test_storybook_release.py'",
+      "passed": 20,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "command": "python3 -m unittest discover -s mobile/arctic-play/tests -p 'test_retained_apks.py'",
+      "passed": 11,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "command": "python3 -m unittest discover -s mobile/arctic-play/tests -p 'test_apk_layout.py'",
+      "passed": 5,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "command": "python3 -m unittest discover -s mobile/arctic-play/tests -p 'test_storybook_accessibility_review.py'",
+      "passed": 8,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "command": "prepare-storybook-release.py prepare (two fresh disjoint outputs)",
+      "result": "Both official SDK/payload validations passed; unsigned APK SHA-256 identical."
+    },
+    {
+      "command": "prepare-storybook-release.py verify-signed --signed <actual-unsigned-candidate>",
+      "result": "Rejected with exit1 by official SDK signature verification."
+    },
+    {
+      "command": "storybook-release-fixture.py --output <fresh-isolated-directory>",
+      "result": "428 reconstructed candidate assets equal actual unsigned APK assets; existing and checkout-overlapping output attempts rejected."
+    },
+    {
+      "command": "node scripts/security-scan.mjs",
+      "scannedTextFiles": 591,
+      "findings": 0,
+      "scope": "restored sparse checkout"
+    },
+    {
+      "command": "git diff --check",
+      "result": "passed"
+    }
+  ],
+  "performed": {
+    "productionDeployment": false,
+    "mainMerge": false,
+    "signing": false,
+    "installation": false,
+    "physicalDeviceAcceptance": false,
+    "liveAccount": false,
+    "mint": false,
+    "contractDnsBillingChange": false,
+    "productionDatabaseOperation": false,
+    "heldPrivatePackagePublication": false
+  },
+  "preserved": {
+    "originalApks": true,
+    "originalSignedBuilder": true,
+    "originalRetainedVerifier": true,
+    "originalPatch": true,
+    "approvedArtwork": true,
+    "existingPhoneAndSave": true,
+    "currentRulesAuthorityAndHistoricalHold": true,
+    "allABCDServerGuards": true
+  },
+  "ownerActions": [
+    "Approve exact unsigned digest and proposed5.11.2/code112 for original compatible signer; keep signing material private.",
+    "Verify the separately signed APK with verify-signed and record its new signed SHA-256.",
+    "Provide installed app version/device/Android/WebView and preserved game/mode/resume state; spare profile availability.",
+    "Approve exact signed artifact for save-preserving in-place upgrade, then record actual physical checklist observations.",
+    "Keep live Para/free multiplayer pending approved runtime/database/sender controls and explicit existing-account authorization."
+  ],
+  "limits": [
+    "Unsigned candidate is not a signed release or physical acceptance.",
+    "Old signed5.11.1 still contains recorded presentation defects.",
+    "No original signing checkout recovery; retained workers do not automatically include later source patches.",
+    "Native Android, TalkBack, safe areas, real Para, device performance/crash and live production free-match acceptance remain unperformed.",
+    "Inherited current-database binding, historical hold, pending-link/receipt/sender/funded and process-local persistence limits remain."
+  ],
+  "resumeTimePullRequests": [
+    {
+      "number": 125,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "head": "507e7df3e36246bb447a60f3c8ae8f4065a9dfa4",
+      "base": "codex/fonso-stabilization-batch-c",
+      "baseSha": "75328370f0703ab7907dda9dc833f8aab93c21f9",
+      "mergeCommit": null,
+      "url": "https://github.com/defiventurers/articweb3/pull/125"
+    },
+    {
+      "number": 124,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "head": "75328370f0703ab7907dda9dc833f8aab93c21f9",
+      "base": "codex/fonso-stabilization-batch-b",
+      "baseSha": "30ab0a5d346bb6087da13ea0322e08c8b24a1a80",
+      "mergeCommit": null,
+      "url": "https://github.com/defiventurers/articweb3/pull/124"
+    },
+    {
+      "number": 123,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "head": "30ab0a5d346bb6087da13ea0322e08c8b24a1a80",
+      "base": "codex/fonso-stabilization-batch-a",
+      "baseSha": "148e319c129d91421c21466c8567ddcc10ec145e",
+      "mergeCommit": null,
+      "url": "https://github.com/defiventurers/articweb3/pull/123"
+    },
+    {
+      "number": 122,
+      "state": "closed",
+      "draft": false,
+      "merged": true,
+      "head": "6c71981b08c6036a844fa67ed7381f70964a031b",
+      "base": "codex/fonso-stabilization-batch-a",
+      "baseSha": "19ceaa6c2d66ce726f9050ef1c674c3d06553e19",
+      "mergeCommit": "148e319c129d91421c21466c8567ddcc10ec145e",
+      "url": "https://github.com/defiventurers/articweb3/pull/122"
+    },
+    {
+      "number": 121,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "head": "148e319c129d91421c21466c8567ddcc10ec145e",
+      "base": "main",
+      "baseSha": "f696f57637ec8a1433bcaeafcd0ebc494fcba96b",
+      "mergeCommit": null,
+      "url": "https://github.com/defiventurers/articweb3/pull/121"
+    }
+  ],
+  "resumeTimePullRequestScope": "Provider snapshot before new preparation commit; current pre-handoff state is recorded separately.",
+  "existingSigningWorkflowReview": {
+    "scope": "read-only workflow files; no secret values accessed, no dispatch or modification",
+    "android-review-signed.yml": "Main-only; rebuilds tracked source with build-current.mjs --native and build-apk.py using SDK36; cannot sign the retained prepared payload as-is.",
+    "android-v5105-unsigned-transfer.yml": "Separate codex/v5105-signed-upgrade-candidate branch and5.10.5/code109 source rebuild; not the guarded112candidate.",
+    "ownerRoute": "After explicit exact-artifact approval, sign locally with original compatible keystore; run verify-signed before installation."
+  },
+  "renderedCandidate": {
+    "inputScope": "Public reconstruction of proposed112 assets; all428 files equal local unsigned APK. Private signed APK not uploaded.",
+    "browserVersion": "158.0.8127.36",
+    "resultFileSha256": "8c955c97b07a75d33acf88ada3a3df0870b9615d2e84e83691a9ccf7b78fab79",
+    "complete": true,
+    "errors": [],
+    "failure": null,
+    "checkGroups": 24,
+    "strictCheckGroups": 18,
+    "strictIssues": [],
+    "minimumAffectedControlContrast": 5.6883381905361174,
+    "homeComparisons": [
+      {
+        "size": [
+          360,
+          800
+        ],
+        "theme": "dark",
+        "homePreserved": true,
+        "maxChannelDelta": 0,
+        "changedChannels": 0,
+        "changedPixels": 0,
+        "outlierPixels": 0,
+        "changedBounds": null,
+        "peakHistogram": {},
+        "pixelLimit": 58
+      },
+      {
+        "size": [
+          360,
+          800
+        ],
+        "theme": "light",
+        "homePreserved": true,
+        "maxChannelDelta": 0,
+        "changedChannels": 0,
+        "changedPixels": 0,
+        "outlierPixels": 0,
+        "changedBounds": null,
+        "peakHistogram": {},
+        "pixelLimit": 58
+      },
+      {
+        "size": [
+          393,
+          852
+        ],
+        "theme": "dark",
+        "homePreserved": true,
+        "maxChannelDelta": 0,
+        "changedChannels": 0,
+        "changedPixels": 0,
+        "outlierPixels": 0,
+        "changedBounds": null,
+        "peakHistogram": {},
+        "pixelLimit": 67
+      },
+      {
+        "size": [
+          393,
+          852
+        ],
+        "theme": "light",
+        "homePreserved": true,
+        "maxChannelDelta": 0,
+        "changedChannels": 0,
+        "changedPixels": 0,
+        "outlierPixels": 0,
+        "changedBounds": null,
+        "peakHistogram": {},
+        "pixelLimit": 67
+      },
+      {
+        "size": [
+          393,
+          960
+        ],
+        "theme": "dark",
+        "homePreserved": true,
+        "maxChannelDelta": 0,
+        "changedChannels": 0,
+        "changedPixels": 0,
+        "outlierPixels": 0,
+        "changedBounds": null,
+        "peakHistogram": {},
+        "pixelLimit": 76
+      },
+      {
+        "size": [
+          393,
+          960
+        ],
+        "theme": "light",
+        "homePreserved": true,
+        "maxChannelDelta": 0,
+        "changedChannels": 0,
+        "changedPixels": 0,
+        "outlierPixels": 0,
+        "changedBounds": null,
+        "peakHistogram": {},
+        "pixelLimit": 76
+      }
+    ],
+    "originalThresholdsPreserved": true,
+    "realDevice": false,
+    "liveAuth": false,
+    "boundedRootTextPixels": 24,
+    "visualInspection": {
+      "files": [
+        "after-adventure-393x852-light.png",
+        "after-large-text-360x800-light.png",
+        "after-catalogue-393x852-light.png"
+      ],
+      "observation": "Readable light-theme controls; enlarged action labels and Crown copy contained in their separate panels. No full accessibility or native acceptance claim."
+    },
+    "fixtureAssetTreeSha256": {
+      "before": "d1f045ab3635f3e3e104714b06fc9a4dc2ac84d1c18fbfce7febfb89186fd911",
+      "originalReview": "9a4a3d51b27d745ee71b81002c0cf4ad530003c1d99441615381dc678c11a043",
+      "after": "7c9e0d7c2ec2747fcca3478b148248f7ac7067290ae3118ea19e2fae911917af"
+    }
+  },
+  "documentationHandoffScope": "Subsequent commit updates stabilization documentation only; executable candidate and CI identity remain a183eb12."
+}
