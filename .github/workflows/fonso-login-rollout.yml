@@ -30,6 +30,10 @@ jobs:
       - name: Verify actual startup and compiled wallet callback against the signed-client contract
         run: node --test server/tests/fonso-login-bootstrap.test.js
       - name: Preserve Para authorization, collectible recovery and security regressions
+        # These isolated fixtures test both hold states themselves. The new
+        # full-bootstrap FONSO test explicitly retains the registration hold.
+        env:
+          AK_LAUNCH_RESET_PAUSED: 'false'
         run: |
           node --test server/tests/para-game-wallet.test.js server/tests/google-game-wallet.test.js server/tests/security-hardening.test.js
           node shared/fair-play/check-rules-integrity.mjs
