@@ -1,0 +1,33 @@
+name: FONSO offline browser fixture support
+on:
+  push:
+    branches: ['codex/fonso-final-recovered-runtime']
+    paths:
+      - '.github/workflows/fonso-recovered-fixture-support.yml'
+permissions:
+  contents: read
+jobs:
+  fixture-support:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.22.3'
+      - name: Install locked public test dependencies only
+        run: |
+          npm ci --prefix mobile/arctic-play/build-deps --ignore-scripts --no-audit --no-fund
+          mkdir "$RUNNER_TEMP/fixture-support"
+          cp -a mobile/arctic-play/build-deps "$RUNNER_TEMP/fixture-support/build-deps"
+          mkdir "$RUNNER_TEMP/fixture-support/tests"
+          cp mobile/arctic-play/tests/retained-apk-acceptance.mjs mobile/arctic-play/tests/account-fixture.mjs "$RUNNER_TEMP/fixture-support/tests/"
+          tar -czf "$RUNNER_TEMP/fixture-support.tar.gz" -C "$RUNNER_TEMP/fixture-support" build-deps tests
+          sha256sum "$RUNNER_TEMP/fixture-support.tar.gz"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: fonso-public-fixture-support
+          path: ${{ runner.temp }}/fixture-support.tar.gz
+          retention-days: 1
+          if-no-files-found: error
+          compression-level: 0
