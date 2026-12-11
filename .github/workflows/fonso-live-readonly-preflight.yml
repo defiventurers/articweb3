@@ -1,0 +1,17 @@
+name: FONSO read-only live preflight
+on:
+  push:
+    branches: ['codex/fonso-login-live-readonly-preflight']
+permissions:
+  contents: read
+jobs:
+  observe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.22.3'
+      - name: Observe existing public runtime, auth configuration and sender state without modifying service
+        run: node scripts/fonso-readonly-live-preflight.mjs
