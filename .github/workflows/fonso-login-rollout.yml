@@ -1,0 +1,36 @@
+name: FONSO login compatibility rollout rehearsal
+on:
+  push:
+    branches: ['codex/fonso-login-compatibility-rollout']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      AK_PASSPORT_RUNTIME_ENABLED: 'false'
+      AK_VISA_DELIVERY_ENABLED: 'false'
+      AK_EARLY_AUTO_ENROLL_ENABLED: 'false'
+      AK_LAUNCH_RESET_PAUSED: 'true'
+      HIGH_STAKES_ENABLED: 'false'
+      LOCKED_MATCH_MODE: 'off'
+      AK_RH_EVENT_INDEX_ENABLED: 'false'
+      ETH_INDEXER_AUTO_RUN: 'false'
+      ETH_INDEXER_SCHEDULED_RUN: 'false'
+      ETH_INDEXER_HEARTBEAT: 'false'
+      DATABASE_URL: ''
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.22.3'
+      - name: Install locked runtime and run production postinstall build
+        run: npm ci --prefix server --no-audit --no-fund
+      - name: Verify actual startup and compiled wallet callback against the signed-client contract
+        run: node --test server/tests/fonso-login-bootstrap.test.js
+      - name: Preserve Para authorization, collectible recovery and security regressions
+        run: |
+          node --test server/tests/para-game-wallet.test.js server/tests/google-game-wallet.test.js server/tests/security-hardening.test.js
+          node shared/fair-play/check-rules-integrity.mjs
+          npm audit --prefix server --omit=dev --audit-level=high

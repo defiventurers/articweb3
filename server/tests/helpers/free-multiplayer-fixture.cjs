@@ -7,13 +7,17 @@ const path = require('node:path');
 const WebSocket = require('ws');
 const { localTestDatabaseUrl } = require('./local-test-database.cjs');
 
-async function startFreeBackend(t, { databaseUrl = '', companyFile = '', fairKey = null } = {}) {
+async function startFreeBackend(t, { databaseUrl = '', companyFile = '', fairKey = null, paraJwk = null, registrationPaused = false } = {}) {
   if (databaseUrl) localTestDatabaseUrl(databaseUrl);
   const reserved = createServer(); reserved.listen(0, '127.0.0.1'); await once(reserved, 'listening');
   const port = reserved.address().port; await new Promise(resolve => reserved.close(resolve));
   const boot = `
     require('dotenv').config = () => ({parsed:{}});
-    globalThis.fetch = async () => { throw Error('External network disabled in free multiplayer fixture.'); };
+    const paraJwk = process.env.FONSO_TEST_PARA_JWK ? JSON.parse(process.env.FONSO_TEST_PARA_JWK) : null;
+    globalThis.fetch = async url => {
+      if(paraJwk && String(url)==='https://api.beta.getpara.com/.well-known/jwks.json') return {ok:true,json:async()=>({keys:[paraJwk]})};
+      throw Error('External network disabled in free multiplayer fixture.');
+    };
     const http = require('node:http'), listen = http.Server.prototype.listen;
     http.Server.prototype.listen = function(port, callback) { return listen.call(this, port, '127.0.0.1', callback); };
     const tiers = require('./highStakesTiers'); tiers.refreshHighStakesTierSnapshot = async () => tiers.getHighStakesTierSnapshot();
@@ -35,7 +39,8 @@ async function startFreeBackend(t, { databaseUrl = '', companyFile = '', fairKey
       HIGH_STAKES_ENABLED: 'false', LOCKED_MATCH_MODE: 'off', LEGAL_PUBLIC_MAINNET_APPROVED: 'false', LOCKED_MATCH_INTERNAL_WALLETS: '',
       ETH_INDEXER_AUTO_RUN: 'false', ETH_INDEXER_SCHEDULED_RUN: 'false', ETH_INDEXER_HEARTBEAT: 'false',
       AK_PASSPORT_RUNTIME_ENABLED: 'false', AK_RH_EVENT_INDEX_ENABLED: 'false', AK_VISA_DELIVERY_ENABLED: 'false',
-      AK_EARLY_AUTO_ENROLL_ENABLED: 'false', AK_LAUNCH_RESET_PAUSED: 'false', AK_RAZORPAY_ENABLED: 'false',
+      AK_EARLY_AUTO_ENROLL_ENABLED: 'false', AK_LAUNCH_RESET_PAUSED: String(registrationPaused), AK_RAZORPAY_ENABLED: 'false',
+      ...(paraJwk ? {AK_PARA_ENABLED:'true',AK_PARA_API_KEY:'beta_qa-key',AK_PARA_APP_KEY_ID:'qa-app-key',AK_PARA_ENVIRONMENT:'BETA',AK_PARA_CHAIN_ID:'46630',FONSO_TEST_PARA_JWK:JSON.stringify(paraJwk)} : {}),
       AK_FAIR_ANCHOR_ENABLED: 'false', AK_FAIR_MAINNET_ENABLED: 'false', AK_FAIR_RELAYER_KEY: '', AK_FAIR_REGISTRY_ADDRESS: '',
       WS_AUTH_LIMIT: '100', WS_ACTION_LIMIT: '1000', WS_ROOM_CREATE_LIMIT: '100',
       FONSO_MULTIPLAYER_COMPANY_FILE: companyFile,
