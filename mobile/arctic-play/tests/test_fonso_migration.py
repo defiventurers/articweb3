@@ -1,9 +1,12 @@
-import importlib.util, json, tempfile, unittest
+import importlib.util, json, sys, tempfile, unittest
 from pathlib import Path
 import xml.etree.ElementTree as ET
 MOBILE=Path(__file__).resolve().parents[1]
 spec=importlib.util.spec_from_file_location('migration_assets',MOBILE/'scripts/prepare-fonso-assets.py')
 assets=importlib.util.module_from_spec(spec);spec.loader.exec_module(assets)
+sys.path.insert(0,str(MOBILE/'scripts'))
+bspec=importlib.util.spec_from_file_location('migration_builder',MOBILE/'scripts/build-fonso-package.py')
+builder=importlib.util.module_from_spec(bspec);bspec.loader.exec_module(builder)
 NS='{http://schemas.android.com/apk/res/android}'
 class MigrationTests(unittest.TestCase):
     def test_manifest_identity_and_exclusive_auth(self):
@@ -32,6 +35,15 @@ class MigrationTests(unittest.TestCase):
             out=Path(d)/'out'
             with self.assertRaises(ValueError):assets.prepare(src,out)
             self.assertFalse(out.exists())
+    def test_badging_formats_require_exact_identity_sdk_and_label(self):
+        valid="package: name='antarcticgaming.co.fonso' versionCode='120' versionName='5.12.0'\nminSdkVersion:'24'\ntargetSdkVersion:'36'\napplication-label:'FONSO'\n"
+        builder.verify_badging(valid)
+        builder.verify_badging(valid.replace('minSdkVersion','sdkVersion'))
+        for invalid in (valid.replace("'36'","'35'"),valid.replace("'24'","'23'"),
+                        valid.replace("'FONSO'","'Antarctic Kingdoms'"),
+                        valid.replace("antarcticgaming.co.fonso","xyz.arcticdominion.play"),
+                        valid+"sdkVersion:'24'\n"):
+            with self.assertRaises(ValueError):builder.verify_badging(invalid)
     def test_legacy_release_untouched(self):
         old=json.loads((MOBILE/'release-config.json').read_text())
         self.assertEqual(old['packageName'],'xyz.arcticdominion.play')
