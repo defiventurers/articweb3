@@ -40,6 +40,9 @@ public final class MainActivity extends Activity {
     private FrameLayout root;
     private boolean ready;
     private boolean authInProgress;
+    private boolean authDeliveryInProgress;
+    private final FonsoAuthCallback.Gate fonsoAuthCallback = new FonsoAuthCallback.Gate();
+    private static final int OPEN_FONSO_AUTH = 683;
     private String pendingRoom;
     private String pendingAuth;
     private String pendingChallenge;
@@ -133,16 +136,40 @@ public final class MainActivity extends Activity {
     private WebResourceResponse blocked() { return new WebResourceResponse("text/plain", "UTF-8", new ByteArrayInputStream("Not available".getBytes())); }
     @Override protected void onNewIntent(Intent intent) { super.onNewIntent(intent); setIntent(intent); receiveRoom(intent.getData()); }
     private void receiveRoom(Uri uri) {
-        if(uri!=null&&(isFonso()?FONSO_PACKAGE:"arcticplay").equals(uri.getScheme())&&"auth".equals(uri.getHost())){String ticket=uri.getQueryParameter("ticket");if(ticket!=null&&ticket.matches("[A-Za-z0-9_-]{43}")){pendingAuth=ticket;deliverRoom();}return;}
+        if (uri != null && isFonso() && FONSO_PACKAGE.equals(uri.getScheme())) {
+            acceptFonsoAuth(uri);
+            return;
+        }
+        if(uri!=null&&!isFonso()&&"arcticplay".equals(uri.getScheme())&&"auth".equals(uri.getHost())){String ticket=uri.getQueryParameter("ticket");if(ticket!=null&&ticket.matches("[A-Za-z0-9_-]{43}")){pendingAuth=ticket;deliverRoom();}return;}
         if(uri!=null&&("arcticplay".equals(uri.getScheme())||"antarctickingdoms".equals(uri.getScheme()))&&"camp".equals(uri.getHost())&&"restore".equals(uri.getLastPathSegment())){pendingCamp=true;deliverRoom();return;}
         if(uri!=null&&("arcticplay".equals(uri.getScheme())||"antarctickingdoms".equals(uri.getScheme()))&&"challenge".equals(uri.getHost())){String value=uri.getLastPathSegment();if(value!=null&&value.matches("[A-Za-z0-9_-]{24}")){pendingChallenge=value;deliverRoom();}return;}
         if (uri == null || !("arcticplay".equals(uri.getScheme()) || "antarctickingdoms".equals(uri.getScheme())) || !"room".equals(uri.getHost())) return;
         String path = uri.getLastPathSegment();
         if (path != null && path.toUpperCase(java.util.Locale.ROOT).matches("[A-Z2-9]{6}")) { pendingRoom = path.toUpperCase(java.util.Locale.ROOT); deliverRoom(); }
     }
+    private void acceptFonsoAuth(Uri uri) {
+        String ticket = fonsoAuthCallback.accept(uri == null ? null : uri.toString());
+        if (ticket != null) {
+            pendingAuth = ticket;
+            deliverRoom();
+        }
+    }
+    private void authWindowError(String message) {
+        if (web == null || isFinishing() || isDestroyed()) return;
+        web.evaluateJavascript("window.dispatchEvent(new CustomEvent('arctic-auth-error',{detail:{message:"
+                + JSONObject.quote(message) + "}}))", null);
+    }
     private void deliverRoom() {
         if(!ready)return;
-        if(pendingAuth!=null){String ticket=pendingAuth;web.evaluateJavascript("(function(){if(window.arcticAuth){window.arcticAuth("+JSONObject.quote(ticket)+");return true;}return false;})()",value->{if("true".equals(value)&&ticket.equals(pendingAuth))pendingAuth=null;});}
+        if (pendingAuth != null && !authDeliveryInProgress) {
+            String ticket = pendingAuth;
+            authDeliveryInProgress = true;
+            web.evaluateJavascript("(function(){if(window.arcticAuth){window.arcticAuth("+JSONObject.quote(ticket)+");return true;}return false;})()", value -> {
+                authDeliveryInProgress = false;
+                if ("true".equals(value) && ticket.equals(pendingAuth)) pendingAuth = null;
+                if (pendingAuth != null && !ticket.equals(pendingAuth)) deliverRoom();
+            });
+        }
         if(pendingCamp)web.evaluateJavascript("(function(){if(window.arcticCampRestore){window.arcticCampRestore();return true;}return false;})()",value->{if("true".equals(value))pendingCamp=false;});
         if(pendingChallenge!=null){String challenge=pendingChallenge;web.evaluateJavascript("(function(){if(window.arcticChallenge){window.arcticChallenge("+JSONObject.quote(challenge)+");return true;}return false;})()",value->{if("true".equals(value)&&challenge.equals(pendingChallenge))pendingChallenge=null;});}
         if (pendingRoom == null) return;
@@ -160,6 +187,21 @@ public final class MainActivity extends Activity {
     @Override protected void onPause() { if (web != null && !authInProgress) { web.onPause(); web.pauseTimers(); } super.onPause(); }
     @Override protected void onActivityResult(int request,int result,Intent data) {
         super.onActivityResult(request,result,data);
+        if (request == OPEN_FONSO_AUTH) {
+            authInProgress = false;
+            if (!isFonso()) return;
+            if (result == RESULT_OK) {
+                Uri uri = data == null ? null : data.getData();
+                if (FonsoAuthCallback.ticket(uri == null ? null : uri.toString()) != null) acceptFonsoAuth(uri);
+                else authWindowError("Sign-in did not finish. Please try again.");
+            } else if (result != RESULT_CANCELED) {
+                authWindowError("Secure sign-in could not finish. Please try again.");
+            }
+            // Unsupported browsers return RESULT_CANCELED on closing a normal
+            // Custom Tab; its valid callback can arrive separately via onNewIntent.
+            // Never clear PKCE storage or a pending ticket on cancellation.
+            return;
+        }
         if(request==SAVE_LOCAL_TRANSFER){
             byte[] bytes=pendingLocalTransfer;pendingLocalTransfer=null;localExportPending=false;
             if(result!=RESULT_OK||data==null||data.getData()==null||bytes==null)return;
@@ -253,9 +295,19 @@ public final class MainActivity extends Activity {
             // An older server ignores android-fonso. Do not open its legacy callback.
             if(isFonso() && (!"articweb3.onrender.com".equals(target.getHost()) || !"fonso".equals(target.getQueryParameter("client"))))return false;
             if(!isFonso() && target.getQueryParameter("client")!=null)return false;
-            final Intent tab=AuthTabIntent.create(MainActivity.this,url);
+            final Intent tab=AuthTabIntent.create(MainActivity.this,url,isFonso());
             if(tab==null)return false;
-            runOnUiThread(()->{try{authInProgress=true;startActivity(tab);}catch(Exception e){authInProgress=false;web.evaluateJavascript("window.dispatchEvent(new CustomEvent('arctic-auth-error',{detail:{message:'Sign-in could not open. Try again or use recovery.'}}))",null);}});
+            runOnUiThread(() -> {
+                try {
+                    authInProgress = true;
+                    if (isFonso()) startActivityForResult(tab, OPEN_FONSO_AUTH);
+                    else startActivity(tab);
+                } catch (Exception e) {
+                    authInProgress = false;
+                    authWindowError(isFonso() ? "Sign-in could not open. Please try again."
+                            : "Sign-in could not open. Try again or use recovery.");
+                }
+            });
             return true;
         }
         @JavascriptInterface public String getCloudSession(){ return new CloudVault(MainActivity.this).get(); }

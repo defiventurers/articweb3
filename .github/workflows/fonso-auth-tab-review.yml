@@ -1,0 +1,39 @@
+name: FONSO auth tab private native review
+on:
+  push:
+    branches: ['codex/fonso-auth-tab-refinement']
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Run pure Java callback and portal allowlist regressions
+        run: |
+          set -euo pipefail
+          src=mobile/arctic-play/android/app/src/main/java/xyz/arcticdominion/play
+          javac -d "$RUNNER_TEMP/auth-check" "$src/AuthBrowserUrl.java" "$src/FonsoAuthCallback.java" mobile/arctic-play/tests/native/xyz/arcticdominion/play/FonsoAuthCallbackRegression.java
+          java -cp "$RUNNER_TEMP/auth-check" xyz.arcticdominion.play.FonsoAuthCallbackRegression
+      - name: Prepare official Android SDK 36 and pinned bundletool
+        run: |
+          set -euo pipefail
+          sdk="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          if [ ! -f "$sdk/platforms/android-36/android.jar" ] || [ ! -x "$sdk/build-tools/36.0.0/aapt2" ]; then
+            yes | sdkmanager --licenses >/dev/null || true
+            sdkmanager --install 'platforms;android-36' 'build-tools;36.0.0'
+          fi
+          echo "ANDROID_HOME=$sdk" >> "$GITHUB_ENV"
+          curl --fail --location --silent --show-error https://github.com/google/bundletool/releases/download/1.18.3/bundletool-all-1.18.3.jar -o "$RUNNER_TEMP/bundletool.jar"
+          echo "a099cfa1543f55593bc2ed16a70a7c67fe54b1747bb7301f37fdfd6d91028e29  $RUNNER_TEMP/bundletool.jar" | sha256sum -c -
+      - name: Compile only native shell and independently validate API 36 bundle
+        run: python3 mobile/arctic-play/scripts/build-fonso-native-components.py --sdk "$ANDROID_HOME" --jdk "$JAVA_HOME" --bundletool "$RUNNER_TEMP/bundletool.jar" --output "$RUNNER_TEMP/fonso-auth-native" --commit "$GITHUB_SHA"
+      - name: Upload unsigned non-installable FONSO shell components only
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: fonso-auth-native-${{ github.sha }}
+          path: ${{ runner.temp }}/fonso-auth-native/
+          retention-days: 1
+          if-no-files-found: error
+          compression-level: 0

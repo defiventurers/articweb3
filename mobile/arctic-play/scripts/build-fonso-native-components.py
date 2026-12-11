@@ -39,8 +39,13 @@ def main():
         for n,h in json.loads((MOBILE/'approved-launcher.json').read_text())['files'].items():
             require(n.startswith('res/') and sha(res/n[4:])==h,'Launcher checksum mismatch '+n)
         compiled=w/'resources.zip';run(sdk/'aapt2','compile','--dir',res,'-o',compiled)
+        fonso_manifest=MOBILE/'android/app/src/fonso/AndroidManifest.xml'
+        manifest_root=ET.parse(fonso_manifest).getroot()
+        fonso_version=manifest_root.get(NS+'versionName')
+        fonso_code=int(manifest_root.get(NS+'versionCode'))
+        require((fonso_version,fonso_code) in (('5.12.0',120),('5.12.1',121)),'Unreviewed FONSO manifest version')
         for variant,manifest,package,version,code,target,label in (
-            ('fonso',MOBILE/'android/app/src/fonso/AndroidManifest.xml','antarcticgaming.co.fonso','5.12.0',120,36,'FONSO'),
+            ('fonso',fonso_manifest,'antarcticgaming.co.fonso',fonso_version,fonso_code,36,'FONSO'),
             ('legacy-transfer',MOBILE/'android/app/src/legacyTransfer/AndroidManifest.xml','xyz.arcticdominion.play','5.11.5',115,35,'Antarctic Kingdoms')):
             v=w/variant;v.mkdir();generated=v/'generated';generated.mkdir();base=v/'base.apk'
             run(sdk/'aapt2','link','-I',platform,'--manifest',manifest,'--custom-package','xyz.arcticdominion.play','--min-sdk-version','24','--target-sdk-version',target,'--java',generated,'-o',base,compiled)
