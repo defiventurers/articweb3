@@ -246,7 +246,7 @@ function replaceMessageBodyLimit(source) {
 
 function replaceMessageIngressGates(source) {
   const needle = 'const { type, requestId, payload = {} } = packet; if (type === "profile_login")';
-  const replacement = 'if (!packet || typeof packet !== "object" || Array.isArray(packet)) return fail(ws, null, "Invalid request envelope."); const { type, requestId, payload = {} } = packet; if (typeof type !== "string" || !/^[a-z][a-z0-9_]{0,63}$/.test(type)) return fail(ws, requestId, "Invalid request type."); if (requestId !== undefined && typeof requestId !== "string" && typeof requestId !== "number") return fail(ws, null, "Invalid request identifier."); if (!payload || typeof payload !== "object" || Array.isArray(payload) || Object.getPrototypeOf(payload) !== Object.prototype || Object.keys(payload).length > 40) return fail(ws, requestId, "Invalid request payload."); try { require("./requestSecurity").validateJson(payload); } catch { return fail(ws, requestId, "Invalid request payload."); } const now = Date.now(); const payloadWallet = walletOf(payload.wallet || payload.address); const clientIp = String(ws.clientIp || ws?._socket?.remoteAddress || "unknown"); const rateIdentity = ws.authorizedWallet || `ip:${clientIp}`; const isAuthAction = type === "profile_login" || type === "profile_auth_challenge"; const actionLimit = isAuthAction ? RATE_LIMITS.authPerWindow : RATE_LIMITS.actionsPerWindow; const actionWindowMs = isAuthAction ? RATE_LIMITS.authWindowMs : RATE_LIMITS.actionWindowMs; if (!consumeRateLimit(ipRateBuckets, `${clientIp}:${isAuthAction ? "auth" : "action"}`, now, actionLimit, actionWindowMs) || !consumeRateLimit(accountRateBuckets, `${rateIdentity}:${isAuthAction ? "auth" : "action"}`, now, actionLimit, actionWindowMs)) return fail(ws, requestId, isAuthAction ? "Too many attempts. Please wait before trying again." : "Too many requests. Slow down."); if (type === "room_create" && (!consumeRateLimit(ipRateBuckets, `${clientIp}:room_create`, now, RATE_LIMITS.roomCreatePerWindow, RATE_LIMITS.roomCreateWindowMs) || !consumeRateLimit(accountRateBuckets, `${rateIdentity}:room_create`, now, RATE_LIMITS.roomCreatePerWindow, RATE_LIMITS.roomCreateWindowMs))) return fail(ws, requestId, "Too many room create attempts. Try again later."); const protectedTypes = new Set(["game_history", "my_rooms", "vault_activity", "vault_activity_record", "room_create", "room_join", "room_confirm_entry", "room_select_team", "dev_fill_room", "game_state", "game_roll_dice", "game_select_square", "game_end_turn"]); if (protectedTypes.has(type) && !ws.authorizedWallet) return fail(ws, requestId, "Login with this wallet before using this action."); if (type !== "profile_login" && type !== "profile_auth_challenge" && payloadWallet && ws.authorizedWallet && payloadWallet !== ws.authorizedWallet) return fail(ws, requestId, "Wallet session mismatch. Log in again with this wallet."); if (type === "profile_auth_challenge") return createAuthChallenge(ws, requestId, payload); if (type === "profile_login")';
+  const replacement = 'if (!packet || typeof packet !== "object" || Array.isArray(packet)) return fail(ws, null, "Invalid request envelope."); const { type, requestId, payload = {} } = packet; if (typeof type !== "string" || !/^[a-z][a-z0-9_]{0,63}$/.test(type)) return fail(ws, requestId, "Invalid request type."); if (requestId !== undefined && typeof requestId !== "string" && typeof requestId !== "number") return fail(ws, null, "Invalid request identifier."); if (!payload || typeof payload !== "object" || Array.isArray(payload) || Object.getPrototypeOf(payload) !== Object.prototype || Object.keys(payload).length > 40) return fail(ws, requestId, "Invalid request payload."); try { require("./requestSecurity").validateJson(payload); } catch { return fail(ws, requestId, "Invalid request payload."); } const now = Date.now(); const payloadWallet = walletOf(payload.wallet || payload.address); const clientIp = String(ws.clientIp || ws?._socket?.remoteAddress || "unknown"); const rateIdentity = ws.authorizedWallet || `ip:${clientIp}`; const isAuthAction = type === "profile_login" || type === "profile_auth_challenge"; const actionLimit = isAuthAction ? RATE_LIMITS.authPerWindow : RATE_LIMITS.actionsPerWindow; const actionWindowMs = isAuthAction ? RATE_LIMITS.authWindowMs : RATE_LIMITS.actionWindowMs; if (!consumeRateLimit(ipRateBuckets, `${clientIp}:${isAuthAction ? "auth" : "action"}`, now, actionLimit, actionWindowMs) || !consumeRateLimit(accountRateBuckets, `${rateIdentity}:${isAuthAction ? "auth" : "action"}`, now, actionLimit, actionWindowMs)) return fail(ws, requestId, isAuthAction ? "Too many attempts. Please wait before trying again." : "Too many requests. Slow down."); if (type === "room_create" && (!consumeRateLimit(ipRateBuckets, `${clientIp}:room_create`, now, RATE_LIMITS.roomCreatePerWindow, RATE_LIMITS.roomCreateWindowMs) || !consumeRateLimit(accountRateBuckets, `${rateIdentity}:room_create`, now, RATE_LIMITS.roomCreatePerWindow, RATE_LIMITS.roomCreateWindowMs))) return fail(ws, requestId, "Too many room create attempts. Try again later."); const protectedTypes = new Set(["game_history", "my_rooms", "vault_activity", "vault_activity_record", "room_create", "room_join", "room_confirm_entry", "room_select_team", "dev_fill_room", "game_state", "game_roll_dice", "game_select_square", "game_end_turn"]); if ((protectedTypes.has(type) || require("./legacyWalletAccess.js").requiresWalletSession(type)) && !ws.authorizedWallet) return fail(ws, requestId, "Login with this wallet before using this action."); if (type !== "profile_login" && type !== "profile_auth_challenge" && payloadWallet && ws.authorizedWallet && payloadWallet !== ws.authorizedWallet) return fail(ws, requestId, "Wallet session mismatch. Log in again with this wallet."); if (type === "profile_auth_challenge") return createAuthChallenge(ws, requestId, payload); if (type === "profile_login")';
   if (!source.includes(needle) || source.includes("Wallet session mismatch. Log in again with this wallet.")) return source;
   return source.replace(needle, replacement);
 }
@@ -329,6 +329,44 @@ function replaceHighStakesUxStatus(source) {
   return injectHighStakesStatusInView(injectHighStakesRoomStatus(source));
 }
 
+function injectFundedAccessGates(source) {
+  let transformed = source;
+  const replaceRequired = (needle, replacement) => {
+    if (!transformed.includes(needle)) throw new Error(`Unable to locate funded-access guard anchor: ${needle}`);
+    transformed = transformed.replace(needle, replacement);
+  };
+  replaceRequired('const sockets = new Map();', 'const sockets = new Map();\nconst fundedAccess = require("./fundedAccess.js");');
+  replaceRequired('const HIGH_STAKES_ENABLED = process.env.HIGH_STAKES_ENABLED === "true" || Boolean(ETH_VAULT_ADDRESS);', 'const HIGH_STAKES_ENABLED = require("./fundedAccess.js").highStakesEnabled();');
+  replaceRequired('const now = Date.now(); const payloadWallet = walletOf(payload.wallet || payload.address);', 'const scalarReason = fundedAccess.scalarBlockReason(payload); if (scalarReason) return fail(ws, requestId, scalarReason); const now = Date.now(); const payloadWallet = walletOf(payload.wallet || payload.address);');
+  replaceRequired('if (type === "profile_auth_challenge") return createAuthChallenge(ws, requestId, payload);', 'const fundedReason = fundedAccess.messageBlockReason(ws, type, payload, rooms); if (fundedReason) return fail(ws, requestId, fundedReason); if (type === "profile_auth_challenge") return createAuthChallenge(ws, requestId, payload);');
+  replaceRequired('return ok(ws, requestId, "room_list_result", { rooms: publicRooms });', 'return ok(ws, requestId, "room_list_result", { rooms: publicRooms, ...(roomMode === ROOM_MODES.HIGH_STAKES ? { fundedAuthorization: fundedAccess.authorizationFor(ws) } : {}) });');
+  replaceRequired('return ok(ws, requestId, "game_state_result", { room: view(room) });', 'return ok(ws, requestId, "game_state_result", { room: view(room), ...(room.roomMode === ROOM_MODES.HIGH_STAKES ? { fundedAuthorization: fundedAccess.authorizationFor(ws) } : {}) });');
+  transformed = replaceFunctionByName(transformed, 'function send(ws, packet)', 'function send(ws, packet) { const permitted = fundedAccess.filterPacket(ws, packet); if (permitted && ws.readyState === WebSocket.OPEN) ws.send(JSON.stringify(permitted)); }');
+  for (const signature of ['function checkCountdown(room)', 'function checkStart(room)', 'async function settleHighStakesIfPossible(room)']) {
+    replaceRequired(`${signature} {`, `${signature} { if (fundedAccess.roomOperationBlockReason(room)) return;`);
+  }
+  return transformed;
+}
+
+function injectStartupReadiness(source) {
+  if (source.includes('const startupReadiness = require("./startupReadiness.js");')) return source;
+  const signature = 'async function boot()';
+  const start = source.indexOf(signature);
+  if (start === -1) throw new Error('Unable to locate boot for readiness.');
+  const bodyStart = source.indexOf('{', start);
+  const end = findFunctionEnd(source, bodyStart);
+  const boot = source.slice(start, end);
+  if (!boot.includes('const [historyReady, profileReady, activityReady, roomReady] = await Promise.all(') || !boot.includes('await loadRooms()')) {
+    throw new Error('Unexpected boot dependencies for readiness.');
+  }
+  const completion = '\nstartupReadiness.complete(!require("./healthStatus").databaseRequired(process.env) || [historyReady, profileReady, activityReady, roomReady].every(Boolean));\n';
+  let transformed = replaceFunctionByName(source, signature, boot.slice(0, -1) + completion + '}');
+  const failure = 'boot().catch((err) => console.error(`[boot] ${err.message}`));';
+  if (!transformed.includes(failure)) throw new Error('Unable to locate boot failure for readiness.');
+  transformed = transformed.replace(failure, 'boot().catch(() => { startupReadiness.fail(); console.error("[boot] Startup restoration pending."); });');
+  return 'const startupReadiness = require("./startupReadiness.js");\n' + transformed;
+}
+
 function transformBackendSource(source) {
   let transformed = injectWalletAuthentication(source);
   transformed = replaceBuildPayoutPlan(transformed);
@@ -340,6 +378,8 @@ function transformBackendSource(source) {
   transformed = replaceClientErrorDisclosure(transformed);
   transformed = replaceSettlementErrorDisclosure(transformed);
   transformed = replaceHighStakesUxStatus(transformed);
+  transformed = injectFundedAccessGates(transformed);
+  transformed = injectStartupReadiness(transformed);
   return transformed;
 }
 
@@ -373,6 +413,8 @@ module.exports = {
   replaceClientErrorDisclosure,
   replaceSettlementErrorDisclosure,
   replaceHighStakesUxStatus,
+  injectFundedAccessGates,
+  injectStartupReadiness,
   transformBackendSource,
   HIGH_STAKES_PAYOUT_MULTIPLIERS,
   HIGH_STAKES_POINTS
