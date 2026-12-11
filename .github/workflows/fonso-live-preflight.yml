@@ -1,0 +1,32 @@
+name: FONSO read-only live deployment preflight
+on:
+  push:
+    branches: ['codex/fonso-live-preflight-20261211']
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - name: Inspect only existing public status endpoints without credentials
+        run: |
+          node --input-type=module <<'JS'
+          const origin='https://articweb3.onrender.com';
+          const paths=['/arctic-play/health','/healthz','/readyz','/launch/status','/arctic-play/v3/passport/delivery/config','/arctic-play/v3/auth/para/config'];
+          for(const path of paths){
+            try{
+              const res=await fetch(origin+path,{redirect:'error',headers:{Accept:'application/json'},signal:AbortSignal.timeout(45000)});
+              const type=res.headers.get('content-type')||'';
+              let j={};if(type.includes('application/json'))j=await res.json();
+              const safe={path,status:res.status,contentType:type};
+              for(const k of ['ok','schema','status','ready','enabled','chainId','environment','buildCommit','highStakesAllowed','legalPublicMainnetApproved','launchMode','provider','accountPlay','paused','version']){
+                if(['string','boolean','number'].includes(typeof j[k]))safe[k]=j[k];
+              }
+              if(typeof j.earlySignup?.enabled==='boolean')safe.earlySignupEnabled=j.earlySignup.enabled;
+              if(Array.isArray(j.capabilities))safe.capabilities=j.capabilities.filter(x=>typeof x==='string'&&/^[A-Za-z0-9_-]{1,64}$/.test(x));
+              if(j.dependencies&&typeof j.dependencies==='object')safe.dependencies=Object.fromEntries(Object.entries(j.dependencies).filter(([k,v])=>['database','startup'].includes(k)&&typeof v.status==='string').map(([k,v])=>[k,{status:v.status,required:v.required}]));
+              console.log('FONSO_PUBLIC_PREFLIGHT '+JSON.stringify(safe));
+            }catch(e){console.log('FONSO_PUBLIC_PREFLIGHT '+JSON.stringify({path,error:e.name}));}
+          }
+          JS
