@@ -46,6 +46,12 @@ public final class MainActivity extends Activity {
     private boolean pendingCamp;
     private byte[] pendingProof;
     private static final int SAVE_PROOF = 680;
+    private static final int SAVE_LOCAL_TRANSFER = 681;
+    private static final int OPEN_LOCAL_TRANSFER = 682;
+    private static final int MAX_LOCAL_TRANSFER = 256 * 1024;
+    private byte[] pendingLocalTransfer;
+    private boolean localImportPending;
+    private boolean localExportPending;
 
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
@@ -154,6 +160,39 @@ public final class MainActivity extends Activity {
     @Override protected void onPause() { if (web != null && !authInProgress) { web.onPause(); web.pauseTimers(); } super.onPause(); }
     @Override protected void onActivityResult(int request,int result,Intent data) {
         super.onActivityResult(request,result,data);
+        if(request==SAVE_LOCAL_TRANSFER){
+            byte[] bytes=pendingLocalTransfer;pendingLocalTransfer=null;localExportPending=false;
+            if(result!=RESULT_OK||data==null||data.getData()==null||bytes==null)return;
+            Uri uri=data.getData();
+            if(!"content".equals(uri.getScheme()))return;
+            try(java.io.OutputStream out=getContentResolver().openOutputStream(uri)){
+                if(out==null)throw new IOException("No destination");
+                out.write(bytes);
+                Toast.makeText(this,"Local save transfer file saved.",Toast.LENGTH_SHORT).show();
+            }catch(Exception e){Toast.makeText(this,"The transfer file could not be saved.",Toast.LENGTH_LONG).show();}
+            return;
+        }
+        if(request==OPEN_LOCAL_TRANSFER){
+            boolean expected=localImportPending;localImportPending=false;
+            if(!expected||!isFonso()||result!=RESULT_OK||data==null||data.getData()==null)return;
+            final Uri uri=data.getData();
+            if(!"content".equals(uri.getScheme()))return;
+            new Thread(()->{
+                try(java.io.InputStream in=getContentResolver().openInputStream(uri);
+                    java.io.ByteArrayOutputStream out=new java.io.ByteArrayOutputStream()){
+                    if(in==null)throw new IOException("No selected file");
+                    byte[] buffer=new byte[4096];int n;
+                    while((n=in.read(buffer))!=-1){
+                        if(out.size()+n>MAX_LOCAL_TRANSFER)throw new IOException("Transfer file too large");
+                        out.write(buffer,0,n);
+                    }
+                    if(out.size()==0)throw new IOException("Empty transfer file");
+                    final String encoded=Base64.encodeToString(out.toByteArray(),Base64.NO_WRAP);
+                    runOnUiThread(()->{if(web!=null&&!isFinishing())web.evaluateJavascript("window.fonsoLocalTransferReceive&&window.fonsoLocalTransferReceive("+JSONObject.quote(encoded)+")",null);});
+                }catch(Exception e){runOnUiThread(()->Toast.makeText(MainActivity.this,"This local transfer file could not be read.",Toast.LENGTH_LONG).show());}
+            },"fonso-local-import").start();
+            return;
+        }
         if(request!=SAVE_PROOF)return;
         byte[] bytes=pendingProof;pendingProof=null;
         if(result!=RESULT_OK||data==null||data.getData()==null||bytes==null)return;
@@ -167,6 +206,37 @@ public final class MainActivity extends Activity {
             if(filename==null||!filename.matches("Antarctic-proof-[a-fA-F0-9-]{36}\\.json")||json==null||json.length()>20*1024*1024)return false;
             final byte[] bytes=json.getBytes(java.nio.charset.StandardCharsets.UTF_8);
             runOnUiThread(()->{if(pendingProof!=null)return;pendingProof=bytes;try{Intent save=new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("application/json").putExtra(Intent.EXTRA_TITLE,filename);startActivityForResult(save,SAVE_PROOF);}catch(Exception e){pendingProof=null;Toast.makeText(MainActivity.this,"No file saver is available on this phone.",Toast.LENGTH_LONG).show();}});return true;
+        }
+        /** Only explicit Android document pickers are used; no filesystem or account-secret bridge. */
+        @JavascriptInterface public boolean exportLocalTransfer(String json){
+            if(isFonso()||json==null||json.length()>MAX_LOCAL_TRANSFER)return false;
+            final byte[] bytes=json.getBytes(java.nio.charset.StandardCharsets.UTF_8);
+            if(bytes.length==0||bytes.length>MAX_LOCAL_TRANSFER)return false;
+            try{JSONObject value=new JSONObject(json);
+                if(!"fonso-local-transfer-v1".equals(value.optString("schema"))||!"xyz.arcticdominion.play".equals(value.optString("source")))return false;
+            }catch(Exception e){return false;}
+            runOnUiThread(()->{
+                if(localExportPending||localImportPending)return;
+                localExportPending=true;pendingLocalTransfer=bytes;
+                try{Intent save=new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("application/json").putExtra(Intent.EXTRA_TITLE,"Antarctic-Kingdoms-local-saves.json");startActivityForResult(save,SAVE_LOCAL_TRANSFER);}
+                catch(Exception e){localExportPending=false;pendingLocalTransfer=null;Toast.makeText(MainActivity.this,"No document saver is available.",Toast.LENGTH_LONG).show();}
+            });return true;
+        }
+        @JavascriptInterface public boolean importLocalTransfer(){
+            if(!isFonso())return false;
+            runOnUiThread(()->{
+                if(localImportPending||localExportPending)return;
+                localImportPending=true;
+                try{Intent open=new Intent(Intent.ACTION_OPEN_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("application/json");startActivityForResult(open,OPEN_LOCAL_TRANSFER);}
+                catch(Exception e){localImportPending=false;Toast.makeText(MainActivity.this,"No document picker is available.",Toast.LENGTH_LONG).show();}
+            });return true;
+        }
+        @JavascriptInterface public boolean openPlayListing(){
+            if(!isFonso())return false;
+            runOnUiThread(()->{
+                try{startActivity(new Intent(Intent.ACTION_VIEW,Uri.parse("market://details?id=antarcticgaming.co.fonso")).addCategory(Intent.CATEGORY_BROWSABLE));}
+                catch(Exception e){try{startActivity(new Intent(Intent.ACTION_VIEW,Uri.parse("https://play.google.com/store/apps/details?id=antarcticgaming.co.fonso")).addCategory(Intent.CATEGORY_BROWSABLE));}catch(Exception ignored){Toast.makeText(MainActivity.this,"Open Google Play on this device.",Toast.LENGTH_LONG).show();}}
+            });return true;
         }
         @JavascriptInterface public String newUuid(){return java.util.UUID.randomUUID().toString();}
         @JavascriptInterface public void openBoardEditor(){runOnUiThread(()->{try{startActivity(new Intent(Intent.ACTION_VIEW,Uri.parse("https://arcticdominion.xyz/assets/heritage-arcade/sanyou-piece-placement.html")).addCategory(Intent.CATEGORY_BROWSABLE));}catch(Exception e){Toast.makeText(MainActivity.this,"A browser is needed to open the board editor.",Toast.LENGTH_LONG).show();}});}

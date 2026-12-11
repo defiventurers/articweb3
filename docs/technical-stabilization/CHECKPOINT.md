@@ -1,5 +1,9 @@
 # FONSO technical stabilization checkpoint
 
+## Recovered-runtime candidate — 11 December 2026 IST
+
+**Private unsigned v5.12.0 APK and AAB built, independently verified and reproducible from recovered signed v5.11.4 runtime. Signing, physical/live acceptance, production and Play remain held.** PRs 127/128 merged into Batch D only; main unchanged. See [FONSO recovered-runtime review](FONSO_RECOVERED_RUNTIME_RELEASE.md) for exact checksums, provenance, build kit, private Library location, tests and remaining blockers. Preserve the recovered original and all historical APKs. Resume from codex/fonso-final-recovered-runtime, native source 07c668fbbd6a7674cde42dd6a491812391a2464d and current source checkpoint; do not substitute the older 428-asset v5.11.2 candidate. No signing or protected operations without explicit approval.
+
 ## Release acceptance resumed — 30 November 2026 (Asia/Kolkata)
 
 **Unsigned guarded preparation and all 12 new CI workflows passed. Signing,
