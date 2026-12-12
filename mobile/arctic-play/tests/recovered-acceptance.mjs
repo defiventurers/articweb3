@@ -24,6 +24,7 @@ const versions={
  '7e2e25a06577262bd2cfba8ff753a0e1608f3df6037aa6bcda2afbb74bd0081f':'5.11.2',
 };
 const migration=true;
+versions['b89fa19ed1154d750ac099b541b44863bc8704ea69fa93bdbf26a80d406ffd35']='5.12.2';
 versions['af6ba7f56c95ae89ab421ea4ca15450107f0d78ddd2ad7cf0041e0c4194c448e']='5.12.0';
 assert.ok(versions[appHash],'This harness requires an exact pinned app.js; unknown inputs are rejected.');
 const unsignedPreparation=versions[appHash]==='5.11.2';

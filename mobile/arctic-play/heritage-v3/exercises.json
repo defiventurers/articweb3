@@ -1,0 +1,156 @@
+[
+  {
+    "tale": "shogi-t05",
+    "question": "You capture a silver. After your opponent replies, how can that silver return?",
+    "answers": [
+      "Drop it from your hand on a legal empty square.",
+      "Drop it on top of another piece."
+    ],
+    "correctIndex": 0,
+    "success": "It returns unpromoted. A drop uses your turn.",
+    "retry": "Check the position in the question and try the other choice."
+  },
+  {
+    "tale": "shogi-t09",
+    "question": "A pawn advances to the last rank. A bishop enters the promotion zone. Which one must promote?",
+    "answers": [
+      "The bishop",
+      "The pawn"
+    ],
+    "correctIndex": 1,
+    "success": "The pawn would have no forward move on the last rank. The bishop has a choice.",
+    "retry": "Check the position in the question and try the other choice."
+  },
+  {
+    "tale": "sanguo-t04",
+    "question": "Red leaves Green without a legal reply. Who controls the surviving Green pieces after the transfer?",
+    "answers": [
+      "Red",
+      "Blue"
+    ],
+    "correctIndex": 0,
+    "success": "The winning side takes control. The defeated general leaves the board.",
+    "retry": "Check the position in the question and try the other choice."
+  },
+  {
+    "tale": "sanguo-t05",
+    "question": "A Green piece now has a Red owner ring. When can Red move it?",
+    "answers": [
+      "Immediately, during Blue’s turn",
+      "On Red’s turn, to a legal target"
+    ],
+    "correctIndex": 1,
+    "success": "The ring changes control. It does not give Red an extra move.",
+    "retry": "Check the position in the question and try the other choice."
+  },
+  {
+    "tale": "sanyou-t03",
+    "question": "A Flag at home has a clear forward route. Which move fits this board?",
+    "answers": [
+      "Exactly two steps forward",
+      "One step backwards"
+    ],
+    "correctIndex": 0,
+    "success": "The Flag at home uses a clear two-step route.",
+    "retry": "Check the position in the question and try the other choice."
+  },
+  {
+    "tale": "sanyou-t05",
+    "question": "A Fire piece has two clear forward diagonals. A friendly piece now occupies one landing point. Which can it use?",
+    "answers": [
+      "Either diagonal",
+      "Only the other clear diagonal"
+    ],
+    "correctIndex": 1,
+    "success": "It cannot finish on its own team’s piece.",
+    "retry": "Check the position in the question and try the other choice."
+  },
+  {
+    "tale": "sannin-t03",
+    "question": "The turn moves from Red to Green. How do you choose Green’s pawn move?",
+    "answers": [
+      "Use Green’s forward directions.",
+      "Copy Red’s direction across the page."
+    ],
+    "correctIndex": 0,
+    "success": "Each seat faces into the hexagon from a different edge.",
+    "retry": "Check the position in the question and try the other choice."
+  },
+  {
+    "tale": "sannin-t04",
+    "question": "An unallied king moves safely into the Pleasure Garden. Does the same entry grant a Garden victory to an allied king?",
+    "answers": [
+      "Yes",
+      "No"
+    ],
+    "correctIndex": 1,
+    "success": "In this edition an alliance removes the Garden victory condition.",
+    "retry": "Check the position in the question and try the other choice."
+  },
+  {
+    "tale": "yanyi-t04",
+    "question": "Red’s horse takes the Han Emperor in this practice position. Who controls the remaining Han pieces?",
+    "answers": [
+      "Red",
+      "A fourth player"
+    ],
+    "correctIndex": 0,
+    "success": "Red activates Han. The other two kingdoms become allies.",
+    "retry": "Check the position in the question and try the other choice."
+  },
+  {
+    "tale": "yanyi-t05",
+    "question": "A yellow Han chariot has passed to Red. Who can move it to a legal target?",
+    "answers": [
+      "The next player, regardless of colour",
+      "Red on its turn"
+    ],
+    "correctIndex": 1,
+    "success": "The chariot keeps its identity and follows its new controller.",
+    "retry": "Check the position in the question and try the other choice."
+  },
+  {
+    "tale": "co-tu-lenh-t05",
+    "question": "In this practice setup, a Red unit has a legal move to an empty neighbour. Can you also place it on an ordinary friendly unit that cannot carry it?",
+    "answers": [
+      "No",
+      "Yes"
+    ],
+    "correctIndex": 0,
+    "success": "The destination must be legal for that unit. This is a practice reconstruction.",
+    "retry": "Check the position in the question and try the other choice."
+  },
+  {
+    "tale": "co-tu-lenh-t06",
+    "question": "In this practice setup a passenger is aboard. The carrier changes squares. Where does the passenger finish?",
+    "answers": [
+      "At the departure square",
+      "Aboard the carrier at its new square"
+    ],
+    "correctIndex": 1,
+    "success": "This example follows the selected practice rules. Other transport cases still need review.",
+    "retry": "Check the position in the question and try the other choice."
+  },
+  {
+    "tale": "shanshui-t03",
+    "question": "Before crossing, which way does Mountain infantry move in this edition?",
+    "answers": [
+      "Along its row towards the mountain",
+      "Along its column towards the river"
+    ],
+    "correctIndex": 0,
+    "success": "The two kinds of infantry follow different axes. River infantry advances along its column.",
+    "retry": "Check the position in the question and try the other choice."
+  },
+  {
+    "tale": "shanshui-t05",
+    "question": "In the two-player edition, Red’s player also controls which army?",
+    "answers": [
+      "Green",
+      "Purple"
+    ],
+    "correctIndex": 1,
+    "success": "Red and Purple share a player. With four players they keep their team but take separate seats.",
+    "retry": "Check the position in the question and try the other choice."
+  }
+]
