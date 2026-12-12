@@ -24,6 +24,7 @@ const versions={
  '7e2e25a06577262bd2cfba8ff753a0e1608f3df6037aa6bcda2afbb74bd0081f':'5.11.2',
 };
 const migration=true;
+versions['345bfd6a68f47b71943e11f4f1a59166c6247ff96e560897ea731ef0e47d9a80']='5.12.4';
 versions['79725d99c2a876b6823f374b74197c6bd668210892faaa680f867f5e2431faf3']='5.12.1';
 versions['4c43de24fb9d7582e59ec076154ccab358bc72f9855a020d285a8a5167bd8f36']='5.12.3';
 versions['b89fa19ed1154d750ac099b541b44863bc8704ea69fa93bdbf26a80d406ffd35']='5.12.2';
@@ -64,15 +65,15 @@ const previous=process.env.FONSO_UPGRADE_FROM;
 const initialSource=previous?fs.readFileSync(path.join(previous,'app.js'),'utf8'):source;
 const initialVersion=versions[sha(initialSource)];
 if(previous){
- assert.equal(versions[appHash],'5.12.3');
- assert.ok(['5.12.1','5.12.2'].includes(initialVersion));
+ assert.equal(versions[appHash],'5.12.4');
+ assert.ok(['5.12.1','5.12.2','5.12.3'].includes(initialVersion));
  for(const name of ['local-transfer.js',...Object.keys(expectedWorkers)]){
    assert.equal(sha(fs.readFileSync(path.join(previous,name))),sha(fs.readFileSync(path.join(assets,name))),name);
  }
 }
-function open({stored={},signedIn=true,unavailable=false,script=source}={}){
+function open({stored={},signedIn=true,unavailable=false,scenario='',script=source}={}){
  const nativeVersion=versions[sha(script)];
- const nativeCode={'5.12.1':121,'5.12.2':122,'5.12.3':123}[nativeVersion];
+ const nativeCode={'5.12.1':121,'5.12.2':122,'5.12.3':123,'5.12.4':124}[nativeVersion];
  const errors=[],requests=[],workerRequests=[],authOpens=[];
  const virtualConsole=new VirtualConsole();
  virtualConsole.on('jsdomError',error=>errors.push(error.message));
@@ -123,6 +124,24 @@ function open({stored={},signedIn=true,unavailable=false,script=source}={}){
      await sleep(20);
      nativeSession={accountId,session:accountId+'.'+'q'.repeat(43),displayName:'Retained QA',marketingChoiceNeeded:false};
      return ok(nativeSession);
+    }
+    if(scenario){
+      const pause=()=>({ok:false,status:503,json:async()=>({code:scenario==='outage'?'UNAVAILABLE':'LAUNCH_RESET_PAUSED',paused:true,error:'Registration unavailable'})});
+      if(endpoint==='/play-access'){
+        if(scenario==='denied')return {ok:false,status:403,json:async()=>({error:'Account is unavailable'})};
+        return ok({accountId,online:true,leaseSeconds:60,offlineOwned:false,marketingChoiceNeeded:scenario==='consent'});
+      }
+      if(endpoint==='/communication-preferences')return ok({choiceSet:false});
+      if(endpoint==='/passport'&&options.method!=='POST')return ok({identity:{accountId:scenario==='wrong-id'?'different':accountId,
+        displayName:'Retained QA',wallet:{provider:'para',address:'0x1234567890123456789012345678901234567890',chainId:46630}},passport:null});
+      if(endpoint==='/passport/config')return ['enabled','race','other-chain'].includes(scenario)?
+        ok({registration:true,chainId:scenario==='other-chain'?11124:46630}):pause();
+      if(endpoint==='/passport'&&options.method==='POST'){
+        const payload=JSON.parse(options.body)
+        assert.equal(payload.consentVersion,'antarctic-visa-v2')
+        assert.equal(payload.walletMode,'embedded')
+        if(scenario==='race'||scenario==='pause')return pause();
+      }
     }
     if(endpoint==='/passport')return ok({identity:{accountId,displayName:'Retained QA'},passport:{id:'retained-fixture',number:'QA',playerName:'Retained QA',wallet:'0x1234567890123456789012345678901234567890',deliveries:[]}});
     if(endpoint==='/play-access')return ok({accountId,online:true,leaseSeconds:60,offlineOwned:false});
@@ -244,6 +263,52 @@ try{
  assert.equal(login.w.localStorage.getItem('arctic-play.v1.auth-handoff'),'null');
  checks.push('Unsigned app stays gated; mocked Para PKCE handoff and duplicate native callbacks establish exactly one fixture session.');
 
+ if(versions[appHash]==='5.12.4'){
+  if(previous){
+   const older=open({signedIn:false,scenario:'pause',script:initialSource});
+   try{
+    const ready=()=>containing(older.d,'Sign in or create account');
+    await waitFor(()=>ready()&&!ready().disabled,'earlier login button');
+    ready().click();
+    await waitFor(()=>older.authOpens.length,'earlier handoff');
+    await older.w.arcticAuth('t'.repeat(43));
+    await waitFor(()=>older.d.querySelector('[data-visa-error]'),'reproduce registration pause on '+initialVersion);
+    assert(!older.d.querySelector('.home-chaturanga'));
+    assert.equal(older.exchanges,1);
+    assert(older.requests.some(r=>r.endpoint==='/passport'&&r.method==='POST'));
+    checks.push('Prior '+initialVersion+' reproduced the enrollment stop after the mock callback. No automatic Home transition.');
+   }finally{older.dom.window.close()}
+  }
+  for(const scenario of ['pause','denied','outage','consent','wrong-id','enabled','race','other-chain']){
+   const trial=open({signedIn:false,scenario});
+   try{
+    const ready=()=>containing(trial.d,'Sign in or create account');
+    await waitFor(()=>ready()&&!ready().disabled,'start '+scenario);
+    ready().click();
+    await waitFor(()=>trial.authOpens.length,'handoff '+scenario);
+    await trial.w.arcticAuth('t'.repeat(43));
+    const count=(path,method='GET')=>trial.requests.filter(r=>r.endpoint===path&&r.method===method).length;
+    await waitFor(()=>count('/passport')&&count('/play-access','POST'),'authenticated reads '+scenario);
+    const home=()=>trial.d.querySelector('.home-chaturanga');
+    if(['pause','race','enabled'].includes(scenario)){
+      await waitFor(home,'Home '+scenario);
+      assert(!trial.d.body.textContent.includes('Registration unavailable'));
+    }else{
+      await waitFor(()=>trial.d.querySelector('[data-visa-error]')||!trial.d.querySelector('.passport-entry'),'blocked '+scenario);
+      await sleep(80);
+      assert.equal(home(),null,scenario);
+    }
+    assert.equal(trial.exchanges,1);
+    assert.equal(count('/passport/config'),scenario==='wrong-id'?0:1,scenario);
+    assert.equal(count('/passport','POST'),['race','enabled'].includes(scenario)?1:0,scenario);
+    assert.equal(count('/early/signup','POST'),0);
+    const stored=trial.snapshot();
+    if(scenario!=='enabled')assert(!Object.keys(stored).some(k=>k.includes('antarctic-visa.v1.')),scenario);
+    assert.deepEqual(trial.errors,[]);
+   }finally{trial.dom.window.close()}
+  }
+  checks.push('Paused enrollment permits authorized play without a registration write. Tests also cover a late pause, enabled enrollment, wrong chain, failed access, pending consent, identity mismatch and generic outage.');
+ }
  held=open({signedIn:false,unavailable:true});
  await waitFor(()=>held.d.body.textContent.includes('The account service is unavailable'),'unavailable-service entry');
  assert.equal(held.d.querySelector('.home-chaturanga'),null);assert.equal(held.authOpens.length,0);

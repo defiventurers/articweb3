@@ -55,6 +55,35 @@ def drills(files):
             for state in [step['before'],*[a['after'] for a in step['choices']]]:
                 for p in state:check('assets/'+p['sprite'] in files,'Missing sprite')
     return 'const positions = '+compact(data).decode()+';\n'+(ROOT/'drills.js').read_text()+'\n'
+def passport_hold(raw):
+    """Defer only a confirmed pause. Preserve existing identity, play access and consent checks."""
+    js=raw.decode()
+    def sub(old,new):
+        nonlocal js
+        js=change(js,old,new)
+    # Propagate one typed signal through both layers of the retained HTTP client.
+    # A generic outage, stale session or string match must never select this path.
+    sub("{status:a.status}", """{status:a.status,passportHold:a.status===503&&
+      (e==='/passport/config'||(e==='/passport'&&t==='POST'))&&
+      s.code==='LAUNCH_RESET_PAUSED'&&s.paused===true}""")
+    sub("{status:e.status}", "{status:e.status,passportHold:e.passportHold===true}")
+    sub("      let name = String(identity.displayName", """      const config = await cloudRequest('/passport/config', {token});
+      if (!active) return;
+      if (config?.registration !== true || config.chainId !== identity.wallet.chainId) {
+       throw Error('Passport registration is unavailable for this network.');
+      }
+      let name = String(identity.displayName""")
+    sub("     if (active) setState({accountId, record: cached, checking: false, error: error.message});",
+        """     if (active) setState({accountId, record: cached, checking: false,
+       paused: error.passportHold === true, error: error.passportHold === true ? '' : error.message});""")
+    sub("   error: current?.error || '',", """   paused: !!accountId && current?.paused === true,
+   error: current?.error || '',""")
+    sub("!l.record&&akDeferredPassport!==c.accountId", "!l.record&&!l.paused&&akDeferredPassport!==c.accountId")
+    sub(" function PendingPassport({visa}) {", """ function PendingPassport({visa}) {
+  if (visa.paused) return h('div', null,
+   h('p', {role:'status'}, 'New Passport registration is paused. You can keep playing with your account.'),
+   h('button', {className:'secondary full', onClick:visa.retry}, 'Check availability'));""")
+    return js.encode()
 def adapt(files):
     js=files[GAMES+'games.js'].decode()
     def sub(old,new):
@@ -87,12 +116,13 @@ def adapt(files):
     sub("if (!dialog.open) return false;", "if (!dialog.open) return false;\n    if (leavePractice()) return true;")
     files[GAMES+'games.js']=js.encode()
     files[GAMES+'games.css']+=b'\n'+(ROOT/'reader.css').read_bytes()+b'\n'+(ROOT/'drills.css').read_bytes()
-    files['assets/app.js']=change(files['assets/app.js'],b'versionName:`5.12.1`,versionCode:121',b'versionName:`5.12.3`,versionCode:123')
-    files['assets/game-assets-sw.js']=change(files['assets/game-assets-sw.js'],b'5.12.1-fonso',b'5.12.3-fonso')
+    files['assets/app.js']=change(files['assets/app.js'],b'versionName:`5.12.1`,versionCode:121',b'versionName:`5.12.4`,versionCode:124')
+    files['assets/app.js']=passport_hold(files['assets/app.js'])
+    files['assets/game-assets-sw.js']=change(files['assets/game-assets-sw.js'],b'5.12.1-fonso',b'5.12.4-fonso')
     for path in ('assets/app-version.json','assets/game-assets.json'):
         doc=json.loads(files[path]);check(doc['version']=='5.12.1','Unexpected embedded version')
-        doc['version']='5.12.3'
+        doc['version']='5.12.4'
         if 'assets' in doc:
             for r in doc['assets']:r['bytes']=len(files['assets/'+r['url']])
-        else:doc['versionCode']=123
+        else:doc['versionCode']=124
         files[path]=compact(doc)

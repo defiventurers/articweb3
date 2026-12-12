@@ -12,7 +12,7 @@ def bundle(kit,folder):
     report=json.loads((folder/'build.json').read_text())
     apk=folder/'unsigned.apk'
     check(digest(apk.read_bytes())==report['unsignedSha256'] and report['baseSha256']==BASE,'APK input mismatch')
-    check((report['version'],report['code'])==('5.12.3',123),'Build version')
+    check((report['version'],report['code'])==('5.12.4',124),'Build version')
     out=folder/'unsigned.aab'
     check(not out.exists(),'AAB already exists')
     with tempfile.TemporaryDirectory() as temp:
@@ -24,8 +24,8 @@ def bundle(kit,folder):
         # The pinned proto uses a single-byte int for versionCode. Match the
         # complete attribute tail, including the resource id and typed value.
         field=b'versionCode"\x00(\x9b\x84\x84\x082\x04:\x020'
-        xml=change(proto.pop('AndroidManifest.xml'),field+bytes([121]),field+bytes([123]))
-        proto['manifest/AndroidManifest.xml']=change(xml,b'5.12.1',b'5.12.3')
+        xml=change(proto.pop('AndroidManifest.xml'),field+bytes([121]),field+bytes([124]))
+        proto['manifest/AndroidManifest.xml']=change(xml,b'5.12.1',b'5.12.4')
         proto['dex/classes.dex']=proto.pop('classes.dex')
         with zipfile.ZipFile(apk) as z:
             check({n:digest(z.read(n)) for n in z.namelist()}==report['sha256ByFile'],'APK data')
@@ -46,7 +46,7 @@ def bundle(kit,folder):
         app=root.find('application')
         main=app.find('activity')
         sdk=root.find('uses-sdk')
-        check(root.get('package')==APP and root.get(NS+'versionName')=='5.12.3' and root.get(NS+'versionCode')=='123','AAB id')
+        check(root.get('package')==APP and root.get(NS+'versionName')=='5.12.4' and root.get(NS+'versionCode')=='124','AAB id')
         check(sdk.get(NS+'minSdkVersion')=='24' and sdk.get(NS+'targetSdkVersion')=='36','AAB SDK')
         check(app.get(NS+'label')=='FONSO' and app.get(NS+'allowBackup')=='false' and app.get(NS+'usesCleartextTraffic')=='false','Security policy')
         check(main.get(NS+'name')=='xyz.arcticdominion.play.MainActivity','Entry point')

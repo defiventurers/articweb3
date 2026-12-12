@@ -1,23 +1,23 @@
-# FONSO 5.12.2 · Heritage stories
+# FONSO 5.12.4 · Heritage stories
 
 **12 December 2026 IST · Private Android review candidate · No public release**
 
-The seven new books extend the retained Games v3 reader. They add 45 tales, 90 illustrated pages, 45 reading questions and 14 move questions. Chaturanga and Xiangqi retain their original 15 tales and 32 pages. Open the available hall in Adventure or its thumbnail in All Games. The second page of each tale has a discovery. Two tales per book also offer a move question. Under Sources, expand the hall entry to see the full illustration and costume study.
+The seven new books extend the retained Games v3 reader. They add 45 tales, 90 illustrated pages, 45 reading questions and 14 move questions. Chaturanga and Xiangqi retain their original 15 tales and 32 pages. Open the available hall in Adventure or its thumbnail in All Games. The second page of each tale has a discovery. Two tales per book also offer a move question and a guided board. Select Play the position to make moves, use the large controls, reset or return to the same page. Under Sources, expand the hall entry to see the full illustration and costume study.
 
 The original colour-based dialogue and stable host IDs are preserved without choosing new public names. The wardrobe illustrations are fictional. The books label historical backdrops, documented evidence, game variants, reconstructions and Lantern Harbor stories separately. The code keeps all exercises isolated from accounts, saved games, rewards, unlocks, legal targets and turn handling.
 
 ## Source and scope
 
-- GitHub base main at 55b21462a73199cd699fd8d8df26a822deaa8038. The FONSO native shell and Auth Tab source came from [46cad12](https://github.com/defiventurers/articweb3/commit/46cad1209fde9692d5ce357d62df6688e952d449). The signed 5.12.1 APK is the pinned input. The Android package is antarcticgaming.co.fonso, version code 122, minimum API 24, target API 36.
-- The separate web entry frontend/src/main.jsx and the WebSocket service bootstrapped by server/allGamesBackendBootstrap.js are unchanged. The retained Android entry loads assets/index.html and assets/app.js, whose Games frame opens assets/games-v3/index.html. The build updates the existing story renderer and its CSS. The parent bridge, source-native pieces, workers, launcher, local transfer and native DEX remain byte-identical.
+- GitHub base main at 55b21462a73199cd699fd8d8df26a822deaa8038. The FONSO native shell and Auth Tab source came from [46cad12](https://github.com/defiventurers/articweb3/commit/46cad1209fde9692d5ce357d62df6688e952d449). The signed 5.12.1 APK is the pinned input. The Android package is antarcticgaming.co.fonso, version code 124, minimum API 24, target API 36.
+- The separate web entry frontend/src/main.jsx and the WebSocket service bootstrapped by server/allGamesBackendBootstrap.js are unchanged. The retained Android entry loads assets/index.html and assets/app.js, whose Games frame opens assets/games-v3/index.html. The build updates the story renderer, its CSS and the Passport registration pause handler. See the [5.12.4 checkpoint](RELEASE-5.12.4.md) for upgrade tests and live gates. The parent bridge, source-native pieces, workers, launcher, local transfer and native DEX remain byte-identical.
 - Each book has a square card, a hall view, a costume and a unique illustration for each page. The images directory contains 111 app WebPs. The social directory has 63 additional WebPs for full-size cover art, rendered carousel stills and Reel frames. Its 45 scripts are draft narration and shot lists. No media has been posted. No rejected alternatives, private inputs, signing files, full APKs or company records are in this change.
-- The exercise tests use arranged positions from the hashed 5.12.1 workers, both standalone rules modules and controlled in-memory access to the test engines. The app presents two-choice questions. Full practice-board integration remains separate. The transfer check starts at the compulsory claim. The Han checks cover the Red activation scenario. Neither establishes tournament completeness. The Cờ Tư Lệnh example is specific to the current practice profile.
+- The exercise tests use arranged positions from the hashed 5.12.1 workers, both standalone rules modules and controlled in-memory access to the test engines. The app offers questions and playable guided positions generated from those workers. These exercises have selected solutions and automatic replies. Full open-ended matches remain in the regular play modes. The transfer check starts at the compulsory claim. The Han checks cover the Red activation scenario. Neither establishes tournament completeness. The Cờ Tư Lệnh example is specific to the current practice profile.
 
 ## Reproduce privately
 
 Use Python 3.11+, JDK 17+ and Node 24 on Linux. Supply the original FONSO-v5.12.1-auth-tab-signed.apk and fonso-auth-native-46cad120.zip from its authorized private kit. Input hashes, manifest version, compiled assets, XML differences, alignment, archive integrity and certificate identity are checked before writing a new unsigned candidate. The versioned builder refuses an existing output path. It never signs or publishes.
 
-Run from the repository root. Point BASE, KIT and WORK to private paths outside the checkout. Use the locked build-deps installation for the retained tests and a local Playwright installation with Chromium for the browser test.
+Run from the repository root. Set OLDER_ASSETS to the extracted assets of signed 5.12.1, 5.12.2 or 5.12.3. Set CHROMIUM_PATH if needed. Point BASE, KIT and WORK to private paths outside the checkout. Use the locked build-deps installation for the retained tests and a local Playwright installation with Chromium for the browser test.
 
 ```sh
 MOBILE=mobile/arctic-play
@@ -30,9 +30,13 @@ npm ci --prefix "$MOBILE/build-deps" --ignore-scripts --no-audit --no-fund
 node "$MOBILE/tests/recovered-games.mjs" "$A"
 node "$MOBILE/tests/recovered-acceptance.mjs" "$A"
 node "$H/test-reader.cjs" "$A" "$WORK/browser"
+node "$H/test-drills.cjs" "$A" "$WORK/boards"
+node "$H/test-profile.cjs" "$A"
+FONSO_UPGRADE_FROM="$OLDER_ASSETS" node "$MOBILE/tests/recovered-acceptance.mjs" "$A"
+python3 "$H/bundle.py" --kit "$KIT" --build "$WORK/build"
 ```
 
-Repeat against assets extracted from the signed candidate. The signed review APK is kept outside GitHub. Official Android build tools verified signatures v2 and v3, the single signer, alignment, manifest and payload. The verified unsigned SHA-256 is f6587c54bda5a46ac9e5be766f91f7fcc416e67562c6f3d29b55d1f1b7801ed1. The signed SHA-256 is 960a01d0ca5577d07b51d6460c752e6bce2d74d11d7d4507453480860a2cb385.
+Repeat against assets extracted from the signed candidate. The signed review APK is kept outside GitHub. Official Android build tools verified signatures v2 and v3, the single signer, alignment, manifest and payload. The [checkpoint](RELEASE-5.12.4.md) lists unsigned and signed hashes, validation and the retained certificate. After private signing, verify the AAB with bundletool and jarsigner, then run java "$H/CheckBundle.java" "$SIGNED_AAB" "$CERT_SHA256" with the recorded certificate digest. Keep all credentials outside the checkout.
 
 ## Evidence review
 
@@ -40,4 +44,4 @@ Selected sources were rechecked for the seven books. The Japanese record of the 
 
 ## Release holds and rollback
 
-IN PROGRESS for independent source and cultural review and physical QA. AWAITING FOUNDER for final public art, naming, rights and release decisions. The next checks are an in-place upgrade over FONSO 5.12.1 on a real Android device with a preserved practice save, safe areas, Auth Tab and fallback, existing Passport recovery, real multiplayer with reconnect and launch monitoring. The legacy xyz.arcticdominion.play app has a different identity. Never uninstall it or clear its data for this test. Retain the original signed APK and saved state. Revert the isolated content changes and build a higher code with the original signing identity if an installed update must be rolled back. No forced downgrade. No Play rollout, AAB submission, account creation, deployment, mint, or main merge is authorized by this review.
+The [release checkpoint](RELEASE-5.12.4.md) records conditional art approval, remaining independent reviews, the device retest and a data-preserving rollback. Public release remains held.
