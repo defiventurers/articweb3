@@ -1,0 +1,302 @@
+[
+  {
+    "tale": "sanyou-t01",
+    "opening": "Where does friend three sit?",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "sanyou-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Where does friend three sit?",
+        "overlay": "Where does friend three sit?"
+      },
+      {
+        "seconds": "3–10",
+        "art": "sanyou-t01",
+        "frame": "Green carries a third padded stool towards a study table.",
+        "voice": "Two friends face each other. The third has nowhere to put an elbow. This game makes room.",
+        "overlay": "Make room at the edge"
+      },
+      {
+        "seconds": "10–15",
+        "art": "sanyou-t01b",
+        "frame": "Blue studies a reading cabinet with a rolled paper in its upper slot.",
+        "voice": "Blue says “I brought my own stool.”",
+        "overlay": "I brought my own stool."
+      },
+      {
+        "seconds": "15–22",
+        "art": "sanyou-t01b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "Accounts associate Three Friends Chess with Zheng Jinde in Qing China. Its exact year remains uncertain.",
+        "overlay": "A name beside the game"
+      },
+      {
+        "seconds": "22–26",
+        "art": "sanyou-hero",
+        "frame": "Return to the hall.",
+        "voice": "Who gets the third stool?",
+        "overlay": "Who gets the third stool?"
+      }
+    ],
+    "sound": "Wind at the shutters, a pulley squeak, then a small chime.",
+    "carousel": [
+      "Where does friend three sit?",
+      "Two friends face each other. The third has nowhere to put an elbow. This game makes room.",
+      "Accounts associate Three Friends Chess with Zheng Jinde in Qing China. Its exact year remains uncertain.",
+      "Who gets the third stool?"
+    ],
+    "caption": "San You Qi · Qing attribution · Regional variant. Two friends face each other. The third has nowhere to put an elbow. This game makes room. Accounts associate Three Friends Chess with Zheng Jinde in Qing China. Its exact year remains uncertain. Who gets the third stool?",
+    "duration": 26
+  },
+  {
+    "tale": "sanyou-t02",
+    "opening": "What’s inside the second drawer?",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "sanyou-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "What’s inside the second drawer?",
+        "overlay": "What’s inside the second drawer?"
+      },
+      {
+        "seconds": "3–10",
+        "art": "sanyou-t02",
+        "frame": "Blue raises a case lid to reveal a pennant and a glowing lamp.",
+        "voice": "One unusual piece is called Flag. Its neighbour sounds like something you’d keep away from cloth.",
+        "overlay": "Something among the familiar pieces"
+      },
+      {
+        "seconds": "10–15",
+        "art": "sanyou-t02b",
+        "frame": "Green holds up a lit lantern beside a dark folded pennant.",
+        "voice": "Green says “Fire? In the same box?”",
+        "overlay": "Fire? In the same box?"
+      },
+      {
+        "seconds": "15–22",
+        "art": "sanyou-t02b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "Flag and Fire are both names from this game. Our lantern is a memory aid.",
+        "overlay": "Another name in the box"
+      },
+      {
+        "seconds": "22–26",
+        "art": "sanyou-hero",
+        "frame": "Return to the hall.",
+        "voice": "Which name will you remember tomorrow?",
+        "overlay": "Which name will you remember tomorrow?"
+      }
+    ],
+    "sound": "Wind at the shutters, a pulley squeak, then a small chime.",
+    "carousel": [
+      "What’s inside the second drawer?",
+      "One unusual piece is called Flag. Its neighbour sounds like something you’d keep away from cloth.",
+      "Flag and Fire are both names from this game. Our lantern is a memory aid.",
+      "Which name will you remember tomorrow?"
+    ],
+    "caption": "San You Qi · In the recorded variant tradition · Regional variant. One unusual piece is called Flag. Its neighbour sounds like something you’d keep away from cloth. Flag and Fire are both names from this game. Our lantern is a memory aid. Which name will you remember tomorrow?",
+    "duration": 26
+  },
+  {
+    "tale": "sanyou-t03",
+    "opening": "Count the places between mountains.",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "sanyou-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Count the places between mountains.",
+        "overlay": "Count the places between mountains."
+      },
+      {
+        "seconds": "3–10",
+        "art": "sanyou-t03",
+        "frame": "Green holds a tiny ridge near sunset while a folded ridge casts a shadow below.",
+        "voice": "Green makes one ridge from clay and one from paper. A bigger shadow changes the view.",
+        "overlay": "A mountain the light can climb"
+      },
+      {
+        "seconds": "10–15",
+        "art": "sanyou-t03b",
+        "frame": "Blue looks across a miniature relief of a wall, ridge and lit crossings.",
+        "voice": "Blue says “Did I add a crossing?”",
+        "overlay": "Did I add a crossing?"
+      },
+      {
+        "seconds": "15–22",
+        "art": "sanyou-t03b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "Our digital reconstruction has 156 intersections. Its connections decide where paths exist.",
+        "overlay": "Count the meeting places"
+      },
+      {
+        "seconds": "22–26",
+        "art": "sanyou-hero",
+        "frame": "Return to the hall.",
+        "voice": "Could you draw it without the hills?",
+        "overlay": "Could you draw it without the hills?"
+      }
+    ],
+    "sound": "Wind at the shutters, a pulley squeak, then a small chime.",
+    "carousel": [
+      "Count the places between mountains.",
+      "Green makes one ridge from clay and one from paper. A bigger shadow changes the view.",
+      "Our digital reconstruction has 156 intersections. Its connections decide where paths exist.",
+      "Could you draw it without the hills?"
+    ],
+    "caption": "San You Qi · FONSO reconstruction · Reconstruction. Green makes one ridge from clay and one from paper. A bigger shadow changes the view. Our digital reconstruction has 156 intersections. Its connections decide where paths exist. Could you draw it without the hills?",
+    "duration": 26
+  },
+  {
+    "tale": "sanyou-t04",
+    "opening": "A route made of string?",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "sanyou-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "A route made of string?",
+        "overlay": "A route made of string?"
+      },
+      {
+        "seconds": "3–10",
+        "art": "sanyou-t04",
+        "frame": "Blue points along a painted landscape map beside a hanging lantern.",
+        "voice": "Through one window you see a sea. From the next, a wall comes into view.",
+        "overlay": "Water from one window"
+      },
+      {
+        "seconds": "10–15",
+        "art": "sanyou-t04b",
+        "frame": "Green stretches a cord over a miniature ridge, wall and water basin.",
+        "voice": "Green says “My string went straight over!”",
+        "overlay": "My string went straight over!"
+      },
+      {
+        "seconds": "15–22",
+        "art": "sanyou-t04b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "A string can cross the model easily. A piece needs a legal route in the selected edition.",
+        "overlay": "Read the edge first"
+      },
+      {
+        "seconds": "22–26",
+        "art": "sanyou-hero",
+        "frame": "Return to the hall.",
+        "voice": "Which obstacle caught your eye first?",
+        "overlay": "Which obstacle caught your eye first?"
+      }
+    ],
+    "sound": "Wind at the shutters, a pulley squeak, then a small chime.",
+    "carousel": [
+      "A route made of string?",
+      "Through one window you see a sea. From the next, a wall comes into view.",
+      "A string can cross the model easily. A piece needs a legal route in the selected edition.",
+      "Which obstacle caught your eye first?"
+    ],
+    "caption": "San You Qi · FONSO reconstruction · Reconstruction. Through one window you see a sea. From the next, a wall comes into view. A string can cross the model easily. A piece needs a legal route in the selected edition. Which obstacle caught your eye first?",
+    "duration": 26
+  },
+  {
+    "tale": "sanyou-t05",
+    "opening": "Remember a flash or a flutter?",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "sanyou-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Remember a flash or a flutter?",
+        "overlay": "Remember a flash or a flutter?"
+      },
+      {
+        "seconds": "3–10",
+        "art": "sanyou-t05",
+        "frame": "Green opens a pair of drawers in a twilight study.",
+        "voice": "One guest recalls a golden light. Another remembers something red catching in the breeze.",
+        "overlay": "Which light did you see?"
+      },
+      {
+        "seconds": "10–15",
+        "art": "sanyou-t05b",
+        "frame": "Blue folds a plain red pennant on a table beside a lamp.",
+        "voice": "Blue says “Can you name both with your eyes closed?”",
+        "overlay": "Can you name both with your eyes closed?"
+      },
+      {
+        "seconds": "15–22",
+        "art": "sanyou-t05b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "The lantern reminds us of Fire. The folding cloth reminds us of Flag. Both are story clues.",
+        "overlay": "Give the lights their names"
+      },
+      {
+        "seconds": "22–26",
+        "art": "sanyou-hero",
+        "frame": "Return to the hall.",
+        "voice": "Invent a clue using sound alone.",
+        "overlay": "Invent a clue using sound alone."
+      }
+    ],
+    "sound": "Wind at the shutters, a pulley squeak, then a small chime.",
+    "carousel": [
+      "Remember a flash or a flutter?",
+      "One guest recalls a golden light. Another remembers something red catching in the breeze.",
+      "The lantern reminds us of Fire. The folding cloth reminds us of Flag. Both are story clues.",
+      "Invent a clue using sound alone."
+    ],
+    "caption": "San You Qi · FONSO discovery · Reconstruction. One guest recalls a golden light. Another remembers something red catching in the breeze. The lantern reminds us of Fire. The folding cloth reminds us of Flag. Both are story clues. Invent a clue using sound alone.",
+    "duration": 26
+  },
+  {
+    "tale": "sanyou-t06",
+    "opening": "Three friends. Two bowls.",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "sanyou-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Three friends. Two bowls.",
+        "overlay": "Three friends. Two bowls."
+      },
+      {
+        "seconds": "3–10",
+        "art": "sanyou-t06",
+        "frame": "Green appears in an observatory window over a steaming bowl with reflections on either side.",
+        "voice": "Supper is going cold in the observatory. Green can find only two places to eat.",
+        "overlay": "One place too few"
+      },
+      {
+        "seconds": "10–15",
+        "art": "sanyou-t06b",
+        "frame": "Green holds a third steaming bowl outside a row of warm windows.",
+        "voice": "Green says “Who put a latch under the stars?”",
+        "overlay": "Who put a latch under the stars?"
+      },
+      {
+        "seconds": "15–22",
+        "art": "sanyou-t06b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "A chart swings aside. A third window opens on the valley and the friends finally see one another.",
+        "overlay": "The third window opens"
+      },
+      {
+        "seconds": "22–26",
+        "art": "sanyou-hero",
+        "frame": "Return to the hall.",
+        "voice": "Who always saves you a seat?",
+        "overlay": "Who always saves you a seat?"
+      }
+    ],
+    "sound": "Wind at the shutters, a pulley squeak, then a small chime.",
+    "carousel": [
+      "Three friends. Two bowls.",
+      "Supper is going cold in the observatory. Green can find only two places to eat.",
+      "A chart swings aside. A third window opens on the valley and the friends finally see one another.",
+      "Who always saves you a seat?"
+    ],
+    "caption": "San You Qi · Tonight in Lantern Harbor · Mascot fiction. Supper is going cold in the observatory. Green can find only two places to eat. A chart swings aside. A third window opens on the valley and the friends finally see one another. Who always saves you a seat?",
+    "duration": 26
+  }
+]

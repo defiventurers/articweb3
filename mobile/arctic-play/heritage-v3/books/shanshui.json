@@ -1,0 +1,440 @@
+{
+  "gameId": "shanshui",
+  "title": "Shanshui Xiangqi",
+  "hall": "Mountains & Rivers",
+  "tales": [
+    {
+      "id": "shanshui-t01",
+      "title": "Walk into a painting",
+      "navTitle": "Walk into a painting",
+      "date": "Late Tang and Song cultural backdrop",
+      "dateKind": "approximate",
+      "dateContext": "Landscape art is cultural context for the illustrator. It does not establish the age or origin of this board game.",
+      "label": "Historical backdrop",
+      "chapters": [
+        {
+          "id": "shanshui-t01-p01",
+          "title": "How far away is that ridge?",
+          "text": "On a paper landscape, a ridge a flipper's width away can feel like a day's walk. In China, landscape painting had become an independent genre by the late Tang. Later painters made mountains and retreats the subjects of pictures a viewer could linger over.",
+          "alt": "Green raises overlapping sheets painted with mountains against the evening light.",
+          "image": "assets/heritage/shanshui/shanshui-t01.webp",
+          "assetId": "shanshui-t01",
+          "claimIds": [
+            "shanshui-t01-c"
+          ],
+          "hostIds": [
+            "abster"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "abster"
+          ]
+        },
+        {
+          "id": "shanshui-t01-p02",
+          "title": "A painter's invitation",
+          "text": "Green holds a lamp behind two folded sheets of paper. A high peak appears, then a valley. The old art gives our studio a way to imagine mountains and water. The game in this book has its own much more recent reference.",
+          "alt": "Green watches a folded paper mountain cast an enormous pointed shadow.",
+          "image": "assets/heritage/shanshui/shanshui-t01b.webp",
+          "assetId": "shanshui-t01b",
+          "claimIds": [
+            "shanshui-t01-c"
+          ],
+          "hostIds": [
+            "abster"
+          ],
+          "interaction": "shanshui-d3",
+          "illustratorHostIds": [
+            "abster"
+          ],
+          "question": {
+            "question": "What inspired the illustration of distant ridges?",
+            "answers": [
+              "A dated record of the first match",
+              "Chinese landscape painting"
+            ],
+            "correctIndex": 1,
+            "success": "The art tradition inspired the scenery. It cannot settle the date of the game.",
+            "retry": "Look again. The art tradition inspired the scenery. It cannot settle the date of the game."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "Landscape art is cultural context for the illustrator. It does not establish the age or origin of this board game.",
+        "sources": [
+          {
+            "sourceId": "LAND",
+            "label": "Metropolitan Museum of Art, Landscape Painting in Chinese Art",
+            "url": "https://www.metmuseum.org/essays/landscape-painting-in-chinese-art",
+            "locator": "Opening paragraphs on late Tang and Song landscape"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    },
+    {
+      "id": "shanshui-t02",
+      "title": "Two minutes at the worktable",
+      "navTitle": "Two minutes at the worktable",
+      "date": "August 2024 · edition notes",
+      "dateKind": "publication",
+      "dateContext": "2024 is the publication date reported for the introductory video. Creator identity and invention date remain open.",
+      "label": "Edition reference",
+      "chapters": [
+        {
+          "id": "shanshui-t02-p01",
+          "title": "The diagram turns",
+          "text": "The project records a short basic-rules video from 棋行山水 as its source for Mountain & River Chess. The edition notes date that video to 28 August 2024. Blue watches a diagram change its orientation. The ridgeline seems to swing across the window. The rules on the paper stay put.",
+          "alt": "Blue turns a thin landscape sheet on a broad glowing worktable.",
+          "image": "assets/heritage/shanshui/shanshui-t02.webp",
+          "assetId": "shanshui-t02",
+          "claimIds": [
+            "shanshui-t02-c"
+          ],
+          "hostIds": [
+            "pengu"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "pengu"
+          ]
+        },
+        {
+          "id": "shanshui-t02-p02",
+          "title": "A date we can point to",
+          "text": "A video can have a publication date even when the designer's identity and the game's first evening of play remain uncertain. Blue writes the date on a removable slip for the archive. Blue leaves room on the shelf for a fuller rulebook.",
+          "alt": "Blue puts a paper slip on a spacious wooden shelf.",
+          "image": "assets/heritage/shanshui/shanshui-t02b.webp",
+          "assetId": "shanshui-t02b",
+          "claimIds": [
+            "shanshui-t02-c"
+          ],
+          "hostIds": [
+            "pengu"
+          ],
+          "interaction": "shanshui-d4",
+          "illustratorHostIds": [
+            "pengu"
+          ],
+          "question": {
+            "question": "What does 28 August 2024 date in the project record?",
+            "answers": [
+              "The first-ever match",
+              "An introductory rules video"
+            ],
+            "correctIndex": 1,
+            "success": "The source video has a date. The identity of the designer remains open here.",
+            "retry": "Look again. The source video has a date. The identity of the designer remains open here."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "2024 is the publication date reported for the introductory video. Creator identity and invention date remain open.",
+        "sources": [
+          {
+            "sourceId": "SHAN",
+            "label": "Shanshui Xiangqi · FONSO rules and source record",
+            "url": "https://github.com/defiventurers/articweb3/blob/55b21462a73199cd699fd8d8df26a822deaa8038/docs/game-builds/shanshui-xiangqi/RULES.md",
+            "locator": "Rules and original format"
+          },
+          {
+            "sourceId": "VIDEO",
+            "label": "棋行山水, 山水象棋 basic-rules video",
+            "url": "https://www.bilibili.com/video/BV1JqsKeuEGG/",
+            "locator": "2m35s basic-rules introduction, 28 August 2024, located via SHAN"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    },
+    {
+      "id": "shanshui-t03",
+      "title": "Two sorts of forward",
+      "navTitle": "Two sorts of forward",
+      "date": "Two-player source format",
+      "dateKind": "modern edition",
+      "dateContext": "The edition record attributes the two infantry directions to the original video.",
+      "label": "Regional variant",
+      "chapters": [
+        {
+          "id": "shanshui-t03-p01",
+          "title": "Listen for the terrain",
+          "text": "On this board mountain infantry and river infantry have different forward directions. Red cuts one paper ridge and lays a blue ribbon across it. If you point a flipper toward the ridge, you can feel how different that is from pointing toward the water.",
+          "alt": "Red points across a folded paper mountain cut by a straight blue strip.",
+          "image": "assets/heritage/shanshui/shanshui-t03.webp",
+          "assetId": "shanshui-t03",
+          "claimIds": [
+            "shanshui-t03-c"
+          ],
+          "hostIds": [
+            "retsba"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "retsba"
+          ]
+        },
+        {
+          "id": "shanshui-t03-p02",
+          "title": "The name travels with the piece",
+          "text": "A player who only says “forward” has left out a useful detail. Which infantry do they mean, and which army is it in? Say the piece's name first. Green sets two paper figures beside the painted ridge. “I’ll start by remembering which one belongs to the water.”",
+          "alt": "Green stands by two textured paper figures at a ridge and water’s edge.",
+          "image": "assets/heritage/shanshui/shanshui-t03b.webp",
+          "assetId": "shanshui-t03b",
+          "claimIds": [
+            "shanshui-t03-c"
+          ],
+          "hostIds": [
+            "retsba"
+          ],
+          "interaction": "shanshui-d5",
+          "illustratorHostIds": [
+            "abster"
+          ],
+          "question": {
+            "question": "Which two infantry names are associated with different forward directions?",
+            "answers": [
+              "Mountain and river",
+              "Flag and Fire"
+            ],
+            "correctIndex": 0,
+            "success": "The two terrain names belong to this edition. Exact destinations depend on the board position.",
+            "retry": "Look again. The two terrain names belong to this edition. Exact destinations depend on the board position."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "The edition record attributes the two infantry directions to the original video.",
+        "sources": [
+          {
+            "sourceId": "SHAN",
+            "label": "Shanshui Xiangqi · FONSO rules and source record",
+            "url": "https://github.com/defiventurers/articweb3/blob/55b21462a73199cd699fd8d8df26a822deaa8038/docs/game-builds/shanshui-xiangqi/RULES.md",
+            "locator": "Rules and original format"
+          },
+          {
+            "sourceId": "VIDEO",
+            "label": "棋行山水, 山水象棋 basic-rules video",
+            "url": "https://www.bilibili.com/video/BV1JqsKeuEGG/",
+            "locator": "2m35s basic-rules introduction, 28 August 2024, located via SHAN"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    },
+    {
+      "id": "shanshui-t04",
+      "title": "Four armies, two players",
+      "navTitle": "Four armies, two players",
+      "date": "Two-player source format",
+      "dateKind": "modern edition",
+      "dateContext": "Four armies share two human controllers.",
+      "label": "Regional variant",
+      "chapters": [
+        {
+          "id": "shanshui-t04-p01",
+          "title": "Two chairs are enough",
+          "text": "The original format documented for this edition puts four armies under two people. One controls Red and Purple, the other Blue and Green. Blue sets out two tea cups. Green brings back four. The first pair is for the humans. The armies can do without tea.",
+          "alt": "Blue pours tea into one of two visible white cups.",
+          "image": "assets/heritage/shanshui/shanshui-t04-alt.webp",
+          "assetId": "shanshui-t04-alt",
+          "claimIds": [
+            "shanshui-t04-c"
+          ],
+          "hostIds": [
+            "pengu"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "pengu"
+          ]
+        },
+        {
+          "id": "shanshui-t04-p02",
+          "title": "Wait your colour's turn",
+          "text": "The recorded order is Red, Blue, Purple, Green. A player who controls two armies still waits for the scheduled army. Imagine hearing the same voice speak twice in a round, from two different seats on a little stage. The voice stays the same. The role changes.",
+          "alt": "Red strings red, blue, purple and green ribbons along a bar.",
+          "image": "assets/heritage/shanshui/shanshui-t04b.webp",
+          "assetId": "shanshui-t04b",
+          "claimIds": [
+            "shanshui-t04-c"
+          ],
+          "hostIds": [
+            "pengu"
+          ],
+          "interaction": "shanshui-d1",
+          "illustratorHostIds": [
+            "retsba"
+          ],
+          "question": {
+            "question": "In the two-player source format, who controls Purple?",
+            "answers": [
+              "The person who also controls Red.",
+              "A third independent player."
+            ],
+            "correctIndex": 0,
+            "success": "Red and Purple share a controller. Blue and Green share the other.",
+            "retry": "Look again. Four armies share two human controllers."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "Four armies share two human controllers.",
+        "sources": [
+          {
+            "sourceId": "SHAN",
+            "label": "Shanshui Xiangqi · FONSO rules and source record",
+            "url": "https://github.com/defiventurers/articweb3/blob/55b21462a73199cd699fd8d8df26a822deaa8038/docs/game-builds/shanshui-xiangqi/RULES.md",
+            "locator": "Rules and original format"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    },
+    {
+      "id": "shanshui-t05",
+      "title": "Two extra stools",
+      "navTitle": "Two extra stools",
+      "date": "FONSO four-player edition",
+      "dateKind": "modern edition",
+      "dateContext": "Four people, one per army, is FONSO’s adaptation.",
+      "label": "Modern adaptation",
+      "chapters": [
+        {
+          "id": "shanshui-t05-p01",
+          "title": "Hand a friend the second colour",
+          "text": "Now bring in the other two stools. FONSO's four-player adaptation gives each army to one person, with fixed diagonal allies. The four colours were already here. What changes is how many people get to answer when one colour's turn comes around.",
+          "alt": "Green opens a pair of folding stools beside a set table.",
+          "image": "assets/heritage/shanshui/shanshui-t05.webp",
+          "assetId": "shanshui-t05",
+          "claimIds": [
+            "shanshui-t05-c"
+          ],
+          "hostIds": [
+            "abster"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "abster"
+          ]
+        },
+        {
+          "id": "shanshui-t05-p02",
+          "title": "Who is across from me?",
+          "text": "Each pair still plays as a team. Before anyone reaches for a piece, ask your group to do one small thing. Name the ally across the board. Then name the person who would have controlled that same army in the two-player format.",
+          "alt": "Blue unrolls a paper sheet at a desk beside stools joined by a cord.",
+          "image": "assets/heritage/shanshui/shanshui-t05b.webp",
+          "assetId": "shanshui-t05b",
+          "claimIds": [
+            "shanshui-t05-c"
+          ],
+          "hostIds": [
+            "abster"
+          ],
+          "interaction": "shanshui-d2",
+          "illustratorHostIds": [
+            "pengu"
+          ],
+          "question": {
+            "question": "Which format is a FONSO adaptation?",
+            "answers": [
+              "Two people, each controlling two armies.",
+              "Four people, one per army, in fixed pairs."
+            ],
+            "correctIndex": 1,
+            "success": "The project distinguishes the four-seat 2v2 adaptation from the two-seat source format.",
+            "retry": "Look again. Four people, one per army, is FONSO’s adaptation."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "Four people, one per army, is FONSO’s adaptation.",
+        "sources": [
+          {
+            "sourceId": "SHAN",
+            "label": "Shanshui Xiangqi · FONSO rules and source record",
+            "url": "https://github.com/defiventurers/articweb3/blob/55b21462a73199cd699fd8d8df26a822deaa8038/docs/game-builds/shanshui-xiangqi/RULES.md",
+            "locator": "Rules and original format"
+          },
+          {
+            "sourceId": "CAT",
+            "label": "FONSO · selected game edition",
+            "url": "",
+            "locator": "Shanshui Xiangqi"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    },
+    {
+      "id": "shanshui-t06",
+      "title": "The river rolls up",
+      "navTitle": "The river rolls up",
+      "date": "Tonight in Lantern Harbor",
+      "dateKind": "modern edition",
+      "dateContext": "Original Lantern Harbor fiction.",
+      "label": "Mascot fiction",
+      "chapters": [
+        {
+          "id": "shanshui-t06-p01",
+          "title": "The mountain fits in a drawer",
+          "text": "When the studio closes, Green parts the sheets one at a time. The mountain flattens. The river rolls into a ribbon small enough to fit beside the brushes. All afternoon they looked too large to cross. Now both fit in a shallow drawer.",
+          "alt": "Green rolls a blue ribbon beside folded mountains in a drawer.",
+          "image": "assets/heritage/shanshui/shanshui-t06.webp",
+          "assetId": "shanshui-t06",
+          "claimIds": [
+            "shanshui-t06-c"
+          ],
+          "hostIds": [
+            "abster"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "abster"
+          ]
+        },
+        {
+          "id": "shanshui-t06-p02",
+          "title": "A view to take home",
+          "text": "Blue has kept one narrow strip of blue paper. He folds it into a loop and gives it to the next visitor. Held up to the eye, it frames a faraway mountain through the real window. “Your turn,” he says. “Choose where to look.”",
+          "alt": "Green looks through a blue paper loop framing a distant peak.",
+          "image": "assets/heritage/shanshui/shanshui-t06b.webp",
+          "assetId": "shanshui-t06b",
+          "claimIds": [
+            "shanshui-t06-c"
+          ],
+          "hostIds": [
+            "abster"
+          ],
+          "interaction": "shanshui-d6",
+          "illustratorHostIds": [
+            "abster"
+          ],
+          "question": {
+            "question": "How does the visitor frame a real mountain?",
+            "answers": [
+              "Unroll a game board.",
+              "Look through a loop of paper."
+            ],
+            "correctIndex": 1,
+            "success": "A strip from the painted river becomes a tiny viewfinder.",
+            "retry": "Look again. A strip from the painted river becomes a tiny viewfinder."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "Original Lantern Harbor fiction.",
+        "sources": [
+          {
+            "sourceId": "FIC",
+            "label": "Original Lantern Harbor fiction",
+            "url": "",
+            "locator": "The river rolls up"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    }
+  ],
+  "heroAlt": "Green lifts translucent paper above a layered mountain and river model."
+}

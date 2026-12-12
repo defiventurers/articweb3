@@ -1,0 +1,452 @@
+[
+  {
+    "tale": "shogi-t01",
+    "opening": "What year is this piece?",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "shogi-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "What year is this piece?",
+        "overlay": "What year is this piece?"
+      },
+      {
+        "seconds": "3–10",
+        "art": "shogi-t01",
+        "frame": "The green observer lifts a pale wedge above a soil tray beside a separate spindle.",
+        "voice": "A date came out of the earth at Nara. The shogi pieces had neighbours marked 1058.",
+        "overlay": "A piece in the soil"
+      },
+      {
+        "seconds": "10–15",
+        "art": "shogi-t01b",
+        "frame": "The blue observer indicates a spindle and a wedge set on separate dishes in an archive.",
+        "voice": "Blue says “So the whole game has a birthday?”",
+        "overlay": "So the whole game has a birthday?"
+      },
+      {
+        "seconds": "15–22",
+        "art": "shogi-t01b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "The date tells us about the find. Its beginnings are harder to pin down.",
+        "overlay": "What can a date prove?"
+      },
+      {
+        "seconds": "22–26",
+        "art": "shogi-hero",
+        "frame": "Return to the hall.",
+        "voice": "What would you put on the museum label?",
+        "overlay": "What would you put on the museum label?"
+      }
+    ],
+    "sound": "Paper screen sliding, one wooden click, then a soft bell.",
+    "carousel": [
+      "What year is this piece?",
+      "A date came out of the earth at Nara. The shogi pieces had neighbours marked 1058.",
+      "The date tells us about the find. Its beginnings are harder to pin down.",
+      "What would you put on the museum label?"
+    ],
+    "caption": "Shogi · 1058-associated excavation context · Archaeological evidence. A date came out of the earth at Nara. The shogi pieces had neighbours marked 1058. The date tells us about the find. Its beginnings are harder to pin down. What would you put on the museum label?",
+    "duration": 26
+  },
+  {
+    "tale": "shogi-t02",
+    "opening": "A thousand-year-old humblebrag?",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "shogi-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "A thousand-year-old humblebrag?",
+        "overlay": "A thousand-year-old humblebrag?"
+      },
+      {
+        "seconds": "3–10",
+        "art": "shogi-t02",
+        "frame": "A blue guide holds up a blank scroll with a fan and flute on the veranda table.",
+        "voice": "In an eleventh-century satire, someone lists a dazzling set of talents. Shogi makes the list.",
+        "overlay": "A game among the arts"
+      },
+      {
+        "seconds": "10–15",
+        "art": "shogi-t02b",
+        "frame": "The pink guide sits with a fan, flute and rolled scroll.",
+        "voice": "Pink says “Did he mention his losses?”",
+        "overlay": "Did he mention his losses?"
+      },
+      {
+        "seconds": "15–22",
+        "art": "shogi-t02b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "The joke works because a reader could recognise the game. Its rules stay off the page.",
+        "overlay": "An accomplished show-off"
+      },
+      {
+        "seconds": "22–26",
+        "art": "shogi-hero",
+        "frame": "Return to the hall.",
+        "voice": "What game goes on your list?",
+        "overlay": "What game goes on your list?"
+      }
+    ],
+    "sound": "Paper screen sliding, one wooden click, then a soft bell.",
+    "carousel": [
+      "A thousand-year-old humblebrag?",
+      "In an eleventh-century satire, someone lists a dazzling set of talents. Shogi makes the list.",
+      "The joke works because a reader could recognise the game. Its rules stay off the page.",
+      "What game goes on your list?"
+    ],
+    "caption": "Shogi · c. 1058–1064 literary record · Written record. In an eleventh-century satire, someone lists a dazzling set of talents. Shogi makes the list. The joke works because a reader could recognise the game. Its rules stay off the page. What game goes on your list?",
+    "duration": 26
+  },
+  {
+    "tale": "shogi-t03",
+    "opening": "An elephant in shogi?",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "shogi-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "An elephant in shogi?",
+        "overlay": "An elephant in shogi?"
+      },
+      {
+        "seconds": "3–10",
+        "art": "shogi-t03",
+        "frame": "Green opens a drawer containing a plain wedge and a separate toy elephant.",
+        "voice": "At Kōfuku-ji, somebody practised writing Suizō. The name means Drunk Elephant.",
+        "overlay": "A name in practice ink"
+      },
+      {
+        "seconds": "10–15",
+        "art": "shogi-t03b",
+        "frame": "The blue guide stands between an archive drawer and a single wooden wedge.",
+        "voice": "Blue says “Can we find the actual piece?”",
+        "overlay": "Can we find the actual piece?"
+      },
+      {
+        "seconds": "15–22",
+        "art": "shogi-t03b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "A different find yielded the wooden piece in a context associated with 1098. Two clues survived.",
+        "overlay": "A second royal piece"
+      },
+      {
+        "seconds": "22–26",
+        "art": "shogi-hero",
+        "frame": "Return to the hall.",
+        "voice": "Which clue would you display first?",
+        "overlay": "Which clue would you display first?"
+      }
+    ],
+    "sound": "Paper screen sliding, one wooden click, then a soft bell.",
+    "carousel": [
+      "An elephant in shogi?",
+      "At Kōfuku-ji, somebody practised writing Suizō. The name means Drunk Elephant.",
+      "A different find yielded the wooden piece in a context associated with 1098. Two clues survived.",
+      "Which clue would you display first?"
+    ],
+    "caption": "Shogi · 1058 writing and 1098-associated piece · Archaeological evidence. At Kōfuku-ji, somebody practised writing Suizō. The name means Drunk Elephant. A different find yielded the wooden piece in a context associated with 1098. Two clues survived. Which clue would you display first?",
+    "duration": 26
+  },
+  {
+    "tale": "shogi-t04",
+    "opening": "This board needs another room.",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "shogi-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "This board needs another room.",
+        "overlay": "This board needs another room."
+      },
+      {
+        "seconds": "3–10",
+        "art": "shogi-t04",
+        "frame": "Red holds an expanse of cloth spilling outside a snowy doorway.",
+        "voice": "A courtier wrote down a loss at large shogi in 1142. He left us a puzzle.",
+        "overlay": "A loss recorded at court"
+      },
+      {
+        "seconds": "10–15",
+        "art": "shogi-t04b",
+        "frame": "Blue bends to see the end of a long paper fold passing through a door.",
+        "voice": "Blue says “Where does the board end?”",
+        "overlay": "Where does the board end?"
+      },
+      {
+        "seconds": "15–22",
+        "art": "shogi-t04b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "Later variants grew enormous. We still can’t assign his match a particular later board.",
+        "overlay": "Open the other door"
+      },
+      {
+        "seconds": "22–26",
+        "art": "shogi-hero",
+        "frame": "Return to the hall.",
+        "voice": "How many pieces could you remember?",
+        "overlay": "How many pieces could you remember?"
+      }
+    ],
+    "sound": "Paper screen sliding, one wooden click, then a soft bell.",
+    "carousel": [
+      "This board needs another room.",
+      "A courtier wrote down a loss at large shogi in 1142. He left us a puzzle.",
+      "Later variants grew enormous. We still can’t assign his match a particular later board.",
+      "How many pieces could you remember?"
+    ],
+    "caption": "Shogi · 1142 and later medieval records · Written record. A courtier wrote down a loss at large shogi in 1142. He left us a puzzle. Later variants grew enormous. We still can’t assign his match a particular later board. How many pieces could you remember?",
+    "duration": 26
+  },
+  {
+    "tale": "shogi-t05",
+    "opening": "That silver just switched sides.",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "shogi-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "That silver just switched sides.",
+        "overlay": "That silver just switched sides."
+      },
+      {
+        "seconds": "3–10",
+        "art": "shogi-t05",
+        "frame": "Blue watches a small wooden piece poised above a table between two cushions.",
+        "voice": "In standard shogi, a captured silver waits in the captor’s hand. Watch its point.",
+        "overlay": "The captured silver"
+      },
+      {
+        "seconds": "10–15",
+        "art": "shogi-t05b",
+        "frame": "Red places a plain wood wedge on the table with a flipper.",
+        "voice": "Red says “I thought we’d said goodbye.”",
+        "overlay": "I thought we’d said goodbye."
+      },
+      {
+        "seconds": "15–22",
+        "art": "shogi-t05b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "On a later turn it can return unpromoted on a legal empty square, facing the other way.",
+        "overlay": "A different direction"
+      },
+      {
+        "seconds": "22–26",
+        "art": "shogi-hero",
+        "frame": "Return to the hall.",
+        "voice": "Would you play it straight away?",
+        "overlay": "Would you play it straight away?"
+      }
+    ],
+    "sound": "Paper screen sliding, one wooden click, then a soft bell.",
+    "carousel": [
+      "That silver just switched sides.",
+      "In standard shogi, a captured silver waits in the captor’s hand. Watch its point.",
+      "On a later turn it can return unpromoted on a legal empty square, facing the other way.",
+      "Would you play it straight away?"
+    ],
+    "caption": "Shogi · 15th–16th centuries, approximate · Documented history. In standard shogi, a captured silver waits in the captor’s hand. Watch its point. On a later turn it can return unpromoted on a legal empty square, facing the other way. Would you play it straight away?",
+    "duration": 26
+  },
+  {
+    "tale": "shogi-t06",
+    "opening": "Why celebrate on November seventeenth?",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "shogi-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Why celebrate on November seventeenth?",
+        "overlay": "Why celebrate on November seventeenth?"
+      },
+      {
+        "seconds": "3–10",
+        "art": "shogi-t06",
+        "frame": "Red pauses at the edge of a spare tatami room beside a low wooden stand.",
+        "voice": "Edo Castle once hosted elite shogi players. The occasion lived on in a curious way.",
+        "overlay": "Three professional houses"
+      },
+      {
+        "seconds": "10–15",
+        "art": "shogi-t06b",
+        "frame": "The pink observer lifts a folded formal collar beside an embroidered cushion.",
+        "voice": "Pink says “Do we have to dress up?”",
+        "overlay": "Do we have to dress up?"
+      },
+      {
+        "seconds": "15–22",
+        "art": "shogi-t06b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "Japan’s Shogi Day recalls that castle tradition. A family table works just as well.",
+        "overlay": "An evening at the castle"
+      },
+      {
+        "seconds": "22–26",
+        "art": "shogi-hero",
+        "frame": "Return to the hall.",
+        "voice": "Who gets your invitation?",
+        "overlay": "Who gets your invitation?"
+      }
+    ],
+    "sound": "Paper screen sliding, one wooden click, then a soft bell.",
+    "carousel": [
+      "Why celebrate on November seventeenth?",
+      "Edo Castle once hosted elite shogi players. The occasion lived on in a curious way.",
+      "Japan’s Shogi Day recalls that castle tradition. A family table works just as well.",
+      "Who gets your invitation?"
+    ],
+    "caption": "Shogi · Edo period, from 1612 · Documented history. Edo Castle once hosted elite shogi players. The occasion lived on in a curious way. Japan’s Shogi Day recalls that castle tradition. A family table works just as well. Who gets your invitation?",
+    "duration": 26
+  },
+  {
+    "tale": "shogi-t07",
+    "opening": "Where does a move begin?",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "shogi-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Where does a move begin?",
+        "overlay": "Where does a move begin?"
+      },
+      {
+        "seconds": "3–10",
+        "art": "shogi-t07",
+        "frame": "Green catches a curled shaving next to an upright pentagonal blank on a workbench.",
+        "voice": "Long before a player touches the board, a maker in Tendō shapes a piece of wood.",
+        "overlay": "Work to take home"
+      },
+      {
+        "seconds": "10–15",
+        "art": "shogi-t07b",
+        "frame": "A green guide leans along a row of polished wooden wedges catching the light.",
+        "voice": "Green says “I can still smell the shavings.”",
+        "overlay": "I can still smell the shavings."
+      },
+      {
+        "seconds": "15–22",
+        "art": "shogi-t07b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "In 1996, Tendō shogi pieces received national recognition as a traditional craft.",
+        "overlay": "The brush touches wood"
+      },
+      {
+        "seconds": "22–26",
+        "art": "shogi-hero",
+        "frame": "Return to the hall.",
+        "voice": "Which detail would you watch them make?",
+        "overlay": "Which detail would you watch them make?"
+      }
+    ],
+    "sound": "Paper screen sliding, one wooden click, then a soft bell.",
+    "carousel": [
+      "Where does a move begin?",
+      "Long before a player touches the board, a maker in Tendō shapes a piece of wood.",
+      "In 1996, Tendō shogi pieces received national recognition as a traditional craft.",
+      "Which detail would you watch them make?"
+    ],
+    "caption": "Shogi · Late Edo to 1996 and today · Living tradition. Long before a player touches the board, a maker in Tendō shapes a piece of wood. In 1996, Tendō shogi pieces received national recognition as a traditional craft. Which detail would you watch them make?",
+    "duration": 26
+  },
+  {
+    "tale": "shogi-t08",
+    "opening": "Two dates for one title?",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "shogi-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Two dates for one title?",
+        "overlay": "Two dates for one title?"
+      },
+      {
+        "seconds": "3–10",
+        "art": "shogi-t08",
+        "frame": "Red stands behind an editor’s desk with blank slips arranged under a reading lamp.",
+        "voice": "Kimura Yoshio won the deciding game in December 1937. Now check the title table.",
+        "overlay": "A title changes hands"
+      },
+      {
+        "seconds": "10–15",
+        "art": "shogi-t08b",
+        "frame": "Blue closes a book across from a red cushion in a sunlit room.",
+        "voice": "Blue says “Somebody turned the calendar!”",
+        "overlay": "Somebody turned the calendar!"
+      },
+      {
+        "seconds": "15–22",
+        "art": "shogi-t08b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "The association lists 1938 for the title. Each record answers a different question.",
+        "overlay": "A competition produces a Meijin"
+      },
+      {
+        "seconds": "22–26",
+        "art": "shogi-hero",
+        "frame": "Return to the hall.",
+        "voice": "Which date would you print on the photo?",
+        "overlay": "Which date would you print on the photo?"
+      }
+    ],
+    "sound": "Paper screen sliding, one wooden click, then a soft bell.",
+    "carousel": [
+      "Two dates for one title?",
+      "Kimura Yoshio won the deciding game in December 1937. Now check the title table.",
+      "The association lists 1938 for the title. Each record answers a different question.",
+      "Which date would you print on the photo?"
+    ],
+    "caption": "Shogi · 1924–1938 institutional changes · Documented history. Kimura Yoshio won the deciding game in December 1937. Now check the title table. The association lists 1938 for the title. Each record answers a different question. Which date would you print on the photo?",
+    "duration": 26
+  },
+  {
+    "tale": "shogi-t09",
+    "opening": "Can an upgrade disappear?",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "shogi-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Can an upgrade disappear?",
+        "overlay": "Can an upgrade disappear?"
+      },
+      {
+        "seconds": "3–10",
+        "art": "shogi-t09",
+        "frame": "Blue turns a large unmarked wedge on a dark cushion.",
+        "voice": "A shogi bishop can turn over when it promotes. Watch what happens after a capture.",
+        "overlay": "Turn the piece"
+      },
+      {
+        "seconds": "10–15",
+        "art": "shogi-t09b",
+        "frame": "Green watches a pale wedge tilt on a round stand beside the frozen harbor.",
+        "voice": "Green says “Which face comes back?”",
+        "overlay": "Which face comes back?"
+      },
+      {
+        "seconds": "15–22",
+        "art": "shogi-t09b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "The new owner gets the ordinary piece in hand. Some other pieces must promote in certain positions.",
+        "overlay": "What returns to the hand?"
+      },
+      {
+        "seconds": "22–26",
+        "art": "shogi-hero",
+        "frame": "Return to the hall.",
+        "voice": "Would you miss the extra power?",
+        "overlay": "Would you miss the extra power?"
+      }
+    ],
+    "sound": "Paper screen sliding, one wooden click, then a soft bell.",
+    "carousel": [
+      "Can an upgrade disappear?",
+      "A shogi bishop can turn over when it promotes. Watch what happens after a capture.",
+      "The new owner gets the ordinary piece in hand. Some other pieces must promote in certain positions.",
+      "Would you miss the extra power?"
+    ],
+    "caption": "Shogi · Modern standard rules, present-day coda · Living tradition. A shogi bishop can turn over when it promotes. Watch what happens after a capture. The new owner gets the ordinary piece in hand. Some other pieces must promote in certain positions. Would you miss the extra power?",
+    "duration": 26
+  }
+]

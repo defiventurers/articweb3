@@ -1,0 +1,422 @@
+{
+  "gameId": "co-tu-lenh",
+  "title": "Cờ Tư Lệnh",
+  "hall": "The Coastal Command Hall",
+  "tales": [
+    {
+      "id": "co-tu-lenh-t01",
+      "title": "A writer puts down his pen",
+      "navTitle": "A writer puts down his pen",
+      "date": "2010 recognition",
+      "dateKind": "historical event",
+      "dateContext": "The sports authority records recognition in November 2010.",
+      "label": "Documented history",
+      "chapters": [
+        {
+          "id": "co-tu-lenh-t01-p01",
+          "title": "The author and the game",
+          "text": "Blue is sorting the Harbor's shelves. Where should a game by a Vietnamese writer go? Nguyễn Quý Hải was a writer and a colonel, and he created Cờ Tư Lệnh. A Vietnamese sports authority records official recognition of his work on 16 November 2010.",
+          "alt": "Blue sets a pen beside a closed game case on a round table.",
+          "image": "assets/heritage/co-tu-lenh/co-tu-lenh-t01.webp",
+          "assetId": "co-tu-lenh-t01",
+          "claimIds": [
+            "co-tu-lenh-t01-c"
+          ],
+          "hostIds": [
+            "pengu"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "pengu"
+          ]
+        },
+        {
+          "id": "co-tu-lenh-t01-p02",
+          "title": "Open the box instead",
+          "text": "The title is commonly rendered Commander Chess. Imagine opening a box expecting the familiar outline of a horse and finding pieces representing a modern world of land, air and sea. The author's subject is part of the game. The two players at the table supply its decisions.",
+          "alt": "Blue opens a case containing a boat, paper glider and curved land model.",
+          "image": "assets/heritage/co-tu-lenh/co-tu-lenh-t01b.webp",
+          "assetId": "co-tu-lenh-t01b",
+          "claimIds": [
+            "co-tu-lenh-t01-c"
+          ],
+          "hostIds": [
+            "pengu"
+          ],
+          "interaction": "co-tu-lenh-d1",
+          "illustratorHostIds": [
+            "pengu"
+          ],
+          "question": {
+            "question": "Who created Cờ Tư Lệnh?",
+            "answers": [
+              "Nguyễn Quý Hải.",
+              "An anonymous ancient court."
+            ],
+            "correctIndex": 0,
+            "success": "Vietnam’s sports authority identifies the writer and colonel as creator.",
+            "retry": "Look again. The sports authority records recognition in November 2010."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "The sports authority records recognition in November 2010.",
+        "sources": [
+          {
+            "sourceId": "VN",
+            "label": "Vietnam sports authority, profile of Nguyễn Quý Hải",
+            "url": "https://tdtt.gov.vn/the-thao-trong-nuoc/id/14113/nguoi-thoi-hon-dat-nuoc-vao-co-tu-lenh",
+            "locator": "19 January 2013, introduction, photograph caption and recognition date"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    },
+    {
+      "id": "co-tu-lenh-t02",
+      "title": "The little audience",
+      "navTitle": "The little audience",
+      "date": "January 2013 report",
+      "dateKind": "historical event",
+      "dateContext": "A 2013 report depicts the author introducing the game to children.",
+      "label": "Documented history",
+      "chapters": [
+        {
+          "id": "co-tu-lenh-t02-p01",
+          "title": "Be small enough to ask",
+          "text": "A January 2013 article shows Nguyễn Quý Hải introducing the game to children. In the Harbor, Green has a question small enough to get the whole lesson going. “If I know the name of a piece, do I know everything it can do?”",
+          "alt": "Green leans from a small stool toward a wooden boat model.",
+          "image": "assets/heritage/co-tu-lenh/co-tu-lenh-t02.webp",
+          "assetId": "co-tu-lenh-t02",
+          "claimIds": [
+            "co-tu-lenh-t02-c"
+          ],
+          "hostIds": [
+            "abster"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "abster"
+          ]
+        },
+        {
+          "id": "co-tu-lenh-t02-p02",
+          "title": "Start by listening",
+          "text": "A name gives the players a place to start. The person teaching still has to explain what the piece may do on this particular board. Green puts away the big pointer, pulls a little stool up to the table, and waits for the answer.",
+          "alt": "Green reaches towards a small stool beside a box of teaching props.",
+          "image": "assets/heritage/co-tu-lenh/co-tu-lenh-t02b.webp",
+          "assetId": "co-tu-lenh-t02b",
+          "claimIds": [
+            "co-tu-lenh-t02-c"
+          ],
+          "hostIds": [
+            "abster"
+          ],
+          "interaction": "co-tu-lenh-d3",
+          "illustratorHostIds": [
+            "abster"
+          ],
+          "question": {
+            "question": "Who appears in the teaching scene described in January 2013?",
+            "answers": [
+              "Children learning from the creator",
+              "The eight contestants at a later event"
+            ],
+            "correctIndex": 0,
+            "success": "The profile shows an introduction to children. The contest was a separate event.",
+            "retry": "Look again. The profile shows an introduction to children. The contest was a separate event."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "A 2013 report depicts the author introducing the game to children.",
+        "sources": [
+          {
+            "sourceId": "VN",
+            "label": "Vietnam sports authority, profile of Nguyễn Quý Hải",
+            "url": "https://tdtt.gov.vn/the-thao-trong-nuoc/id/14113/nguoi-thoi-hon-dat-nuoc-vao-co-tu-lenh",
+            "locator": "19 January 2013, introduction, photograph caption and recognition date"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    },
+    {
+      "id": "co-tu-lenh-t03",
+      "title": "Eight people, four groups",
+      "navTitle": "Eight people, four groups",
+      "date": "30 April 2013 event",
+      "dateKind": "historical event",
+      "dateContext": "The school records eight participants on 30 April 2013.",
+      "label": "Documented history",
+      "chapters": [
+        {
+          "id": "co-tu-lenh-t03-p01",
+          "title": "The room fills up",
+          "text": "Later that year a Vietnamese school reported a Commander Chess contest. Eight participants represented four groups at an event on 30 April. Red runs his flipper along the row of imaginary coat pegs in the Harbor. Eight coats on the wall is already quite a crowd.",
+          "alt": "Red sets two wooden stools in a room with coats on pegs.",
+          "image": "assets/heritage/co-tu-lenh/co-tu-lenh-t03.webp",
+          "assetId": "co-tu-lenh-t03",
+          "claimIds": [
+            "co-tu-lenh-t03-c"
+          ],
+          "hostIds": [
+            "retsba"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "retsba"
+          ]
+        },
+        {
+          "id": "co-tu-lenh-t03-p02",
+          "title": "Two at a table",
+          "text": "A competition can bring a roomful of people together while the game itself gives decisions to two players. Close your eyes and picture the sound of a small gathering. Coats shifting, a stool scraping, one piece set down, then an entire room waiting for an answer.",
+          "alt": "Blue stands in a room facing two stools beneath a large harbor window.",
+          "image": "assets/heritage/co-tu-lenh/co-tu-lenh-t03b.webp",
+          "assetId": "co-tu-lenh-t03b",
+          "claimIds": [
+            "co-tu-lenh-t03-c"
+          ],
+          "hostIds": [
+            "retsba"
+          ],
+          "interaction": "co-tu-lenh-d4",
+          "illustratorHostIds": [
+            "pengu"
+          ],
+          "question": {
+            "question": "How many people were reported in the April 2013 contest?",
+            "answers": [
+              "Four",
+              "Eight"
+            ],
+            "correctIndex": 1,
+            "success": "The eight participants represented four groups.",
+            "retry": "Look again. The eight participants represented four groups."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "The school records eight participants on 30 April 2013.",
+        "sources": [
+          {
+            "sourceId": "VNCON",
+            "label": "Trường Đại học Chính trị, Cờ tư lệnh",
+            "url": "https://daihocchinhtri.edu.vn/vi/tuoi-tre-sang-tao/Co-tu-lenh/",
+            "locator": "Event account, 30 April 2013, eight participants from four groups"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    },
+    {
+      "id": "co-tu-lenh-t04",
+      "title": "An invitation by the lake",
+      "navTitle": "An invitation by the lake",
+      "date": "30 September 2018 programme",
+      "dateKind": "publication",
+      "dateContext": "The 2018 programme announces four friendly tables. It gives no match results.",
+      "label": "Written record",
+      "chapters": [
+        {
+          "id": "co-tu-lenh-t04-p01",
+          "title": "A game on the walking street",
+          "text": "A 2018 programme for Hồ Gươm in Hà Nội advertised an introduction by Nguyễn Quý Hải and friendly play at four tables. Blue likes the scale of that invitation. You could be out for a walk and find yourself looking over somebody's shoulder at a new game.",
+          "alt": "Blue raises a striped awning beside a waterside bicycle and small stools.",
+          "image": "assets/heritage/co-tu-lenh/co-tu-lenh-t04.webp",
+          "assetId": "co-tu-lenh-t04",
+          "claimIds": [
+            "co-tu-lenh-t04-c"
+          ],
+          "hostIds": [
+            "pengu"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "pengu"
+          ]
+        },
+        {
+          "id": "co-tu-lenh-t04-p02",
+          "title": "Read the programme carefully",
+          "text": "An announcement tells us what the organisers invited people to see. It leaves out the part Green most wants to know. Who stopped walking? Who stayed for another game? At Lantern Harbor we can imagine those passers-by, while the programme keeps its own place in the record.",
+          "alt": "Green pauses with a bicycle by a warmly lit game table.",
+          "image": "assets/heritage/co-tu-lenh/co-tu-lenh-t04b.webp",
+          "assetId": "co-tu-lenh-t04b",
+          "claimIds": [
+            "co-tu-lenh-t04-c"
+          ],
+          "hostIds": [
+            "pengu"
+          ],
+          "interaction": "co-tu-lenh-d2",
+          "illustratorHostIds": [
+            "abster"
+          ],
+          "question": {
+            "question": "What did the 2018 Hồ Gươm programme document?",
+            "answers": [
+              "The exact result of every game.",
+              "An invitation to an introduction and friendly play."
+            ],
+            "correctIndex": 1,
+            "success": "A programme describes a planned gathering. It cannot establish an individual game result.",
+            "retry": "Look again. The 2018 programme announces four friendly tables. It gives no match results."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "The 2018 programme announces four friendly tables. It gives no match results.",
+        "sources": [
+          {
+            "sourceId": "VNL",
+            "label": "Hồ Gươm programme, edition 74",
+            "url": "https://saigonchess.org.vn/news/kydaihoguom74",
+            "locator": "30 September 2018, opening section and four proposed friendly tables"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    },
+    {
+      "id": "co-tu-lenh-t05",
+      "title": "A coastline on the table",
+      "navTitle": "A coastline on the table",
+      "date": "FONSO practice reconstruction",
+      "dateKind": "modern edition",
+      "dateContext": "The selected practice reconstruction is under rules review.",
+      "label": "Reconstruction",
+      "chapters": [
+        {
+          "id": "co-tu-lenh-t05-p01",
+          "title": "Look at the water",
+          "text": "Blue points to the water in this practice edition. The coast and river give the board a character of its own. Units have different roles. If a player asks exactly how to carry a piece or resolve a capture, the edition and its rules matter.",
+          "alt": "Blue traces a cloth coastline with a small boat and bridge.",
+          "image": "assets/heritage/co-tu-lenh/co-tu-lenh-t05.webp",
+          "assetId": "co-tu-lenh-t05",
+          "claimIds": [
+            "co-tu-lenh-t05-c"
+          ],
+          "hostIds": [
+            "pengu"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "pengu"
+          ]
+        },
+        {
+          "id": "co-tu-lenh-t05-p02",
+          "title": "Keep your place",
+          "text": "“How many places?” asks Red, carrying stools down to the model. “Two,” says Blue. There are three landscapes to notice, though. A paper glider casts its shadow across the land and the sea. The exact routes in this practice edition are still under review.",
+          "alt": "Red studies picture cards showing a boat and aircraft beside a cloth coastline.",
+          "image": "assets/heritage/co-tu-lenh/co-tu-lenh-t05b.webp",
+          "assetId": "co-tu-lenh-t05b",
+          "claimIds": [
+            "co-tu-lenh-t05-c"
+          ],
+          "hostIds": [
+            "pengu"
+          ],
+          "interaction": "co-tu-lenh-d5",
+          "illustratorHostIds": [
+            "retsba"
+          ],
+          "question": {
+            "question": "What is the status of this edition in FONSO?",
+            "answers": [
+              "Practice reconstruction under review",
+              "All routes independently confirmed"
+            ],
+            "correctIndex": 0,
+            "success": "A coastline is visible in the model. The exact legal routes still require rules review.",
+            "retry": "Look again. A coastline is visible in the model. The exact legal routes still require rules review."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "The selected practice reconstruction is under rules review.",
+        "sources": [
+          {
+            "sourceId": "CAT",
+            "label": "FONSO · selected game edition",
+            "url": "",
+            "locator": "Cờ Tư Lệnh"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    },
+    {
+      "id": "co-tu-lenh-t06",
+      "title": "The case comes home",
+      "navTitle": "The case comes home",
+      "date": "Tonight in Lantern Harbor",
+      "dateKind": "modern edition",
+      "dateContext": "Original Lantern Harbor fiction.",
+      "label": "Mascot fiction",
+      "chapters": [
+        {
+          "id": "co-tu-lenh-t06-p01",
+          "title": "The missing sound",
+          "text": "After the last guest leaves, Green closes the carrying case. It gives a small rattle. Something has slipped loose inside. He opens the lid under the street lamp. A little wooden boat is resting on its side beside the folded cloth.",
+          "alt": "Green wraps a small boat inside a lined case, stools behind.",
+          "image": "assets/heritage/co-tu-lenh/co-tu-lenh-t06.webp",
+          "assetId": "co-tu-lenh-t06",
+          "claimIds": [
+            "co-tu-lenh-t06-c"
+          ],
+          "hostIds": [
+            "abster"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "abster"
+          ]
+        },
+        {
+          "id": "co-tu-lenh-t06-p02",
+          "title": "An invitation for tomorrow",
+          "text": "Green folds the cloth around the boat and closes the lid again. This time there is only the click of the catch. At the door he stops, comes back and sets out two stools for morning. A stranger will know where to sit.",
+          "alt": "Blue pauses near two stools by a closed waterside shop as a bicycle casts its shadow.",
+          "image": "assets/heritage/co-tu-lenh/co-tu-lenh-t06b.webp",
+          "assetId": "co-tu-lenh-t06b",
+          "claimIds": [
+            "co-tu-lenh-t06-c"
+          ],
+          "hostIds": [
+            "abster"
+          ],
+          "interaction": "co-tu-lenh-d6",
+          "illustratorHostIds": [
+            "pengu"
+          ],
+          "question": {
+            "question": "What stopped the case from rattling?",
+            "answers": [
+              "A folded cloth around the boat",
+              "Two stools set outside"
+            ],
+            "correctIndex": 0,
+            "success": "The cloth held the model still. The stools were an invitation.",
+            "retry": "Look again. The cloth held the model still. The stools were an invitation."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "Original Lantern Harbor fiction.",
+        "sources": [
+          {
+            "sourceId": "FIC",
+            "label": "Original Lantern Harbor fiction",
+            "url": "",
+            "locator": "The case comes home"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    }
+  ],
+  "heroAlt": "Blue opens a wooden case at a waterside table with a bicycle reflected in the lid."
+}

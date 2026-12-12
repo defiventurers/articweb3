@@ -1,0 +1,434 @@
+{
+  "gameId": "sannin",
+  "title": "Sannin Shogi",
+  "hall": "Garden of Three Paths",
+  "tales": [
+    {
+      "id": "sannin-t01",
+      "title": "A present in the magazine",
+      "navTitle": "A present in the magazine",
+      "date": "1 January 1933",
+      "dateKind": "recording era",
+      "dateContext": "The museum dates a surviving magazine supplement to 1 January 1933.",
+      "label": "Written record",
+      "chapters": [
+        {
+          "id": "sannin-t01-p01",
+          "title": "Something thicker than a page",
+          "text": "Imagine bringing home the New Year special of Hinode. Part of the surprise is something you can take out and play. The Edo-Tokyo Museum holds a three-person shogi game issued as a supplement to that magazine. The object is dated 1 January 1933.",
+          "alt": "Blue opens a large folded paper insert beside a book and lantern.",
+          "image": "assets/heritage/sannin/sannin-t01.webp",
+          "assetId": "sannin-t01",
+          "claimIds": [
+            "sannin-t01-c"
+          ],
+          "hostIds": [
+            "pengu"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "pengu"
+          ]
+        },
+        {
+          "id": "sannin-t01-p02",
+          "title": "What the date belongs to",
+          "text": "Blue tucks a bookmark into the New Year issue. It gives us a firm date for this particular edition. It would take different evidence to identify the evening someone first tried the design. That earlier evening can stay open while we unfold the game.",
+          "alt": "Green slips a bookmark into an illustrated magazine.",
+          "image": "assets/heritage/sannin/sannin-t01b.webp",
+          "assetId": "sannin-t01b",
+          "claimIds": [
+            "sannin-t01-c"
+          ],
+          "hostIds": [
+            "pengu"
+          ],
+          "interaction": "sannin-d1",
+          "illustratorHostIds": [
+            "abster"
+          ],
+          "question": {
+            "question": "Which event is dated 1 January 1933?",
+            "answers": [
+              "The Hinode supplement in the museum collection.",
+              "The first-ever game of shogi."
+            ],
+            "correctIndex": 0,
+            "success": "The museum dates this issue. The date concerns this particular three-person game object.",
+            "retry": "Look again. The museum dates a surviving magazine supplement to 1 January 1933."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "The museum dates a surviving magazine supplement to 1 January 1933.",
+        "sources": [
+          {
+            "sourceId": "HIN",
+            "label": "Edo-Tokyo Museum, Kokusai Sannin Shōgi",
+            "url": "https://museumcollection.tokyo/works/6995760/",
+            "locator": "Hinode New Year Special Edition, supplement No. 3, 1 January 1933"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    },
+    {
+      "id": "sannin-t02",
+      "title": "The game that folded away",
+      "navTitle": "The game that folded away",
+      "date": "1933 magazine supplement",
+      "dateKind": "publication",
+      "dateContext": "The three readers and the springing fold are fictional.",
+      "label": "Documented history",
+      "chapters": [
+        {
+          "id": "sannin-t02-p01",
+          "title": "From the shelf to the floor",
+          "text": "An ordinary book asks for one reader. A game tucked into a magazine asks for company. Green looks at the museum listing again. “Three Person Shōgi Board Game.” She clears her reading table and starts moving the lamps to make more elbow room.",
+          "alt": "Green sits beside a springing concertina of folded paper.",
+          "image": "assets/heritage/sannin/sannin-t02.webp",
+          "assetId": "sannin-t02",
+          "claimIds": [
+            "sannin-t02-c"
+          ],
+          "hostIds": [
+            "abster"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "abster"
+          ]
+        },
+        {
+          "id": "sannin-t02-p02",
+          "title": "Pass the other corner",
+          "text": "Picture three readers lifting the same sheet by different corners. One lets go too soon and the fold springs shut. The soggy winter boots and the argument over who holds which corner belong to our garden story. The magazine supplement is real.",
+          "alt": "Red tries to hold a springy folded sheet flat with a tea cup.",
+          "image": "assets/heritage/sannin/sannin-t02b.webp",
+          "assetId": "sannin-t02b",
+          "claimIds": [
+            "sannin-t02-c"
+          ],
+          "hostIds": [
+            "abster"
+          ],
+          "interaction": "sannin-d3",
+          "illustratorHostIds": [
+            "retsba"
+          ],
+          "question": {
+            "question": "Which detail did the Harbor storytellers invent?",
+            "answers": [
+              "Three readers wrestling with a fold",
+              "A game supplied with a magazine"
+            ],
+            "correctIndex": 0,
+            "success": "The museum records the supplement. We imagined the readers trying to keep it flat.",
+            "retry": "Look again. The museum records the supplement. We imagined the readers trying to keep it flat."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "The three readers and the springing fold are fictional.",
+        "sources": [
+          {
+            "sourceId": "HIN",
+            "label": "Edo-Tokyo Museum, Kokusai Sannin Shōgi",
+            "url": "https://museumcollection.tokyo/works/6995760/",
+            "locator": "Hinode New Year Special Edition, supplement No. 3, 1 January 1933"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    },
+    {
+      "id": "sannin-t03",
+      "title": "Three ways to face forward",
+      "navTitle": "Three ways to face forward",
+      "date": "Selected digital edition",
+      "dateKind": "modern edition",
+      "dateContext": "127 cells describe the selected digital edition.",
+      "label": "Regional variant",
+      "chapters": [
+        {
+          "id": "sannin-t03-p01",
+          "title": "Walk around the garden",
+          "text": "In the selected edition the three armies sit around a hexagonal field of 127 cells. Blue sets one lantern by each approach. If every guest points forward from their own seat, their flippers point in three different directions. The board can stay perfectly still.",
+          "alt": "Blue looks down a snowy lantern path with several branches.",
+          "image": "assets/heritage/sannin/sannin-t03.webp",
+          "assetId": "sannin-t03",
+          "claimIds": [
+            "sannin-t03-c"
+          ],
+          "hostIds": [
+            "pengu"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "pengu"
+          ]
+        },
+        {
+          "id": "sannin-t03-p02",
+          "title": "Try the opposite chair",
+          "text": "From the next seat, what used to look sideways begins to look straight ahead. That is a fine trick for a garden tour. For a piece on the actual board, its orientation belongs to its army. Moving the camera can never give it a new legal direction.",
+          "alt": "Red looks through a succession of red wooden gates in the snow.",
+          "image": "assets/heritage/sannin/sannin-t03b.webp",
+          "assetId": "sannin-t03b",
+          "claimIds": [
+            "sannin-t03-c"
+          ],
+          "hostIds": [
+            "pengu"
+          ],
+          "interaction": "sannin-d4",
+          "illustratorHostIds": [
+            "retsba"
+          ],
+          "question": {
+            "question": "What determines the meaning of forward for a piece here?",
+            "answers": [
+              "The direction of the camera",
+              "The army it belongs to"
+            ],
+            "correctIndex": 1,
+            "success": "Three armies face different ways. Turning the view leaves their orientations intact.",
+            "retry": "Look again. Three armies face different ways. Turning the view leaves their orientations intact."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "127 cells describe the selected digital edition.",
+        "sources": [
+          {
+            "sourceId": "CTX",
+            "label": "Lantern Harbor · hall notes",
+            "url": "",
+            "locator": "Garden of Three Paths"
+          },
+          {
+            "sourceId": "CAT",
+            "label": "FONSO · selected game edition",
+            "url": "",
+            "locator": "Sannin Shogi"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    },
+    {
+      "id": "sannin-t04",
+      "title": "The garden has a name",
+      "navTitle": "The garden has a name",
+      "date": "Selected digital edition",
+      "dateKind": "modern edition",
+      "dateContext": "Garden rules depend on the piece and position.",
+      "label": "Regional variant",
+      "chapters": [
+        {
+          "id": "sannin-t04-p01",
+          "title": "The tempting shortcut",
+          "text": "A spot called the Pleasure Garden catches Red's eye. In a game with a place that inviting, surely the first visitor gets a prize? Blue rolls up the welcome mat. The Garden has a special place in the selected rules, and the visitor and position matter.",
+          "alt": "Red holds a rolled mat beside a low garden gate.",
+          "image": "assets/heritage/sannin/sannin-t04.webp",
+          "assetId": "sannin-t04",
+          "claimIds": [
+            "sannin-t04-c"
+          ],
+          "hostIds": [
+            "retsba"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "retsba"
+          ]
+        },
+        {
+          "id": "sannin-t04-p02",
+          "title": "Wait by the gate",
+          "text": "Red can point to the Garden now. “If I bring the welcome mat, can anyone come in?” Blue rests the mat beside the gate. “Tell me which piece, whose turn it is and where everyone stands. Then we can check.”",
+          "alt": "Blue rests a rolled mat beside an open garden gate.",
+          "image": "assets/heritage/sannin/sannin-t04b.webp",
+          "assetId": "sannin-t04b",
+          "claimIds": [
+            "sannin-t04-c"
+          ],
+          "hostIds": [
+            "retsba"
+          ],
+          "interaction": "sannin-d5",
+          "illustratorHostIds": [
+            "pengu"
+          ],
+          "question": {
+            "question": "Which special place did Red find?",
+            "answers": [
+              "The Three Friends Observatory",
+              "The Pleasure Garden"
+            ],
+            "correctIndex": 1,
+            "success": "Red brought the welcome mat to the Pleasure Garden. A legal entry still needs a specific position.",
+            "retry": "Look again. Red brought the welcome mat to the Pleasure Garden. A legal entry still needs a specific position."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "Garden rules depend on the piece and position.",
+        "sources": [
+          {
+            "sourceId": "CTX",
+            "label": "Lantern Harbor · hall notes",
+            "url": "",
+            "locator": "Garden of Three Paths"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    },
+    {
+      "id": "sannin-t05",
+      "title": "A conversation in threes",
+      "navTitle": "A conversation in threes",
+      "date": "Selected digital edition",
+      "dateKind": "modern edition",
+      "dateContext": "The selected edition includes alliances.",
+      "label": "Regional variant",
+      "chapters": [
+        {
+          "id": "sannin-t05-p01",
+          "title": "The empty pause",
+          "text": "In a two-player conversation a pause belongs to either you or the other person. At this table a third voice can fill it. The selected game includes alliance decisions. As Red considers a partner, another guest has just as much reason to watch the conversation.",
+          "alt": "Red watches three garden lanterns lean on curved branches.",
+          "image": "assets/heritage/sannin/sannin-t05.webp",
+          "assetId": "sannin-t05",
+          "claimIds": [
+            "sannin-t05-c"
+          ],
+          "hostIds": [
+            "retsba"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "retsba"
+          ]
+        },
+        {
+          "id": "sannin-t05-p02",
+          "title": "Pull up your own stool",
+          "text": "Two lamps lean together in the garden breeze. The third stays lit. That is our image for an alliance. Three people still sit at the table, and the rules decide the effects of any agreement. No player disappears just because two others agree.",
+          "alt": "Green sits beside a steady lantern while two smaller lamps swing overhead.",
+          "image": "assets/heritage/sannin/sannin-t05b.webp",
+          "assetId": "sannin-t05b",
+          "claimIds": [
+            "sannin-t05-c"
+          ],
+          "hostIds": [
+            "retsba"
+          ],
+          "interaction": "sannin-d2",
+          "illustratorHostIds": [
+            "abster"
+          ],
+          "question": {
+            "question": "How many people play at this table?",
+            "answers": [
+              "Two players and a spectator.",
+              "Three."
+            ],
+            "correctIndex": 1,
+            "success": "The third seat belongs to a player with an army and decisions.",
+            "retry": "Look again. The selected edition includes alliances."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "The selected edition includes alliances.",
+        "sources": [
+          {
+            "sourceId": "CTX",
+            "label": "Lantern Harbor · hall notes",
+            "url": "",
+            "locator": "Garden of Three Paths"
+          },
+          {
+            "sourceId": "CAT",
+            "label": "FONSO · selected game edition",
+            "url": "",
+            "locator": "Sannin Shogi"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    },
+    {
+      "id": "sannin-t06",
+      "title": "Footprints after the snow",
+      "navTitle": "Footprints after the snow",
+      "date": "Tonight in Lantern Harbor",
+      "dateKind": "modern edition",
+      "dateContext": "Original Lantern Harbor fiction.",
+      "label": "Mascot fiction",
+      "chapters": [
+        {
+          "id": "sannin-t06-p01",
+          "title": "Whose path is missing?",
+          "text": "A fresh fall of snow has erased the three paths to the garden. Blue starts at the gate and sets out in a straight line. Halfway there he hears two voices on either side. Everyone has been walking straight. Nobody has walked the same way.",
+          "alt": "Blue stands by three trails in snow beneath a pine.",
+          "image": "assets/heritage/sannin/sannin-t06.webp",
+          "assetId": "sannin-t06",
+          "claimIds": [
+            "sannin-t06-c"
+          ],
+          "hostIds": [
+            "pengu"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "pengu"
+          ]
+        },
+        {
+          "id": "sannin-t06-p02",
+          "title": "Meet us in the middle",
+          "text": "By the time the snow lets up, three sets of tracks reach the same warm patch under the pines. Red looks back and laughs. From the gate he can see a shape that none of them could see alone. There is room beside the lantern to look for yourself.",
+          "alt": "Red looks out at converging footprints beneath a lit tree.",
+          "image": "assets/heritage/sannin/sannin-t06b.webp",
+          "assetId": "sannin-t06b",
+          "claimIds": [
+            "sannin-t06-c"
+          ],
+          "hostIds": [
+            "pengu"
+          ],
+          "interaction": "sannin-d6",
+          "illustratorHostIds": [
+            "retsba"
+          ],
+          "question": {
+            "question": "What do the tracks reveal from the gate?",
+            "answers": [
+              "Three paths meeting beneath a pine",
+              "One person walking in a circle"
+            ],
+            "correctIndex": 0,
+            "success": "All three friends walked straight from different starting points.",
+            "retry": "Look again. All three friends walked straight from different starting points."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "Original Lantern Harbor fiction.",
+        "sources": [
+          {
+            "sourceId": "FIC",
+            "label": "Original Lantern Harbor fiction",
+            "url": "",
+            "locator": "Footprints after the snow"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    }
+  ],
+  "heroAlt": "Blue opens a garden gate onto three snowy paths around a golden pool."
+}

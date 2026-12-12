@@ -1,0 +1,452 @@
+{
+  "gameId": "sanyou",
+  "title": "San You Qi",
+  "hall": "Three Friends Observatory",
+  "tales": [
+    {
+      "id": "sanyou-t01",
+      "title": "A table for the third friend",
+      "navTitle": "A table for the third friend",
+      "date": "Qing attribution",
+      "dateKind": "approximate",
+      "dateContext": "Qing attribution to Zheng Jinde appears in secondary sources; exact year remains open.",
+      "label": "Regional variant",
+      "chapters": [
+        {
+          "id": "sanyou-t01-p01",
+          "title": "Make room at the edge",
+          "text": "Three friends pull their chairs toward a table. Two can face each other easily. The third keeps catching an elbow. Three Friends Chess belongs to a family of Chinese games that took this very practical problem seriously enough to give it a new board.",
+          "alt": "Green carries a third padded stool towards a study table.",
+          "image": "assets/heritage/sanyou/sanyou-t01.webp",
+          "assetId": "sanyou-t01",
+          "claimIds": [
+            "sanyou-t01-c"
+          ],
+          "hostIds": [
+            "abster"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "abster"
+          ]
+        },
+        {
+          "id": "sanyou-t01-p02",
+          "title": "A name beside the game",
+          "text": "Accounts associate Three Friends Chess with Zheng Jinde in Qing China. Green pins the name inside the observatory's reading cabinet. There is room underneath for a year, but a reign or a dynasty covers many evenings. Which one held the first game remains an open question.",
+          "alt": "Blue studies a reading cabinet with a rolled paper in its upper slot.",
+          "image": "assets/heritage/sanyou/sanyou-t01b.webp",
+          "assetId": "sanyou-t01b",
+          "claimIds": [
+            "sanyou-t01-c"
+          ],
+          "hostIds": [
+            "abster"
+          ],
+          "interaction": "sanyou-d3",
+          "illustratorHostIds": [
+            "pengu"
+          ],
+          "question": {
+            "question": "Which name appears in the Qing attribution?",
+            "answers": [
+              "Nguyễn Quý Hải",
+              "Zheng Jinde"
+            ],
+            "correctIndex": 1,
+            "success": "The attribution links Zheng Jinde to this tradition. Its precise year is still open.",
+            "retry": "Look again. The attribution links Zheng Jinde to this tradition. Its precise year is still open."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "Qing attribution to Zheng Jinde appears in secondary sources; exact year remains open.",
+        "sources": [
+          {
+            "sourceId": "QING",
+            "label": "Xiangqi symbol proposal, WG2 N4748",
+            "url": "https://www.unicode.org/wg2/docs/n4748-xiangqi.pdf#page=15",
+            "locator": "Historical multiplayer variants, passage naming Zheng Jinde and the Qing dynasty"
+          },
+          {
+            "sourceId": "CAT",
+            "label": "FONSO · selected game edition",
+            "url": "",
+            "locator": "San You Qi"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    },
+    {
+      "id": "sanyou-t02",
+      "title": "A flag small enough to carry",
+      "navTitle": "A flag small enough to carry",
+      "date": "In the recorded variant tradition",
+      "dateKind": "approximate",
+      "dateContext": "Flag and Fire are names in the variant tradition.",
+      "label": "Regional variant",
+      "chapters": [
+        {
+          "id": "sanyou-t02-p01",
+          "title": "Something among the familiar pieces",
+          "text": "Blue is looking for the familiar figures of Chinese chess when he comes upon a Flag. What could a little flag do on a board? He puts a ribbon beside the word in his notes. It will remind him to ask about the piece before moving it.",
+          "alt": "Blue raises a case lid to reveal a pennant and a glowing lamp.",
+          "image": "assets/heritage/sanyou/sanyou-t02.webp",
+          "assetId": "sanyou-t02",
+          "claimIds": [
+            "sanyou-t02-c"
+          ],
+          "hostIds": [
+            "pengu"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "pengu"
+          ]
+        },
+        {
+          "id": "sanyou-t02-p02",
+          "title": "Another name in the box",
+          "text": "Then Green finds Fire. Together, Fire and Flag give this game a vocabulary of its own. The flaring lantern in our observatory is a storyteller's prop. For the two pieces themselves, keep the names distinct and look up the movement in the chosen edition.",
+          "alt": "Green holds up a lit lantern beside a dark folded pennant.",
+          "image": "assets/heritage/sanyou/sanyou-t02b.webp",
+          "assetId": "sanyou-t02b",
+          "claimIds": [
+            "sanyou-t02-c"
+          ],
+          "hostIds": [
+            "pengu"
+          ],
+          "interaction": "sanyou-d1",
+          "illustratorHostIds": [
+            "abster"
+          ],
+          "question": {
+            "question": "Which pair names pieces in Three Friends Chess?",
+            "answers": [
+              "Flag and Fire.",
+              "Lantern and Telescope."
+            ],
+            "correctIndex": 0,
+            "success": "The observatory’s lantern and telescope are storytelling props. Flag and Fire belong to the game.",
+            "retry": "Look again. Flag and Fire are names in the variant tradition."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "Flag and Fire are names in the variant tradition.",
+        "sources": [
+          {
+            "sourceId": "QING2",
+            "label": "Game of the Three Friends",
+            "url": "https://en.wikipedia.org/wiki/Game_of_the_Three_Friends",
+            "locator": "Description of the Flag and Fire pieces"
+          },
+          {
+            "sourceId": "CAT",
+            "label": "FONSO · selected game edition",
+            "url": "",
+            "locator": "San You Qi"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    },
+    {
+      "id": "sanyou-t03",
+      "title": "Build the land twice",
+      "navTitle": "Build the land twice",
+      "date": "FONSO reconstruction",
+      "dateKind": "modern edition",
+      "dateContext": "156 is the intersection count of the selected digital reconstruction.",
+      "label": "Reconstruction",
+      "chapters": [
+        {
+          "id": "sanyou-t03-p01",
+          "title": "A mountain the light can climb",
+          "text": "In the observatory model shop, Green makes one ridge out of folded paper and another out of grey clay. At sunset the clay mountain throws the better shadow. On the digital board, mountains, water and city walls also matter. A convincing shadow alone cannot specify a crossing.",
+          "alt": "Green holds a tiny ridge near sunset while a folded ridge casts a shadow below.",
+          "image": "assets/heritage/sanyou/sanyou-t03.webp",
+          "assetId": "sanyou-t03",
+          "claimIds": [
+            "sanyou-t03-c"
+          ],
+          "hostIds": [
+            "abster"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "abster"
+          ]
+        },
+        {
+          "id": "sanyou-t03-p02",
+          "title": "Count the meeting places",
+          "text": "The selected digital board has 156 intersections. Blue calls them meeting places because a piece sits where lines meet. In the story model the mountain can be as tall as Green likes. In play, the board's recorded points and connections are what a move must follow.",
+          "alt": "Blue looks across a miniature relief of a wall, ridge and lit crossings.",
+          "image": "assets/heritage/sanyou/sanyou-t03b.webp",
+          "assetId": "sanyou-t03b",
+          "claimIds": [
+            "sanyou-t03-c"
+          ],
+          "hostIds": [
+            "abster"
+          ],
+          "interaction": "sanyou-d2",
+          "illustratorHostIds": [
+            "pengu"
+          ],
+          "question": {
+            "question": "What does 156 count in the FONSO edition?",
+            "answers": [
+              "The year the game was invented.",
+              "Playable intersections in the digital board geometry."
+            ],
+            "correctIndex": 1,
+            "success": "156 counts points in the digital reconstruction. It gives no date for an original board.",
+            "retry": "Look again. 156 is the intersection count of the selected digital reconstruction."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "156 is the intersection count of the selected digital reconstruction.",
+        "sources": [
+          {
+            "sourceId": "CTX",
+            "label": "Lantern Harbor · hall notes",
+            "url": "",
+            "locator": "Three Friends Observatory"
+          },
+          {
+            "sourceId": "CAT",
+            "label": "FONSO · selected game edition",
+            "url": "",
+            "locator": "San You Qi"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    },
+    {
+      "id": "sanyou-t04",
+      "title": "A window for the sea",
+      "navTitle": "A window for the sea",
+      "date": "FONSO reconstruction",
+      "dateKind": "modern edition",
+      "dateContext": "The selected board features water, walls and mountains.",
+      "label": "Reconstruction",
+      "chapters": [
+        {
+          "id": "sanyou-t04-p01",
+          "title": "Water from one window",
+          "text": "Blue opens the lowest shutter. From here the model sea looks broad enough to swallow the whole board. Green opens a higher shutter. From there the walls stand out instead. The sea, the ridges and the walls all belong to this edition's landscape.",
+          "alt": "Blue points along a painted landscape map beside a hanging lantern.",
+          "image": "assets/heritage/sanyou/sanyou-t04.webp",
+          "assetId": "sanyou-t04",
+          "claimIds": [
+            "sanyou-t04-c"
+          ],
+          "hostIds": [
+            "pengu"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "pengu"
+          ]
+        },
+        {
+          "id": "sanyou-t04-p02",
+          "title": "Read the edge first",
+          "text": "Green takes a string and lays it across the model. It sails beautifully over every obstacle. “A lovely piece of string,” says Blue. When you meet the playable board, choose the piece first and consult its legal targets. A pretty straight line can be a very misleading invitation.",
+          "alt": "Green stretches a cord over a miniature ridge, wall and water basin.",
+          "image": "assets/heritage/sanyou/sanyou-t04b.webp",
+          "assetId": "sanyou-t04b",
+          "claimIds": [
+            "sanyou-t04-c"
+          ],
+          "hostIds": [
+            "pengu"
+          ],
+          "interaction": "sanyou-d4",
+          "illustratorHostIds": [
+            "abster"
+          ],
+          "question": {
+            "question": "What should you consult after choosing a piece?",
+            "answers": [
+              "Its legal destinations",
+              "The line made by a string"
+            ],
+            "correctIndex": 0,
+            "success": "The cord can pass over a wall in the model. An actual move depends on the piece and board.",
+            "retry": "Look again. The cord can pass over a wall in the model. An actual move depends on the piece and board."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "The selected board features water, walls and mountains.",
+        "sources": [
+          {
+            "sourceId": "CAT",
+            "label": "FONSO · selected game edition",
+            "url": "",
+            "locator": "San You Qi"
+          },
+          {
+            "sourceId": "CTX",
+            "label": "Lantern Harbor · hall notes",
+            "url": "",
+            "locator": "Three Friends Observatory"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    },
+    {
+      "id": "sanyou-t05",
+      "title": "Two signals at dusk",
+      "navTitle": "Two signals at dusk",
+      "date": "FONSO discovery",
+      "dateKind": "modern edition",
+      "dateContext": "The two names are attested. The lamp exercise is invented.",
+      "label": "Reconstruction",
+      "chapters": [
+        {
+          "id": "sanyou-t05-p01",
+          "title": "Which light did you see?",
+          "text": "The first guest remembers a flash of gold. The second remembers something red moving in the wind. Green opens two drawers. Inside one lies a folded pennant. The other holds a lamp. In the story they recall the two unusual pieces you met earlier.",
+          "alt": "Green opens a pair of drawers in a twilight study.",
+          "image": "assets/heritage/sanyou/sanyou-t05.webp",
+          "assetId": "sanyou-t05",
+          "claimIds": [
+            "sanyou-t05-c"
+          ],
+          "hostIds": [
+            "abster"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "abster"
+          ]
+        },
+        {
+          "id": "sanyou-t05-p02",
+          "title": "Give the lights their names",
+          "text": "Pick out Flag and Fire by name before trying either piece in practice. Colour can disappear on a dim screen and a symbol can look unfamiliar upside down. The name still gives the three friends something exact to ask each other about.",
+          "alt": "Blue folds a plain red pennant on a table beside a lamp.",
+          "image": "assets/heritage/sanyou/sanyou-t05b.webp",
+          "assetId": "sanyou-t05b",
+          "claimIds": [
+            "sanyou-t05-c"
+          ],
+          "hostIds": [
+            "abster"
+          ],
+          "interaction": "sanyou-d5",
+          "illustratorHostIds": [
+            "pengu"
+          ],
+          "question": {
+            "question": "A flutter in the wind is a clue for which piece?",
+            "answers": [
+              "Fire",
+              "Flag"
+            ],
+            "correctIndex": 1,
+            "success": "The folding cloth recalls Flag. Our lantern recalls Fire.",
+            "retry": "Look again. The folding cloth recalls Flag. Our lantern recalls Fire."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "The two names are attested. The lamp exercise is invented.",
+        "sources": [
+          {
+            "sourceId": "CAT",
+            "label": "FONSO · selected game edition",
+            "url": "",
+            "locator": "San You Qi"
+          },
+          {
+            "sourceId": "CTX",
+            "label": "Lantern Harbor · hall notes",
+            "url": "",
+            "locator": "Three Friends Observatory"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    },
+    {
+      "id": "sanyou-t06",
+      "title": "The astronomer's supper",
+      "navTitle": "The astronomer's supper",
+      "date": "Tonight in Lantern Harbor",
+      "dateKind": "modern edition",
+      "dateContext": "Original Lantern Harbor fiction.",
+      "label": "Mascot fiction",
+      "chapters": [
+        {
+          "id": "sanyou-t06-p01",
+          "title": "One place too few",
+          "text": "Two observatory windows are open and supper is getting cold. Green has set out bowls at two windows and spent all afternoon looking for a third side of the room. Then Blue reaches up and releases a latch below the little star chart.",
+          "alt": "Green appears in an observatory window over a steaming bowl with reflections on either side.",
+          "image": "assets/heritage/sanyou/sanyou-t06.webp",
+          "assetId": "sanyou-t06",
+          "claimIds": [
+            "sanyou-t06-c"
+          ],
+          "hostIds": [
+            "abster"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "abster"
+          ]
+        },
+        {
+          "id": "sanyou-t06-p02",
+          "title": "The third window opens",
+          "text": "The chart swings out. Behind it is a window with a view past the other two into the same valley. Green puts the third bowl there. When all three lean forward, they can see one another reflected in the glass. Someone finally remembers to eat.",
+          "alt": "Green holds a third steaming bowl outside a row of warm windows.",
+          "image": "assets/heritage/sanyou/sanyou-t06b.webp",
+          "assetId": "sanyou-t06b",
+          "claimIds": [
+            "sanyou-t06-c"
+          ],
+          "hostIds": [
+            "abster"
+          ],
+          "interaction": "sanyou-d6",
+          "illustratorHostIds": [
+            "abster"
+          ],
+          "question": {
+            "question": "Where is the hidden window?",
+            "answers": [
+              "Under the supper table",
+              "Behind the star chart"
+            ],
+            "correctIndex": 1,
+            "success": "The chart swings aside to reveal a third view of the valley.",
+            "retry": "Look again. The chart swings aside to reveal a third view of the valley."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "Original Lantern Harbor fiction.",
+        "sources": [
+          {
+            "sourceId": "FIC",
+            "label": "Original Lantern Harbor fiction",
+            "url": "",
+            "locator": "The astronomer's supper"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    }
+  ],
+  "heroAlt": "The green guide lifts a folded pennant in a three-window observatory looking across ice."
+}

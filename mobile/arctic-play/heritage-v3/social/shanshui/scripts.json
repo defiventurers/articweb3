@@ -1,0 +1,302 @@
+[
+  {
+    "tale": "shanshui-t01",
+    "opening": "How far is that painted hill?",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "shanshui-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "How far is that painted hill?",
+        "overlay": "How far is that painted hill?"
+      },
+      {
+        "seconds": "3–10",
+        "art": "shanshui-t01",
+        "frame": "Green raises overlapping sheets painted with mountains against the evening light.",
+        "voice": "A ridge on paper looks a day’s walk away. Chinese landscape painting gives our studio an idea.",
+        "overlay": "How far away is that ridge?"
+      },
+      {
+        "seconds": "10–15",
+        "art": "shanshui-t01b",
+        "frame": "Green watches a folded paper mountain cast an enormous pointed shadow.",
+        "voice": "Green says “I can lift a whole valley.”",
+        "overlay": "I can lift a whole valley."
+      },
+      {
+        "seconds": "15–22",
+        "art": "shanshui-t01b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "The painting tradition goes back centuries. The modern game has a separate trail of evidence.",
+        "overlay": "A painter's invitation"
+      },
+      {
+        "seconds": "22–26",
+        "art": "shanshui-hero",
+        "frame": "Return to the hall.",
+        "voice": "Which layer would you paint first?",
+        "overlay": "Which layer would you paint first?"
+      }
+    ],
+    "sound": "A brush touches paper, a ribbon flicks and a stream runs softly.",
+    "carousel": [
+      "How far is that painted hill?",
+      "A ridge on paper looks a day’s walk away. Chinese landscape painting gives our studio an idea.",
+      "The painting tradition goes back centuries. The modern game has a separate trail of evidence.",
+      "Which layer would you paint first?"
+    ],
+    "caption": "Shanshui Xiangqi · Late Tang and Song cultural backdrop · Historical backdrop. A ridge on paper looks a day’s walk away. Chinese landscape painting gives our studio an idea. The painting tradition goes back centuries. The modern game has a separate trail of evidence. Which layer would you paint first?",
+    "duration": 26
+  },
+  {
+    "tale": "shanshui-t02",
+    "opening": "Can a video date a game?",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "shanshui-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Can a video date a game?",
+        "overlay": "Can a video date a game?"
+      },
+      {
+        "seconds": "3–10",
+        "art": "shanshui-t02",
+        "frame": "Blue turns a thin landscape sheet on a broad glowing worktable.",
+        "voice": "A short introduction to Mountain and River Chess appeared in August 2024 according to the project record.",
+        "overlay": "The diagram turns"
+      },
+      {
+        "seconds": "10–15",
+        "art": "shanshui-t02b",
+        "frame": "Blue puts a paper slip on a spacious wooden shelf.",
+        "voice": "Blue says “I saved a space for the designer.”",
+        "overlay": "I saved a space for the designer."
+      },
+      {
+        "seconds": "15–22",
+        "art": "shanshui-t02b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "The clip gives us a dated reference. The first game and the creator’s identity remain open questions.",
+        "overlay": "A date we can point to"
+      },
+      {
+        "seconds": "22–26",
+        "art": "shanshui-hero",
+        "frame": "Return to the hall.",
+        "voice": "What would you ask the original maker?",
+        "overlay": "What would you ask the original maker?"
+      }
+    ],
+    "sound": "A brush touches paper, a ribbon flicks and a stream runs softly.",
+    "carousel": [
+      "Can a video date a game?",
+      "A short introduction to Mountain and River Chess appeared in August 2024 according to the project record.",
+      "The clip gives us a dated reference. The first game and the creator’s identity remain open questions.",
+      "What would you ask the original maker?"
+    ],
+    "caption": "Shanshui Xiangqi · 28 August 2024 reference video · Written record. A short introduction to Mountain and River Chess appeared in August 2024 according to the project record. The clip gives us a dated reference. The first game and the creator’s identity remain open questions. What would you ask the original maker?",
+    "duration": 26
+  },
+  {
+    "tale": "shanshui-t03",
+    "opening": "Which way is forward?",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "shanshui-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Which way is forward?",
+        "overlay": "Which way is forward?"
+      },
+      {
+        "seconds": "3–10",
+        "art": "shanshui-t03",
+        "frame": "Red points across a folded paper mountain cut by a straight blue strip.",
+        "voice": "A paper ridge and a ribbon of water cross the desk. Ask which infantry you’re following.",
+        "overlay": "Listen for the terrain"
+      },
+      {
+        "seconds": "10–15",
+        "art": "shanshui-t03b",
+        "frame": "Green stands by two textured paper figures at a ridge and water’s edge.",
+        "voice": "Green says “I need a more precise question.”",
+        "overlay": "I need a more precise question."
+      },
+      {
+        "seconds": "15–22",
+        "art": "shanshui-t03b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "The recorded format gives mountain and river infantry different forward directions. Here we’re learning their names.",
+        "overlay": "The name travels with the piece"
+      },
+      {
+        "seconds": "22–26",
+        "art": "shanshui-hero",
+        "frame": "Return to the hall.",
+        "voice": "Can you remember both terrain words?",
+        "overlay": "Can you remember both terrain words?"
+      }
+    ],
+    "sound": "A brush touches paper, a ribbon flicks and a stream runs softly.",
+    "carousel": [
+      "Which way is forward?",
+      "A paper ridge and a ribbon of water cross the desk. Ask which infantry you’re following.",
+      "The recorded format gives mountain and river infantry different forward directions. Here we’re learning their names.",
+      "Can you remember both terrain words?"
+    ],
+    "caption": "Shanshui Xiangqi · Two-player source format · Regional variant. A paper ridge and a ribbon of water cross the desk. Ask which infantry you’re following. The recorded format gives mountain and river infantry different forward directions. Here we’re learning their names. Can you remember both terrain words?",
+    "duration": 26
+  },
+  {
+    "tale": "shanshui-t04",
+    "opening": "Four armies. Only two cups?",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "shanshui-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Four armies. Only two cups?",
+        "overlay": "Four armies. Only two cups?"
+      },
+      {
+        "seconds": "3–10",
+        "art": "shanshui-t04-alt",
+        "frame": "Blue pours tea into one of two visible white cups.",
+        "voice": "One person controls Red and Purple in the recorded format. The other has Blue and Green.",
+        "overlay": "Two chairs are enough"
+      },
+      {
+        "seconds": "10–15",
+        "art": "shanshui-t04b",
+        "frame": "Red strings red, blue, purple and green ribbons along a bar.",
+        "voice": "Red says “I brought tea for the armies.”",
+        "overlay": "I brought tea for the armies."
+      },
+      {
+        "seconds": "15–22",
+        "art": "shanshui-t04b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "Four colours take turns. Two people make the decisions. The tea is getting cold.",
+        "overlay": "Wait your colour's turn"
+      },
+      {
+        "seconds": "22–26",
+        "art": "shanshui-hero",
+        "frame": "Return to the hall.",
+        "voice": "Which pair would you pick?",
+        "overlay": "Which pair would you pick?"
+      }
+    ],
+    "sound": "A brush touches paper, a ribbon flicks and a stream runs softly.",
+    "carousel": [
+      "Four armies. Only two cups?",
+      "One person controls Red and Purple in the recorded format. The other has Blue and Green.",
+      "Four colours take turns. Two people make the decisions. The tea is getting cold.",
+      "Which pair would you pick?"
+    ],
+    "caption": "Shanshui Xiangqi · Two-player source format · Regional variant. One person controls Red and Purple in the recorded format. The other has Blue and Green. Four colours take turns. Two people make the decisions. The tea is getting cold. Which pair would you pick?",
+    "duration": 26
+  },
+  {
+    "tale": "shanshui-t05",
+    "opening": "Bring two more stools.",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "shanshui-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Bring two more stools.",
+        "overlay": "Bring two more stools."
+      },
+      {
+        "seconds": "3–10",
+        "art": "shanshui-t05",
+        "frame": "Green opens a pair of folding stools beside a set table.",
+        "voice": "Each army gets its own person in our four-player adaptation. Watch the guest across the table.",
+        "overlay": "Hand a friend the second colour"
+      },
+      {
+        "seconds": "10–15",
+        "art": "shanshui-t05b",
+        "frame": "Blue unrolls a paper sheet at a desk beside stools joined by a cord.",
+        "voice": "Blue says “That’s my teammate over there!”",
+        "overlay": "That’s my teammate over there!"
+      },
+      {
+        "seconds": "15–22",
+        "art": "shanshui-t05b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "The two pairs sit diagonally. Four friends now share decisions that used to belong to two.",
+        "overlay": "Who is across from me?"
+      },
+      {
+        "seconds": "22–26",
+        "art": "shanshui-hero",
+        "frame": "Return to the hall.",
+        "voice": "Who would you want across from you?",
+        "overlay": "Who would you want across from you?"
+      }
+    ],
+    "sound": "A brush touches paper, a ribbon flicks and a stream runs softly.",
+    "carousel": [
+      "Bring two more stools.",
+      "Each army gets its own person in our four-player adaptation. Watch the guest across the table.",
+      "The two pairs sit diagonally. Four friends now share decisions that used to belong to two.",
+      "Who would you want across from you?"
+    ],
+    "caption": "Shanshui Xiangqi · FONSO four-player edition · Modern adaptation. Each army gets its own person in our four-player adaptation. Watch the guest across the table. The two pairs sit diagonally. Four friends now share decisions that used to belong to two. Who would you want across from you?",
+    "duration": 26
+  },
+  {
+    "tale": "shanshui-t06",
+    "opening": "A river fits in this drawer.",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "shanshui-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "A river fits in this drawer.",
+        "overlay": "A river fits in this drawer."
+      },
+      {
+        "seconds": "3–10",
+        "art": "shanshui-t06",
+        "frame": "Green rolls a blue ribbon beside folded mountains in a drawer.",
+        "voice": "At closing time our printmaker flattens the mountains and rolls the river into a ribbon.",
+        "overlay": "The mountain fits in a drawer"
+      },
+      {
+        "seconds": "10–15",
+        "art": "shanshui-t06b",
+        "frame": "Green looks through a blue paper loop framing a distant peak.",
+        "voice": "Green says “I kept a little piece of water.”",
+        "overlay": "I kept a little piece of water."
+      },
+      {
+        "seconds": "15–22",
+        "art": "shanshui-t06b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "A loop of paper frames a real peak through the window. Your view is the last layer.",
+        "overlay": "A view to take home"
+      },
+      {
+        "seconds": "22–26",
+        "art": "shanshui-hero",
+        "frame": "Return to the hall.",
+        "voice": "What would you frame through the loop?",
+        "overlay": "What would you frame through the loop?"
+      }
+    ],
+    "sound": "A brush touches paper, a ribbon flicks and a stream runs softly.",
+    "carousel": [
+      "A river fits in this drawer.",
+      "At closing time our printmaker flattens the mountains and rolls the river into a ribbon.",
+      "A loop of paper frames a real peak through the window. Your view is the last layer.",
+      "What would you frame through the loop?"
+    ],
+    "caption": "Shanshui Xiangqi · Tonight in Lantern Harbor · Mascot fiction. At closing time our printmaker flattens the mountains and rolls the river into a ribbon. A loop of paper frames a real peak through the window. Your view is the last layer. What would you frame through the loop?",
+    "duration": 26
+  }
+]

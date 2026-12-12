@@ -1,0 +1,302 @@
+[
+  {
+    "tale": "sanguo-t01",
+    "opening": "Three kingdoms. Two clocks.",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "sanguo-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Three kingdoms. Two clocks.",
+        "overlay": "Three kingdoms. Two clocks."
+      },
+      {
+        "seconds": "3–10",
+        "art": "sanguo-t01",
+        "frame": "Red holds three ribbons at a window above Lantern Harbor.",
+        "voice": "Wei, Shu and Wu give this game a setting in a divided China. Now check the other clock.",
+        "overlay": "A banner at the window"
+      },
+      {
+        "seconds": "10–15",
+        "art": "sanguo-t01b",
+        "frame": "Green points to blank tags hanging beneath coloured ribbons.",
+        "voice": "Green says “It hasn’t got a date.”",
+        "overlay": "It hasn’t got a date."
+      },
+      {
+        "seconds": "15–22",
+        "art": "sanguo-t01b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "The setting reaches back to the third century. The first game is harder to date.",
+        "overlay": "Two different clocks"
+      },
+      {
+        "seconds": "22–26",
+        "art": "sanguo-hero",
+        "frame": "Return to the hall.",
+        "voice": "Which clock would you follow first?",
+        "overlay": "Which clock would you follow first?"
+      }
+    ],
+    "sound": "Wind in cloth, a tightening thread, then a wooden tap.",
+    "carousel": [
+      "Three kingdoms. Two clocks.",
+      "Wei, Shu and Wu give this game a setting in a divided China. Now check the other clock.",
+      "The setting reaches back to the third century. The first game is harder to date.",
+      "Which clock would you follow first?"
+    ],
+    "caption": "Sanguo Qi · Third-century setting · Historical backdrop. Wei, Shu and Wu give this game a setting in a divided China. Now check the other clock. The setting reaches back to the third century. The first game is harder to date. Which clock would you follow first?",
+    "duration": 26
+  },
+  {
+    "tale": "sanguo-t02",
+    "opening": "The board travelled on paper.",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "sanguo-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "The board travelled on paper.",
+        "overlay": "The board travelled on paper."
+      },
+      {
+        "seconds": "3–10",
+        "art": "sanguo-t02",
+        "frame": "Blue holds open a blank journal under a lamp.",
+        "voice": "A research trail leads to a description by Möllendorff in 1876. Imagine reading it far from China.",
+        "overlay": "Where the trail picks up"
+      },
+      {
+        "seconds": "10–15",
+        "art": "sanguo-t02b",
+        "frame": "Green reaches toward a gap in a bookshelf behind an open book.",
+        "voice": "Green says “Could we play from a paragraph?”",
+        "overlay": "Could we play from a paragraph?"
+      },
+      {
+        "seconds": "15–22",
+        "art": "sanguo-t02b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "We have a reference to the account. The very first match still has no date here.",
+        "overlay": "The blank in the calendar"
+      },
+      {
+        "seconds": "22–26",
+        "art": "sanguo-hero",
+        "frame": "Return to the hall.",
+        "voice": "What would you ask its writer?",
+        "overlay": "What would you ask its writer?"
+      }
+    ],
+    "sound": "Wind in cloth, a tightening thread, then a wooden tap.",
+    "carousel": [
+      "The board travelled on paper.",
+      "A research trail leads to a description by Möllendorff in 1876. Imagine reading it far from China.",
+      "We have a reference to the account. The very first match still has no date here.",
+      "What would you ask its writer?"
+    ],
+    "caption": "Sanguo Qi · 1876 account · Written record. A research trail leads to a description by Möllendorff in 1876. Imagine reading it far from China. We have a reference to the account. The very first match still has no date here. What would you ask its writer?",
+    "duration": 26
+  },
+  {
+    "tale": "sanguo-t03",
+    "opening": "Watch that line bend.",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "sanguo-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Watch that line bend.",
+        "overlay": "Watch that line bend."
+      },
+      {
+        "seconds": "3–10",
+        "art": "sanguo-t03",
+        "frame": "Green bends a yellow ribbon at the centre of a folded paper shape.",
+        "voice": "In 1913 Murray printed a diagram of a game for three kingdoms. Follow the joins.",
+        "overlay": "A diagram travels again"
+      },
+      {
+        "seconds": "10–15",
+        "art": "sanguo-t03b",
+        "frame": "Blue follows a curved blue line across a map towards a folding screen.",
+        "voice": "Blue says “Where do I put my elbow?”",
+        "overlay": "Where do I put my elbow?"
+      },
+      {
+        "seconds": "15–22",
+        "art": "sanguo-t03b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "Three sectors give each guest a side. A printed diagram can outlive the evening it depicts.",
+        "overlay": "Fold a third side in"
+      },
+      {
+        "seconds": "22–26",
+        "art": "sanguo-hero",
+        "frame": "Return to the hall.",
+        "voice": "Draw a table for three friends.",
+        "overlay": "Draw a table for three friends."
+      }
+    ],
+    "sound": "Wind in cloth, a tightening thread, then a wooden tap.",
+    "carousel": [
+      "Watch that line bend.",
+      "In 1913 Murray printed a diagram of a game for three kingdoms. Follow the joins.",
+      "Three sectors give each guest a side. A printed diagram can outlive the evening it depicts.",
+      "Draw a table for three friends."
+    ],
+    "caption": "Sanguo Qi · 1913 publication · Written record. In 1913 Murray printed a diagram of a game for three kingdoms. Follow the joins. Three sectors give each guest a side. A printed diagram can outlive the evening it depicts. Draw a table for three friends.",
+    "duration": 26
+  },
+  {
+    "tale": "sanguo-t04",
+    "opening": "Find room for one more.",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "sanguo-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Find room for one more.",
+        "overlay": "Find room for one more."
+      },
+      {
+        "seconds": "3–10",
+        "art": "sanguo-t04",
+        "frame": "Blue leans over a miniature three-wing illuminated table surrounded by stools.",
+        "voice": "Three players share 135 intersections in our reconstruction. A third chair changes what you notice.",
+        "overlay": "Meet at the seam"
+      },
+      {
+        "seconds": "10–15",
+        "art": "sanguo-t04b",
+        "frame": "Green slides a folded card beneath a wooden stool.",
+        "voice": "Green says “My other neighbour just moved.”",
+        "overlay": "My other neighbour just moved."
+      },
+      {
+        "seconds": "15–22",
+        "art": "sanguo-t04b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "Sit at each edge in turn. You’ll see two different rivals across the middle.",
+        "overlay": "A seat for the last arrival"
+      },
+      {
+        "seconds": "22–26",
+        "art": "sanguo-hero",
+        "frame": "Return to the hall.",
+        "voice": "Which seat would you choose?",
+        "overlay": "Which seat would you choose?"
+      }
+    ],
+    "sound": "Wind in cloth, a tightening thread, then a wooden tap.",
+    "carousel": [
+      "Find room for one more.",
+      "Three players share 135 intersections in our reconstruction. A third chair changes what you notice.",
+      "Sit at each edge in turn. You’ll see two different rivals across the middle.",
+      "Which seat would you choose?"
+    ],
+    "caption": "Sanguo Qi · FONSO edition · Reconstruction. Three players share 135 intersections in our reconstruction. A third chair changes what you notice. Sit at each edge in turn. You’ll see two different rivals across the middle. Which seat would you choose?",
+    "duration": 26
+  },
+  {
+    "tale": "sanguo-t05",
+    "opening": "Put that paint pot down.",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "sanguo-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Put that paint pot down.",
+        "overlay": "Put that paint pot down."
+      },
+      {
+        "seconds": "3–10",
+        "art": "sanguo-t05",
+        "frame": "Red lowers a brass ring beside a wooden disc on a cloth.",
+        "voice": "In our edition a piece can change controller while keeping its original colours. Watch the marker.",
+        "overlay": "The paint stays put"
+      },
+      {
+        "seconds": "10–15",
+        "art": "sanguo-t05b",
+        "frame": "Green holds a blank tag beside a coat with a disc and ring on the bench.",
+        "voice": "Green says “Who gets to move it now?”",
+        "overlay": "Who gets to move it now?"
+      },
+      {
+        "seconds": "15–22",
+        "art": "sanguo-t05b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "The owner ring tells you who commands the piece. Its old appearance carries another clue.",
+        "overlay": "Read both signs"
+      },
+      {
+        "seconds": "22–26",
+        "art": "sanguo-hero",
+        "frame": "Return to the hall.",
+        "voice": "What would work in grayscale?",
+        "overlay": "What would work in grayscale?"
+      }
+    ],
+    "sound": "Wind in cloth, a tightening thread, then a wooden tap.",
+    "carousel": [
+      "Put that paint pot down.",
+      "In our edition a piece can change controller while keeping its original colours. Watch the marker.",
+      "The owner ring tells you who commands the piece. Its old appearance carries another clue.",
+      "What would work in grayscale?"
+    ],
+    "caption": "Sanguo Qi · FONSO edition · Reconstruction. In our edition a piece can change controller while keeping its original colours. Watch the marker. The owner ring tells you who commands the piece. Its old appearance carries another clue. What would work in grayscale?",
+    "duration": 26
+  },
+  {
+    "tale": "sanguo-t06",
+    "opening": "Who moved the banners overnight?",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "sanguo-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Who moved the banners overnight?",
+        "overlay": "Who moved the banners overnight?"
+      },
+      {
+        "seconds": "3–10",
+        "art": "sanguo-t06",
+        "frame": "Green sews a loop onto a blue banner beside a large spool.",
+        "voice": "Our banner mender found every flag sewn firmly to its own balcony. An awkward arrangement here.",
+        "overlay": "A knot that comes loose"
+      },
+      {
+        "seconds": "10–15",
+        "art": "sanguo-t06b",
+        "frame": "Red finds three banners over adjacent archways with an unfinished loop beside a chair.",
+        "voice": "Red says “I only need one loop.”",
+        "overlay": "I only need one loop."
+      },
+      {
+        "seconds": "15–22",
+        "art": "sanguo-t06b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "In the morning the colours are unchanged. Every piece of silk is hanging somewhere else.",
+        "overlay": "Leave the dye alone"
+      },
+      {
+        "seconds": "22–26",
+        "art": "sanguo-hero",
+        "frame": "Return to the hall.",
+        "voice": "Where would you hang the last one?",
+        "overlay": "Where would you hang the last one?"
+      }
+    ],
+    "sound": "Wind in cloth, a tightening thread, then a wooden tap.",
+    "carousel": [
+      "Who moved the banners overnight?",
+      "Our banner mender found every flag sewn firmly to its own balcony. An awkward arrangement here.",
+      "In the morning the colours are unchanged. Every piece of silk is hanging somewhere else.",
+      "Where would you hang the last one?"
+    ],
+    "caption": "Sanguo Qi · Tonight in Lantern Harbor · Mascot fiction. Our banner mender found every flag sewn firmly to its own balcony. An awkward arrangement here. In the morning the colours are unchanged. Every piece of silk is hanging somewhere else. Where would you hang the last one?",
+    "duration": 26
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "tale": "sannin-t01",
+    "opening": "A game inside a magazine?",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "sannin-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "A game inside a magazine?",
+        "overlay": "A game inside a magazine?"
+      },
+      {
+        "seconds": "3–10",
+        "art": "sannin-t01",
+        "frame": "Blue opens a large folded paper insert beside a book and lantern.",
+        "voice": "Look inside the 1933 New Year special of Hinode. A museum preserves a remarkable extra.",
+        "overlay": "Something thicker than a page"
+      },
+      {
+        "seconds": "10–15",
+        "art": "sannin-t01b",
+        "frame": "Green slips a bookmark into an illustrated magazine.",
+        "voice": "Green says “Two friends, please. I’ve found our evening.”",
+        "overlay": "Two friends, please. I’ve found our evening."
+      },
+      {
+        "seconds": "15–22",
+        "art": "sannin-t01b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "The supplement carries the date January first. It gives three people a way into shogi.",
+        "overlay": "What the date belongs to"
+      },
+      {
+        "seconds": "22–26",
+        "art": "sannin-hero",
+        "frame": "Return to the hall.",
+        "voice": "Would you unfold it or frame it?",
+        "overlay": "Would you unfold it or frame it?"
+      }
+    ],
+    "sound": "Paper unfolding, footsteps in snow and a quiet garden bell.",
+    "carousel": [
+      "A game inside a magazine?",
+      "Look inside the 1933 New Year special of Hinode. A museum preserves a remarkable extra.",
+      "The supplement carries the date January first. It gives three people a way into shogi.",
+      "Would you unfold it or frame it?"
+    ],
+    "caption": "Sannin Shogi · 1 January 1933 · Written record. Look inside the 1933 New Year special of Hinode. A museum preserves a remarkable extra. The supplement carries the date January first. It gives three people a way into shogi. Would you unfold it or frame it?",
+    "duration": 26
+  },
+  {
+    "tale": "sannin-t02",
+    "opening": "What makes a page spring open?",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "sannin-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "What makes a page spring open?",
+        "overlay": "What makes a page spring open?"
+      },
+      {
+        "seconds": "3–10",
+        "art": "sannin-t02",
+        "frame": "Green sits beside a springing concertina of folded paper.",
+        "voice": "A 1933 supplement survives. Imagine three readers trying to flatten that surprise at home.",
+        "overlay": "From the shelf to the floor"
+      },
+      {
+        "seconds": "10–15",
+        "art": "sannin-t02b",
+        "frame": "Red tries to hold a springy folded sheet flat with a tea cup.",
+        "voice": "Red says “You hold the other corner!”",
+        "overlay": "You hold the other corner!"
+      },
+      {
+        "seconds": "15–22",
+        "art": "sannin-t02b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "Our readers and their stubborn fold are invented. The museum object is quite real.",
+        "overlay": "Pass the other corner"
+      },
+      {
+        "seconds": "22–26",
+        "art": "sannin-hero",
+        "frame": "Return to the hall.",
+        "voice": "Who would keep the corners flat?",
+        "overlay": "Who would keep the corners flat?"
+      }
+    ],
+    "sound": "Paper unfolding, footsteps in snow and a quiet garden bell.",
+    "carousel": [
+      "What makes a page spring open?",
+      "A 1933 supplement survives. Imagine three readers trying to flatten that surprise at home.",
+      "Our readers and their stubborn fold are invented. The museum object is quite real.",
+      "Who would keep the corners flat?"
+    ],
+    "caption": "Sannin Shogi · 1933 magazine supplement · Documented history. A 1933 supplement survives. Imagine three readers trying to flatten that surprise at home. Our readers and their stubborn fold are invented. The museum object is quite real. Who would keep the corners flat?",
+    "duration": 26
+  },
+  {
+    "tale": "sannin-t03",
+    "opening": "Point straight ahead. All three.",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "sannin-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Point straight ahead. All three.",
+        "overlay": "Point straight ahead. All three."
+      },
+      {
+        "seconds": "3–10",
+        "art": "sannin-t03",
+        "frame": "Blue looks down a snowy lantern path with several branches.",
+        "voice": "In our selected edition, three players share a hexagonal field with 127 cells.",
+        "overlay": "Walk around the garden"
+      },
+      {
+        "seconds": "10–15",
+        "art": "sannin-t03b",
+        "frame": "Red looks through a succession of red wooden gates in the snow.",
+        "voice": "Red says “We just pointed three different ways.”",
+        "overlay": "We just pointed three different ways."
+      },
+      {
+        "seconds": "15–22",
+        "art": "sannin-t03b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "Every army has its own orientation. Walk round the table and watch what changes for you.",
+        "overlay": "Try the opposite chair"
+      },
+      {
+        "seconds": "22–26",
+        "art": "sannin-hero",
+        "frame": "Return to the hall.",
+        "voice": "Which direction would you call forward?",
+        "overlay": "Which direction would you call forward?"
+      }
+    ],
+    "sound": "Paper unfolding, footsteps in snow and a quiet garden bell.",
+    "carousel": [
+      "Point straight ahead. All three.",
+      "In our selected edition, three players share a hexagonal field with 127 cells.",
+      "Every army has its own orientation. Walk round the table and watch what changes for you.",
+      "Which direction would you call forward?"
+    ],
+    "caption": "Sannin Shogi · Selected digital edition · Regional variant. In our selected edition, three players share a hexagonal field with 127 cells. Every army has its own orientation. Walk round the table and watch what changes for you. Which direction would you call forward?",
+    "duration": 26
+  },
+  {
+    "tale": "sannin-t04",
+    "opening": "A garden in a game?",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "sannin-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "A garden in a game?",
+        "overlay": "A garden in a game?"
+      },
+      {
+        "seconds": "3–10",
+        "art": "sannin-t04",
+        "frame": "Red holds a rolled mat beside a low garden gate.",
+        "voice": "One place has an unusually tempting name. Red has already brought a welcome mat.",
+        "overlay": "The tempting shortcut"
+      },
+      {
+        "seconds": "10–15",
+        "art": "sannin-t04b",
+        "frame": "Blue rests a rolled mat beside an open garden gate.",
+        "voice": "Blue says “Do I get a prize for arriving?”",
+        "overlay": "Do I get a prize for arriving?"
+      },
+      {
+        "seconds": "15–22",
+        "art": "sannin-t04b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "It’s the Pleasure Garden. Whether a piece can enter depends on the position and the rules.",
+        "overlay": "Wait by the gate"
+      },
+      {
+        "seconds": "22–26",
+        "art": "sannin-hero",
+        "frame": "Return to the hall.",
+        "voice": "What would you name a special space?",
+        "overlay": "What would you name a special space?"
+      }
+    ],
+    "sound": "Paper unfolding, footsteps in snow and a quiet garden bell.",
+    "carousel": [
+      "A garden in a game?",
+      "One place has an unusually tempting name. Red has already brought a welcome mat.",
+      "It’s the Pleasure Garden. Whether a piece can enter depends on the position and the rules.",
+      "What would you name a special space?"
+    ],
+    "caption": "Sannin Shogi · Selected digital edition · Regional variant. One place has an unusually tempting name. Red has already brought a welcome mat. It’s the Pleasure Garden. Whether a piece can enter depends on the position and the rules. What would you name a special space?",
+    "duration": 26
+  },
+  {
+    "tale": "sannin-t05",
+    "opening": "Two friends just went quiet.",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "sannin-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Two friends just went quiet.",
+        "overlay": "Two friends just went quiet."
+      },
+      {
+        "seconds": "3–10",
+        "art": "sannin-t05",
+        "frame": "Red watches three garden lanterns lean on curved branches.",
+        "voice": "In a three-player game, an alliance gives one guest plenty to think about.",
+        "overlay": "The empty pause"
+      },
+      {
+        "seconds": "10–15",
+        "art": "sannin-t05b",
+        "frame": "Green sits beside a steady lantern while two smaller lamps swing overhead.",
+        "voice": "Green says “Was that a nod or a sneeze?”",
+        "overlay": "Was that a nod or a sneeze?"
+      },
+      {
+        "seconds": "15–22",
+        "art": "sannin-t05b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "Our edition includes alliances. A gesture between these fictional guides is only a joke.",
+        "overlay": "Pull up your own stool"
+      },
+      {
+        "seconds": "22–26",
+        "art": "sannin-hero",
+        "frame": "Return to the hall.",
+        "voice": "Would you rather propose an alliance or wait?",
+        "overlay": "Would you rather propose an alliance or wait?"
+      }
+    ],
+    "sound": "Paper unfolding, footsteps in snow and a quiet garden bell.",
+    "carousel": [
+      "Two friends just went quiet.",
+      "In a three-player game, an alliance gives one guest plenty to think about.",
+      "Our edition includes alliances. A gesture between these fictional guides is only a joke.",
+      "Would you rather propose an alliance or wait?"
+    ],
+    "caption": "Sannin Shogi · Selected digital edition · Regional variant. In a three-player game, an alliance gives one guest plenty to think about. Our edition includes alliances. A gesture between these fictional guides is only a joke. Would you rather propose an alliance or wait?",
+    "duration": 26
+  },
+  {
+    "tale": "sannin-t06",
+    "opening": "Everyone walked straight. Somehow.",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "sannin-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Everyone walked straight. Somehow.",
+        "overlay": "Everyone walked straight. Somehow."
+      },
+      {
+        "seconds": "3–10",
+        "art": "sannin-t06",
+        "frame": "Blue stands by three trails in snow beneath a pine.",
+        "voice": "Fresh snow hid every path in our garden. Three friends left from three different gates.",
+        "overlay": "Whose path is missing?"
+      },
+      {
+        "seconds": "10–15",
+        "art": "sannin-t06b",
+        "frame": "Red looks out at converging footprints beneath a lit tree.",
+        "voice": "Red says “I can hear you on both sides!”",
+        "overlay": "I can hear you on both sides!"
+      },
+      {
+        "seconds": "15–22",
+        "art": "sannin-t06b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "Their tracks met under a pine. Only from the gate could they see the shape they’d made.",
+        "overlay": "Meet us in the middle"
+      },
+      {
+        "seconds": "22–26",
+        "art": "sannin-hero",
+        "frame": "Return to the hall.",
+        "voice": "Sketch their paths before the snow melts.",
+        "overlay": "Sketch their paths before the snow melts."
+      }
+    ],
+    "sound": "Paper unfolding, footsteps in snow and a quiet garden bell.",
+    "carousel": [
+      "Everyone walked straight. Somehow.",
+      "Fresh snow hid every path in our garden. Three friends left from three different gates.",
+      "Their tracks met under a pine. Only from the gate could they see the shape they’d made.",
+      "Sketch their paths before the snow melts."
+    ],
+    "caption": "Sannin Shogi · Tonight in Lantern Harbor · Mascot fiction. Fresh snow hid every path in our garden. Three friends left from three different gates. Their tracks met under a pine. Only from the gate could they see the shape they’d made. Sketch their paths before the snow melts.",
+    "duration": 26
+  }
+]

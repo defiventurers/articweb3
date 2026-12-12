@@ -1,0 +1,302 @@
+[
+  {
+    "tale": "yanyi-t01",
+    "opening": "Why is the brightest seat empty?",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "yanyi-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Why is the brightest seat empty?",
+        "overlay": "Why is the brightest seat empty?"
+      },
+      {
+        "seconds": "3–10",
+        "art": "yanyi-t01",
+        "frame": "A red usher in a pillbox cap stands beside three counters under a stage lamp.",
+        "voice": "Three guests arrive in a court inspired by the Three Kingdoms. A golden lamp is already glowing.",
+        "overlay": "The usher counts to three"
+      },
+      {
+        "seconds": "10–15",
+        "art": "yanyi-t01b",
+        "frame": "Blue holds an unmarked folder below a theatrical spotlight.",
+        "voice": "Blue says “Did we forget somebody?”",
+        "overlay": "Did we forget somebody?"
+      },
+      {
+        "seconds": "15–22",
+        "art": "yanyi-t01b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "The old setting inspired a modern design. The lamp in our hall stands for a separate force.",
+        "overlay": "An old setting for a design"
+      },
+      {
+        "seconds": "22–26",
+        "art": "yanyi-hero",
+        "frame": "Return to the hall.",
+        "voice": "How many invitations would you send?",
+        "overlay": "How many invitations would you send?"
+      }
+    ],
+    "sound": "The curtain ring slides. A wick catches and the stage goes quiet.",
+    "carousel": [
+      "Why is the brightest seat empty?",
+      "Three guests arrive in a court inspired by the Three Kingdoms. A golden lamp is already glowing.",
+      "The old setting inspired a modern design. The lamp in our hall stands for a separate force.",
+      "How many invitations would you send?"
+    ],
+    "caption": "Sanguo Yan Yi Qi · Three Kingdoms story setting · Historical backdrop. Three guests arrive in a court inspired by the Three Kingdoms. A golden lamp is already glowing. The old setting inspired a modern design. The lamp in our hall stands for a separate force. How many invitations would you send?",
+    "duration": 26
+  },
+  {
+    "tale": "yanyi-t02",
+    "opening": "Fifty-three pieces. Why the odd number?",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "yanyi-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Fifty-three pieces. Why the odd number?",
+        "overlay": "Fifty-three pieces. Why the odd number?"
+      },
+      {
+        "seconds": "3–10",
+        "art": "yanyi-t02",
+        "frame": "Blue measures a square at an archive desk with a small dish beside it.",
+        "voice": "A design filed in China in 2005 describes three sets of sixteen. Count them out.",
+        "overlay": "Put a day in the margin"
+      },
+      {
+        "seconds": "10–15",
+        "art": "yanyi-t02b",
+        "frame": "Green sets a pale counter near a saucer and bags of pieces.",
+        "voice": "Green says “Forty-eight. I have some left.”",
+        "overlay": "Forty-eight. I have some left."
+      },
+      {
+        "seconds": "15–22",
+        "art": "yanyi-t02b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "Five pieces remain. Keep them together in a little dish for the Han force.",
+        "overlay": "Count the sets"
+      },
+      {
+        "seconds": "22–26",
+        "art": "yanyi-hero",
+        "frame": "Return to the hall.",
+        "voice": "Would you have spotted the extra five?",
+        "overlay": "Would you have spotted the extra five?"
+      }
+    ],
+    "sound": "The curtain ring slides. A wick catches and the stage goes quiet.",
+    "carousel": [
+      "Fifty-three pieces. Why the odd number?",
+      "A design filed in China in 2005 describes three sets of sixteen. Count them out.",
+      "Five pieces remain. Keep them together in a little dish for the Han force.",
+      "Would you have spotted the extra five?"
+    ],
+    "caption": "Sanguo Yan Yi Qi · 22 August 2005 · Written record. A design filed in China in 2005 describes three sets of sixteen. Count them out. Five pieces remain. Keep them together in a little dish for the Han force. Would you have spotted the extra five?",
+    "duration": 26
+  },
+  {
+    "tale": "yanyi-t03",
+    "opening": "Two agree. Who gains help?",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "yanyi-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Two agree. Who gains help?",
+        "overlay": "Two agree. Who gains help?"
+      },
+      {
+        "seconds": "3–10",
+        "art": "yanyi-t03",
+        "frame": "Green shows a lined box holding five light game counters.",
+        "voice": "The design published in 2007 begins with five Han pieces at rest. Two sides form an alliance.",
+        "overlay": "Read the small group last"
+      },
+      {
+        "seconds": "10–15",
+        "art": "yanyi-t03b",
+        "frame": "Red brings a small lantern close to a saucer of counters.",
+        "voice": "Red says “Look at the guest left out.”",
+        "overlay": "Look at the guest left out."
+      },
+      {
+        "seconds": "15–22",
+        "art": "yanyi-t03b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "In that description the third side gains access to Han. Suddenly everybody is watching the middle.",
+        "overlay": "The third guest hears the news"
+      },
+      {
+        "seconds": "22–26",
+        "art": "yanyi-hero",
+        "frame": "Return to the hall.",
+        "voice": "Would that change your choice of ally?",
+        "overlay": "Would that change your choice of ally?"
+      }
+    ],
+    "sound": "The curtain ring slides. A wick catches and the stage goes quiet.",
+    "carousel": [
+      "Two agree. Who gains help?",
+      "The design published in 2007 begins with five Han pieces at rest. Two sides form an alliance.",
+      "In that description the third side gains access to Han. Suddenly everybody is watching the middle.",
+      "Would that change your choice of ally?"
+    ],
+    "caption": "Sanguo Yan Yi Qi · 21 February 2007 publication · Written record. The design published in 2007 begins with five Han pieces at rest. Two sides form an alliance. In that description the third side gains access to Han. Suddenly everybody is watching the middle. Would that change your choice of ally?",
+    "duration": 26
+  },
+  {
+    "tale": "yanyi-t04",
+    "opening": "Four forces. How many chairs?",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "yanyi-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Four forces. How many chairs?",
+        "overlay": "Four forces. How many chairs?"
+      },
+      {
+        "seconds": "3–10",
+        "art": "yanyi-t04-final",
+        "frame": "The blue narrator points to a single golden lamp against the snowy harbor.",
+        "voice": "Wei, Shu and Wu each have a player in our edition. The yellow Han force also has pieces.",
+        "overlay": "Count the players aloud"
+      },
+      {
+        "seconds": "10–15",
+        "art": "yanyi-t04b",
+        "frame": "Red stands near coloured cushions in front of an illuminated dais.",
+        "voice": "Red says “I’ll put the fourth chair away.”",
+        "overlay": "I’ll put the fourth chair away."
+      },
+      {
+        "seconds": "15–22",
+        "art": "yanyi-t04b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "Three people sit down. The central force can matter without a guest of its own.",
+        "overlay": "Name before colour"
+      },
+      {
+        "seconds": "22–26",
+        "art": "yanyi-hero",
+        "frame": "Return to the hall.",
+        "voice": "Who did you think would sit there?",
+        "overlay": "Who did you think would sit there?"
+      }
+    ],
+    "sound": "The curtain ring slides. A wick catches and the stage goes quiet.",
+    "carousel": [
+      "Four forces. How many chairs?",
+      "Wei, Shu and Wu each have a player in our edition. The yellow Han force also has pieces.",
+      "Three people sit down. The central force can matter without a guest of its own.",
+      "Who did you think would sit there?"
+    ],
+    "caption": "Sanguo Yan Yi Qi · FONSO edition · Modern adaptation. Wei, Shu and Wu each have a player in our edition. The yellow Han force also has pieces. Three people sit down. The central force can matter without a guest of its own. Who did you think would sit there?",
+    "duration": 26
+  },
+  {
+    "tale": "yanyi-t05",
+    "opening": "Can a colour tell two stories?",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "yanyi-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Can a colour tell two stories?",
+        "overlay": "Can a colour tell two stories?"
+      },
+      {
+        "seconds": "3–10",
+        "art": "yanyi-t05",
+        "frame": "Red looks toward two cushions beside a stage curtain.",
+        "voice": "Pause when control changes. Look at the piece first. Then ask who has permission to move it.",
+        "overlay": "Hear the room change"
+      },
+      {
+        "seconds": "10–15",
+        "art": "yanyi-t05b",
+        "frame": "Blue holds a blank tag above a wooden tile in a lined case.",
+        "voice": "Blue says “I need another label.”",
+        "overlay": "I need another label."
+      },
+      {
+        "seconds": "15–22",
+        "art": "yanyi-t05b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "An original identity and a current controller can differ. The stage lighting is just our illustration.",
+        "overlay": "Follow the next owner"
+      },
+      {
+        "seconds": "22–26",
+        "art": "yanyi-hero",
+        "frame": "Return to the hall.",
+        "voice": "How would you show both at once?",
+        "overlay": "How would you show both at once?"
+      }
+    ],
+    "sound": "The curtain ring slides. A wick catches and the stage goes quiet.",
+    "carousel": [
+      "Can a colour tell two stories?",
+      "Pause when control changes. Look at the piece first. Then ask who has permission to move it.",
+      "An original identity and a current controller can differ. The stage lighting is just our illustration.",
+      "How would you show both at once?"
+    ],
+    "caption": "Sanguo Yan Yi Qi · FONSO edition · Modern adaptation. Pause when control changes. Look at the piece first. Then ask who has permission to move it. An original identity and a current controller can differ. The stage lighting is just our illustration. How would you show both at once?",
+    "duration": 26
+  },
+  {
+    "tale": "yanyi-t06",
+    "opening": "Somebody left one light on.",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "yanyi-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Somebody left one light on.",
+        "overlay": "Somebody left one light on."
+      },
+      {
+        "seconds": "3–10",
+        "art": "yanyi-t06",
+        "frame": "Blue folds a paper shade beside a chair-shaped patch of light.",
+        "voice": "The three guest lamps go dark. Our usher finds a note caught on the gold lamp.",
+        "overlay": "One lamp is still lit"
+      },
+      {
+        "seconds": "10–15",
+        "art": "yanyi-t06b",
+        "frame": "Green arrives beside the chair-shaped light cast by a folded shade.",
+        "voice": "Green says “It’s a drawing of a chair.”",
+        "overlay": "It’s a drawing of a chair."
+      },
+      {
+        "seconds": "15–22",
+        "art": "yanyi-t06b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "Folded into a shade, the paper casts a chair on the floor for tomorrow’s visitors.",
+        "overlay": "A better place to wait"
+      },
+      {
+        "seconds": "22–26",
+        "art": "yanyi-hero",
+        "frame": "Return to the hall.",
+        "voice": "Which shape would you cut in paper?",
+        "overlay": "Which shape would you cut in paper?"
+      }
+    ],
+    "sound": "The curtain ring slides. A wick catches and the stage goes quiet.",
+    "carousel": [
+      "Somebody left one light on.",
+      "The three guest lamps go dark. Our usher finds a note caught on the gold lamp.",
+      "Folded into a shade, the paper casts a chair on the floor for tomorrow’s visitors.",
+      "Which shape would you cut in paper?"
+    ],
+    "caption": "Sanguo Yan Yi Qi · Tonight in Lantern Harbor · Mascot fiction. The three guest lamps go dark. Our usher finds a note caught on the gold lamp. Folded into a shade, the paper casts a chair on the floor for tomorrow’s visitors. Which shape would you cut in paper?",
+    "duration": 26
+  }
+]

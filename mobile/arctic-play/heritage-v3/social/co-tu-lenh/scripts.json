@@ -1,0 +1,302 @@
+[
+  {
+    "tale": "co-tu-lenh-t01",
+    "opening": "A writer closes his notebook.",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "co-tu-lenh-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "A writer closes his notebook.",
+        "overlay": "A writer closes his notebook."
+      },
+      {
+        "seconds": "3–10",
+        "art": "co-tu-lenh-t01",
+        "frame": "Blue sets a pen beside a closed game case on a round table.",
+        "voice": "Nguyễn Quý Hải created a Vietnamese board game called Cờ Tư Lệnh. Open the case.",
+        "overlay": "The author and the game"
+      },
+      {
+        "seconds": "10–15",
+        "art": "co-tu-lenh-t01b",
+        "frame": "Blue opens a case containing a boat, paper glider and curved land model.",
+        "voice": "Blue says “Where does the sea go?”",
+        "overlay": "Where does the sea go?"
+      },
+      {
+        "seconds": "15–22",
+        "art": "co-tu-lenh-t01b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "A sports profile records official recognition in November 2010. The game is also known as Commander Chess.",
+        "overlay": "Open the box instead"
+      },
+      {
+        "seconds": "22–26",
+        "art": "co-tu-lenh-hero",
+        "frame": "Return to the hall.",
+        "voice": "What would you ask its creator?",
+        "overlay": "What would you ask its creator?"
+      }
+    ],
+    "sound": "A case opens, water laps the quay and a stool scrapes the floor.",
+    "carousel": [
+      "A writer closes his notebook.",
+      "Nguyễn Quý Hải created a Vietnamese board game called Cờ Tư Lệnh. Open the case.",
+      "A sports profile records official recognition in November 2010. The game is also known as Commander Chess.",
+      "What would you ask its creator?"
+    ],
+    "caption": "Cờ Tư Lệnh · 2010 recognition · Documented history. Nguyễn Quý Hải created a Vietnamese board game called Cờ Tư Lệnh. Open the case. A sports profile records official recognition in November 2010. The game is also known as Commander Chess. What would you ask its creator?",
+    "duration": 26
+  },
+  {
+    "tale": "co-tu-lenh-t02",
+    "opening": "What would a child ask first?",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "co-tu-lenh-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "What would a child ask first?",
+        "overlay": "What would a child ask first?"
+      },
+      {
+        "seconds": "3–10",
+        "art": "co-tu-lenh-t02",
+        "frame": "Green leans from a small stool toward a wooden boat model.",
+        "voice": "A 2013 article shows the creator introducing the game to children. Our smallest guest speaks up.",
+        "overlay": "Be small enough to ask"
+      },
+      {
+        "seconds": "10–15",
+        "art": "co-tu-lenh-t02b",
+        "frame": "Green reaches towards a small stool beside a box of teaching props.",
+        "voice": "Green says “Is knowing its name enough?”",
+        "overlay": "Is knowing its name enough?"
+      },
+      {
+        "seconds": "15–22",
+        "art": "co-tu-lenh-t02b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "The teacher pulls up a stool. At our imaginary table, a good lesson starts with that question.",
+        "overlay": "Start by listening"
+      },
+      {
+        "seconds": "22–26",
+        "art": "co-tu-lenh-hero",
+        "frame": "Return to the hall.",
+        "voice": "What question helped you learn a game?",
+        "overlay": "What question helped you learn a game?"
+      }
+    ],
+    "sound": "A case opens, water laps the quay and a stool scrapes the floor.",
+    "carousel": [
+      "What would a child ask first?",
+      "A 2013 article shows the creator introducing the game to children. Our smallest guest speaks up.",
+      "The teacher pulls up a stool. At our imaginary table, a good lesson starts with that question.",
+      "What question helped you learn a game?"
+    ],
+    "caption": "Cờ Tư Lệnh · January 2013 report · Documented history. A 2013 article shows the creator introducing the game to children. Our smallest guest speaks up. The teacher pulls up a stool. At our imaginary table, a good lesson starts with that question. What question helped you learn a game?",
+    "duration": 26
+  },
+  {
+    "tale": "co-tu-lenh-t03",
+    "opening": "Eight coats. How many games?",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "co-tu-lenh-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Eight coats. How many games?",
+        "overlay": "Eight coats. How many games?"
+      },
+      {
+        "seconds": "3–10",
+        "art": "co-tu-lenh-t03",
+        "frame": "Red sets two wooden stools in a room with coats on pegs.",
+        "voice": "A school reported eight participants from four groups at an event in April 2013.",
+        "overlay": "The room fills up"
+      },
+      {
+        "seconds": "10–15",
+        "art": "co-tu-lenh-t03b",
+        "frame": "Blue stands in a room facing two stools beneath a large harbor window.",
+        "voice": "Blue says “I’ve only set out two stools.”",
+        "overlay": "I’ve only set out two stools."
+      },
+      {
+        "seconds": "15–22",
+        "art": "co-tu-lenh-t03b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "Two people play at a table. A room full of competitors and a single match count different things.",
+        "overlay": "Two at a table"
+      },
+      {
+        "seconds": "22–26",
+        "art": "co-tu-lenh-hero",
+        "frame": "Return to the hall.",
+        "voice": "How would you seat eight at once?",
+        "overlay": "How would you seat eight at once?"
+      }
+    ],
+    "sound": "A case opens, water laps the quay and a stool scrapes the floor.",
+    "carousel": [
+      "Eight coats. How many games?",
+      "A school reported eight participants from four groups at an event in April 2013.",
+      "Two people play at a table. A room full of competitors and a single match count different things.",
+      "How would you seat eight at once?"
+    ],
+    "caption": "Cờ Tư Lệnh · 30 April 2013 event · Documented history. A school reported eight participants from four groups at an event in April 2013. Two people play at a table. A room full of competitors and a single match count different things. How would you seat eight at once?",
+    "duration": 26
+  },
+  {
+    "tale": "co-tu-lenh-t04",
+    "opening": "Four tables by the lake.",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "co-tu-lenh-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Four tables by the lake.",
+        "overlay": "Four tables by the lake."
+      },
+      {
+        "seconds": "3–10",
+        "art": "co-tu-lenh-t04",
+        "frame": "Blue raises a striped awning beside a waterside bicycle and small stools.",
+        "voice": "A 2018 programme announced friendly play near Hồ Gươm. Imagine stopping on an evening walk.",
+        "overlay": "A game on the walking street"
+      },
+      {
+        "seconds": "10–15",
+        "art": "co-tu-lenh-t04b",
+        "frame": "Green pauses with a bicycle by a warmly lit game table.",
+        "voice": "Green says “Who won the last game?”",
+        "overlay": "Who won the last game?"
+      },
+      {
+        "seconds": "15–22",
+        "art": "co-tu-lenh-t04b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "The programme tells us what organisers planned. To learn what happened, we’d need another record.",
+        "overlay": "Read the programme carefully"
+      },
+      {
+        "seconds": "22–26",
+        "art": "co-tu-lenh-hero",
+        "frame": "Return to the hall.",
+        "voice": "Would you stop to watch or join in?",
+        "overlay": "Would you stop to watch or join in?"
+      }
+    ],
+    "sound": "A case opens, water laps the quay and a stool scrapes the floor.",
+    "carousel": [
+      "Four tables by the lake.",
+      "A 2018 programme announced friendly play near Hồ Gươm. Imagine stopping on an evening walk.",
+      "The programme tells us what organisers planned. To learn what happened, we’d need another record.",
+      "Would you stop to watch or join in?"
+    ],
+    "caption": "Cờ Tư Lệnh · 30 September 2018 programme · Written record. A 2018 programme announced friendly play near Hồ Gươm. Imagine stopping on an evening walk. The programme tells us what organisers planned. To learn what happened, we’d need another record. Would you stop to watch or join in?",
+    "duration": 26
+  },
+  {
+    "tale": "co-tu-lenh-t05",
+    "opening": "The table has a coastline.",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "co-tu-lenh-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "The table has a coastline.",
+        "overlay": "The table has a coastline."
+      },
+      {
+        "seconds": "3–10",
+        "art": "co-tu-lenh-t05",
+        "frame": "Blue traces a cloth coastline with a small boat and bridge.",
+        "voice": "A curved shore runs through our model. Look at the places where the land meets the water.",
+        "overlay": "Look at the water"
+      },
+      {
+        "seconds": "10–15",
+        "art": "co-tu-lenh-t05b",
+        "frame": "Red studies picture cards showing a boat and aircraft beside a cloth coastline.",
+        "voice": "Red says “Is that the edge of the game?”",
+        "overlay": "Is that the edge of the game?"
+      },
+      {
+        "seconds": "15–22",
+        "art": "co-tu-lenh-t05b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "The landscape introduces a practice reconstruction. We’re still checking its exact rules.",
+        "overlay": "Keep your place"
+      },
+      {
+        "seconds": "22–26",
+        "art": "co-tu-lenh-hero",
+        "frame": "Return to the hall.",
+        "voice": "What would you mark on the map first?",
+        "overlay": "What would you mark on the map first?"
+      }
+    ],
+    "sound": "A case opens, water laps the quay and a stool scrapes the floor.",
+    "carousel": [
+      "The table has a coastline.",
+      "A curved shore runs through our model. Look at the places where the land meets the water.",
+      "The landscape introduces a practice reconstruction. We’re still checking its exact rules.",
+      "What would you mark on the map first?"
+    ],
+    "caption": "Cờ Tư Lệnh · FONSO practice reconstruction · Reconstruction. A curved shore runs through our model. Look at the places where the land meets the water. The landscape introduces a practice reconstruction. We’re still checking its exact rules. What would you mark on the map first?",
+    "duration": 26
+  },
+  {
+    "tale": "co-tu-lenh-t06",
+    "opening": "Listen to the case.",
+    "shots": [
+      {
+        "seconds": "0–3",
+        "art": "co-tu-lenh-cover",
+        "frame": "Open on the cover portrait.",
+        "voice": "Listen to the case.",
+        "overlay": "Listen to the case."
+      },
+      {
+        "seconds": "3–10",
+        "art": "co-tu-lenh-t06",
+        "frame": "Green wraps a small boat inside a lined case, stools behind.",
+        "voice": "The last guest leaves. Something rattles inside Green’s carrying case on the way home.",
+        "overlay": "The missing sound"
+      },
+      {
+        "seconds": "10–15",
+        "art": "co-tu-lenh-t06b",
+        "frame": "Blue pauses near two stools by a closed waterside shop as a bicycle casts its shadow.",
+        "voice": "Blue says “There’s a boat on its side!”",
+        "overlay": "There’s a boat on its side!"
+      },
+      {
+        "seconds": "15–22",
+        "art": "co-tu-lenh-t06b",
+        "frame": "Hold the detail. Bring up the evidence label.",
+        "voice": "A folded cloth quiets the boat. Two stools at the door tell tomorrow’s visitors where to sit.",
+        "overlay": "An invitation for tomorrow"
+      },
+      {
+        "seconds": "22–26",
+        "art": "co-tu-lenh-hero",
+        "frame": "Return to the hall.",
+        "voice": "What sound means game night to you?",
+        "overlay": "What sound means game night to you?"
+      }
+    ],
+    "sound": "A case opens, water laps the quay and a stool scrapes the floor.",
+    "carousel": [
+      "Listen to the case.",
+      "The last guest leaves. Something rattles inside Green’s carrying case on the way home.",
+      "A folded cloth quiets the boat. Two stools at the door tell tomorrow’s visitors where to sit.",
+      "What sound means game night to you?"
+    ],
+    "caption": "Cờ Tư Lệnh · Tonight in Lantern Harbor · Mascot fiction. The last guest leaves. Something rattles inside Green’s carrying case on the way home. A folded cloth quiets the boat. Two stools at the door tell tomorrow’s visitors where to sit. What sound means game night to you?",
+    "duration": 26
+  }
+]

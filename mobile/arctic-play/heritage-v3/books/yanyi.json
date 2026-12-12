@@ -1,0 +1,440 @@
+{
+  "gameId": "yanyi",
+  "title": "Sanguo Yan Yi Qi",
+  "hall": "Yellow Lantern Court",
+  "tales": [
+    {
+      "id": "yanyi-t01",
+      "title": "Who gets the brightest lamp?",
+      "navTitle": "Who gets the brightest lamp?",
+      "date": "Three Kingdoms story setting",
+      "dateKind": "approximate",
+      "dateContext": "The setting supplies faction names; it does not date the design.",
+      "label": "Historical backdrop",
+      "chapters": [
+        {
+          "id": "yanyi-t01-p01",
+          "title": "The usher counts to three",
+          "text": "Three guests file into the Yellow Lantern Court. One each for Wei, Shu and Wu. Then Red looks up. A fourth light hangs over the middle of the room, brighter than any of theirs. He checks his guest list again. Whose chair did he forget?",
+          "alt": "A red usher in a pillbox cap stands beside three counters under a stage lamp.",
+          "image": "assets/heritage/yanyi/yanyi-t01.webp",
+          "assetId": "yanyi-t01",
+          "claimIds": [
+            "yanyi-t01-c"
+          ],
+          "hostIds": [
+            "retsba"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "retsba"
+          ]
+        },
+        {
+          "id": "yanyi-t01-p02",
+          "title": "An old setting for a design",
+          "text": "Names from the Three Kingdoms world give this game its setting. Its design has a much more recent paper trail. Before you pull up another chair, follow that trail. It explains how a light can matter to everybody at the table without needing its own player.",
+          "alt": "Blue holds an unmarked folder below a theatrical spotlight.",
+          "image": "assets/heritage/yanyi/yanyi-t01b.webp",
+          "assetId": "yanyi-t01b",
+          "claimIds": [
+            "yanyi-t01-c"
+          ],
+          "hostIds": [
+            "retsba"
+          ],
+          "interaction": "yanyi-d3",
+          "illustratorHostIds": [
+            "pengu"
+          ],
+          "question": {
+            "question": "What does the Three Kingdoms setting tell us?",
+            "answers": [
+              "The filing year of the modern design",
+              "Where the faction names come from"
+            ],
+            "correctIndex": 1,
+            "success": "The names evoke an older world. The paperwork has its own date.",
+            "retry": "Look again. The names evoke an older world. The paperwork has its own date."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "The setting supplies faction names; it does not date the design.",
+        "sources": [
+          {
+            "sourceId": "PAT",
+            "label": "Chinese utility-model record CN2870925Y",
+            "url": "https://patents.google.com/patent/CN2870925Y/zh",
+            "locator": "Bibliographic data, inventor field and abstract, filed 2005-08-22, published 2007-02-21"
+          },
+          {
+            "sourceId": "CAT",
+            "label": "FONSO · selected game edition",
+            "url": "",
+            "locator": "Sanguo Yan Yi Qi"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    },
+    {
+      "id": "yanyi-t02",
+      "title": "A square on an application",
+      "navTitle": "A square on an application",
+      "date": "22 August 2005",
+      "dateKind": "recording era",
+      "dateContext": "The design lists 53 pieces and a filing date in 2005.",
+      "label": "Written record",
+      "chapters": [
+        {
+          "id": "yanyi-t02-p01",
+          "title": "Put a day in the margin",
+          "text": "A Chinese utility-model record names 翟辉 as inventor of 三国演弈棋 and gives 22 August 2005 as its filing date. Blue has found a day he can put in the margin. It belongs to paperwork for a particular design set among three competing kingdoms.",
+          "alt": "Blue measures a square at an archive desk with a small dish beside it.",
+          "image": "assets/heritage/yanyi/yanyi-t02.webp",
+          "assetId": "yanyi-t02",
+          "claimIds": [
+            "yanyi-t02-c"
+          ],
+          "hostIds": [
+            "pengu"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "pengu"
+          ]
+        },
+        {
+          "id": "yanyi-t02-p02",
+          "title": "Count the sets",
+          "text": "A square board and 53 pieces appear in the abstract. Three sets of sixteen account for 48 of them. Green puts five little counters into a separate saucer. Without looking ahead, can you guess which force those five represent?",
+          "alt": "Green sets a pale counter near a saucer and bags of pieces.",
+          "image": "assets/heritage/yanyi/yanyi-t02b.webp",
+          "assetId": "yanyi-t02b",
+          "claimIds": [
+            "yanyi-t02-c"
+          ],
+          "hostIds": [
+            "pengu"
+          ],
+          "interaction": "yanyi-d1",
+          "illustratorHostIds": [
+            "abster"
+          ],
+          "question": {
+            "question": "Which date records the design filing?",
+            "answers": [
+              "22 August 2005.",
+              "21 February 2007."
+            ],
+            "correctIndex": 0,
+            "success": "The 2007 date is publication. Filing and publication describe different events.",
+            "retry": "Look again. The design lists 53 pieces and a filing date in 2005."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "The design lists 53 pieces and a filing date in 2005.",
+        "sources": [
+          {
+            "sourceId": "PAT",
+            "label": "Chinese utility-model record CN2870925Y",
+            "url": "https://patents.google.com/patent/CN2870925Y/zh",
+            "locator": "Bibliographic data, inventor field and abstract, filed 2005-08-22, published 2007-02-21"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    },
+    {
+      "id": "yanyi-t03",
+      "title": "Five pieces in reserve",
+      "navTitle": "Five pieces in reserve",
+      "date": "21 February 2007 publication",
+      "dateKind": "publication",
+      "dateContext": "The design was published in 2007 and describes five Han units.",
+      "label": "Written record",
+      "chapters": [
+        {
+          "id": "yanyi-t03-p01",
+          "title": "Read the small group last",
+          "text": "The description became public in 2007. It gives the Han force three chariots, a cannon and a commander. These five begin at rest. The quiet group in the middle changes the question for every guest thinking of finding a partner.",
+          "alt": "Green shows a lined box holding five light game counters.",
+          "image": "assets/heritage/yanyi/yanyi-t03.webp",
+          "assetId": "yanyi-t03",
+          "claimIds": [
+            "yanyi-t03-c"
+          ],
+          "hostIds": [
+            "abster"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "abster"
+          ]
+        },
+        {
+          "id": "yanyi-t03-p02",
+          "title": "The third guest hears the news",
+          "text": "In the filed design, an alliance between two parties gives the remaining side access to the Han force. Green looks at the same five counters again. A minute ago they seemed like leftovers. Now they are the first thing he would ask about.",
+          "alt": "Red brings a small lantern close to a saucer of counters.",
+          "image": "assets/heritage/yanyi/yanyi-t03b.webp",
+          "assetId": "yanyi-t03b",
+          "claimIds": [
+            "yanyi-t03-c"
+          ],
+          "hostIds": [
+            "abster"
+          ],
+          "interaction": "yanyi-d4",
+          "illustratorHostIds": [
+            "retsba"
+          ],
+          "question": {
+            "question": "Who can call on Han after two parties ally in the published design?",
+            "answers": [
+              "The remaining party",
+              "A new fourth player"
+            ],
+            "correctIndex": 0,
+            "success": "The described agreement gives the other side access to five Han pieces.",
+            "retry": "Look again. The described agreement gives the other side access to five Han pieces."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "The design was published in 2007 and describes five Han units.",
+        "sources": [
+          {
+            "sourceId": "PAT",
+            "label": "Chinese utility-model record CN2870925Y",
+            "url": "https://patents.google.com/patent/CN2870925Y/zh",
+            "locator": "Bibliographic data, inventor field and abstract, filed 2005-08-22, published 2007-02-21"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    },
+    {
+      "id": "yanyi-t04",
+      "title": "The seat that stays empty",
+      "navTitle": "The seat that stays empty",
+      "date": "FONSO edition",
+      "dateKind": "modern edition",
+      "dateContext": "There are three human seats in the selected edition.",
+      "label": "Modern adaptation",
+      "chapters": [
+        {
+          "id": "yanyi-t04-p01",
+          "title": "Count the players aloud",
+          "text": "In the digital court three people control the starting armies. The separate yellow Han force has a place on the board without a fourth human seat. Blue leaves the centre dais empty. Sit around its edge and you can still see the golden light.",
+          "alt": "The blue narrator points to a single golden lamp against the snowy harbor.",
+          "image": "assets/heritage/yanyi/yanyi-t04-final.webp",
+          "assetId": "yanyi-t04-final",
+          "claimIds": [
+            "yanyi-t04-c"
+          ],
+          "hostIds": [
+            "pengu"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "pengu"
+          ]
+        },
+        {
+          "id": "yanyi-t04-p02",
+          "title": "Name before colour",
+          "text": "Looking at a tiny screen, a gold lamp and a bright player badge can look alike. Ask who the three players command at the start. Wei, Shu and Wu each have a seat. The Han force has a different role, even when its pieces become active.",
+          "alt": "Red stands near coloured cushions in front of an illuminated dais.",
+          "image": "assets/heritage/yanyi/yanyi-t04b.webp",
+          "assetId": "yanyi-t04b",
+          "claimIds": [
+            "yanyi-t04-c"
+          ],
+          "hostIds": [
+            "pengu"
+          ],
+          "interaction": "yanyi-d2",
+          "illustratorHostIds": [
+            "retsba"
+          ],
+          "question": {
+            "question": "What is the yellow Han force at setup?",
+            "answers": [
+              "An independent fourth player.",
+              "A separate force with no fourth human player."
+            ],
+            "correctIndex": 1,
+            "success": "The three player armies are Wei, Shu and Wu. Han is a separate force governed by special rules.",
+            "retry": "Look again. There are three human seats in the selected edition."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "There are three human seats in the selected edition.",
+        "sources": [
+          {
+            "sourceId": "CAT",
+            "label": "FONSO · selected game edition",
+            "url": "",
+            "locator": "Sanguo Yan Yi Qi"
+          },
+          {
+            "sourceId": "CTX",
+            "label": "Lantern Harbor · hall notes",
+            "url": "",
+            "locator": "Yellow Lantern Court"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    },
+    {
+      "id": "yanyi-t05",
+      "title": "After the agreement",
+      "navTitle": "After the agreement",
+      "date": "FONSO edition",
+      "dateKind": "modern edition",
+      "dateContext": "The selected edition distinguishes ownership from piece identity.",
+      "label": "Modern adaptation",
+      "chapters": [
+        {
+          "id": "yanyi-t05-p01",
+          "title": "Hear the room change",
+          "text": "Two guests draw their chairs closer. The third is still at the table. In this edition, alliances and control changes belong to the rules. The hosts use lantern light to help tell that story. A change in lighting alone cannot give anyone permission to move a piece.",
+          "alt": "Red looks toward two cushions beside a stage curtain.",
+          "image": "assets/heritage/yanyi/yanyi-t05.webp",
+          "assetId": "yanyi-t05",
+          "claimIds": [
+            "yanyi-t05-c"
+          ],
+          "hostIds": [
+            "retsba"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "retsba"
+          ]
+        },
+        {
+          "id": "yanyi-t05-p02",
+          "title": "Follow the next owner",
+          "text": "Blue ties a paper tag to a wooden tile. “I’ve written who you are on one side,” he tells it. Red turns the tag over. “And who gets to move you on the other.” If control changes again, which side of the tag will need new ink?",
+          "alt": "Blue holds a blank tag above a wooden tile in a lined case.",
+          "image": "assets/heritage/yanyi/yanyi-t05b.webp",
+          "assetId": "yanyi-t05b",
+          "claimIds": [
+            "yanyi-t05-c"
+          ],
+          "hostIds": [
+            "retsba"
+          ],
+          "interaction": "yanyi-d5",
+          "illustratorHostIds": [
+            "pengu"
+          ],
+          "question": {
+            "question": "What should you check separately from a piece’s identity?",
+            "answers": [
+              "The brightest lantern",
+              "Its current controller"
+            ],
+            "correctIndex": 1,
+            "success": "Lighting is a story cue. Authority to move a piece comes from the rules.",
+            "retry": "Look again. Lighting is a story cue. Authority to move a piece comes from the rules."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "The selected edition distinguishes ownership from piece identity.",
+        "sources": [
+          {
+            "sourceId": "CTX",
+            "label": "Lantern Harbor · hall notes",
+            "url": "",
+            "locator": "Yellow Lantern Court"
+          },
+          {
+            "sourceId": "PAT",
+            "label": "Chinese utility-model record CN2870925Y",
+            "url": "https://patents.google.com/patent/CN2870925Y/zh",
+            "locator": "Bibliographic data, inventor field and abstract, filed 2005-08-22, published 2007-02-21"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    },
+    {
+      "id": "yanyi-t06",
+      "title": "The keeper of the wick",
+      "navTitle": "The keeper of the wick",
+      "date": "Tonight in Lantern Harbor",
+      "dateKind": "modern edition",
+      "dateContext": "Original Lantern Harbor fiction.",
+      "label": "Mascot fiction",
+      "chapters": [
+        {
+          "id": "yanyi-t06-p01",
+          "title": "One lamp is still lit",
+          "text": "It is closing time and the three guest lanterns have gone out. Only the gold lamp burns on. Blue takes down a ladder. Halfway up, he discovers a tiny paper note caught in the hook. Red has drawn an empty chair on it.",
+          "alt": "Blue folds a paper shade beside a chair-shaped patch of light.",
+          "image": "assets/heritage/yanyi/yanyi-t06.webp",
+          "assetId": "yanyi-t06",
+          "claimIds": [
+            "yanyi-t06-c"
+          ],
+          "hostIds": [
+            "pengu"
+          ],
+          "interaction": null,
+          "illustratorHostIds": [
+            "pengu"
+          ]
+        },
+        {
+          "id": "yanyi-t06-p02",
+          "title": "A better place to wait",
+          "text": "Blue folds the note into a shade. On the floor below, the light makes a chair-shaped shadow just where tomorrow's guests will walk in. For once the most important seat in the court is the one nobody has to take.",
+          "alt": "Green arrives beside the chair-shaped light cast by a folded shade.",
+          "image": "assets/heritage/yanyi/yanyi-t06b.webp",
+          "assetId": "yanyi-t06b",
+          "claimIds": [
+            "yanyi-t06-c"
+          ],
+          "hostIds": [
+            "pengu"
+          ],
+          "interaction": "yanyi-d6",
+          "illustratorHostIds": [
+            "abster"
+          ],
+          "question": {
+            "question": "What shape appears under the gold light?",
+            "answers": [
+              "A ribbon",
+              "A chair"
+            ],
+            "correctIndex": 1,
+            "success": "The paper shade projects a place for a visitor without adding a player.",
+            "retry": "Look again. The paper shade projects a place for a visitor without adding a player."
+          }
+        }
+      ],
+      "evidence": {
+        "summary": "Original Lantern Harbor fiction.",
+        "sources": [
+          {
+            "sourceId": "FIC",
+            "label": "Original Lantern Harbor fiction",
+            "url": "",
+            "locator": "The keeper of the wick"
+          }
+        ],
+        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+      }
+    }
+  ],
+  "heroAlt": "Red watches a large golden lantern above an empty raised platform and a small stool."
+}
