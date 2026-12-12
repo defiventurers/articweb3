@@ -1,452 +1,461 @@
 [
   {
     "tale": "shogi-t01",
-    "opening": "What year is this piece?",
+    "opening": "A little wooden nose",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "shogi-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "What year is this piece?",
-        "overlay": "What year is this piece?"
+        "frame": "Open with the book cover.",
+        "voice": "The Piece That Came Back",
+        "overlay": "A little wooden nose"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 20",
         "art": "shogi-t01",
-        "frame": "The green observer lifts a pale wedge above a soil tray beside a separate spindle.",
-        "voice": "A date came out of the earth at Nara. The shogi pieces had neighbours marked 1058.",
-        "overlay": "A piece in the soil"
+        "frame": "The penguin lifts a pale wedge above a soil tray beside a separate spindle.",
+        "voice": "Out of the earth came a nose. No ears. No tail. Just a point on a little piece of wood. In Shogi, the chess of Japan, that point can tell you whose side a piece is on.",
+        "overlay": "Turn the little piece"
       },
       {
-        "seconds": "10–15",
+        "seconds": "20 to 36",
         "art": "shogi-t01b",
-        "frame": "The blue observer indicates a spindle and a wedge set on separate dishes in an archive.",
-        "voice": "Blue says “So the whole game has a birthday?”",
-        "overlay": "So the whole game has a birthday?"
+        "frame": "The penguin indicates a spindle and a wedge set on separate dishes in an archive.",
+        "voice": "In the grounds of Kōfukuji Temple in Nara, archaeologists found Shogi pieces beside a wooden tablet dated 1058. Somebody had played here a thousand years ago. I wonder which way the little nose was pointing when it fell.",
+        "overlay": "A date in the dirt"
       },
       {
-        "seconds": "15–22",
+        "seconds": "36 to 42",
         "art": "shogi-t01b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "The date tells us about the find. Its beginnings are harder to pin down.",
-        "overlay": "What can a date prove?"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "What does the date help us tell?",
+        "overlay": "What does the date help us tell?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "42 to 50",
         "art": "shogi-hero",
         "frame": "Return to the hall.",
-        "voice": "What would you put on the museum label?",
-        "overlay": "What would you put on the museum label?"
+        "voice": "When people played in Nara. The find puts the game in Nara about a thousand years ago.",
+        "overlay": "When people played in Nara"
       }
     ],
     "sound": "Paper screen sliding, one wooden click, then a soft bell.",
     "carousel": [
-      "What year is this piece?",
-      "A date came out of the earth at Nara. The shogi pieces had neighbours marked 1058.",
-      "The date tells us about the find. Its beginnings are harder to pin down.",
-      "What would you put on the museum label?"
+      "The Piece That Came Back",
+      "Out of the earth came a nose. No ears. No tail. Just a point on a little piece of wood. In Shogi, the chess of Japan, that point can tell you whose side a piece is on.",
+      "In the grounds of Kōfukuji Temple in Nara, archaeologists found Shogi pieces beside a wooden tablet dated 1058. Somebody had played here a thousand years ago. I wonder which way the little nose was pointing when it fell.",
+      "What does the date help us tell?",
+      "The find puts the game in Nara about a thousand years ago."
     ],
-    "caption": "Shogi · 1058-associated excavation context · Archaeological evidence. A date came out of the earth at Nara. The shogi pieces had neighbours marked 1058. The date tells us about the find. Its beginnings are harder to pin down. What would you put on the museum label?",
-    "duration": 26
+    "caption": "Shogi · The Piece That Came Back\n\nOut of the earth came a nose. No ears. No tail. Just a point on a little piece of wood. In Shogi, the chess of Japan, that point can tell you whose side a piece is on.\n\nIn the grounds of Kōfukuji Temple in Nara, archaeologists found Shogi pieces beside a wooden tablet dated 1058. Somebody had played here a thousand years ago. I wonder which way the little nose was pointing when it fell.\n\nWhat does the date help us tell?\n\nA real find · Around 1058. Lantern Harbor scenes are fiction.",
+    "duration": 50
   },
   {
     "tale": "shogi-t02",
-    "opening": "A thousand-year-old humblebrag?",
+    "opening": "A very long list",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "shogi-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "A thousand-year-old humblebrag?",
-        "overlay": "A thousand-year-old humblebrag?"
+        "frame": "Open with the book cover.",
+        "voice": "The Man Who Knew Everything",
+        "overlay": "A very long list"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 21",
         "art": "shogi-t02",
-        "frame": "A blue guide holds up a blank scroll with a fan and flute on the veranda table.",
-        "voice": "In an eleventh-century satire, someone lists a dazzling set of talents. Shogi makes the list.",
-        "overlay": "A game among the arts"
+        "frame": "A penguin holds up a blank scroll with a fan and flute on the veranda table.",
+        "voice": "There is a fellow in an old Japanese comic tale who knows so many things you might wear out a scroll writing them down. Music? Certainly. Poetry? Of course. And there among his accomplishments sits a little game called Shogi.",
+        "overlay": "Unroll the scroll"
       },
       {
-        "seconds": "10–15",
+        "seconds": "21 to 39",
         "art": "shogi-t02b",
-        "frame": "The pink guide sits with a fan, flute and rolled scroll.",
-        "voice": "Pink says “Did he mention his losses?”",
-        "overlay": "Did he mention his losses?"
+        "frame": "The penguin sits with a fan, flute and rolled scroll.",
+        "voice": "“Splendid,” said the little penguin with the fan. “Now teach me.” The scroll was silent. All that boasting, and not one move! So here is your first. In Shogi today, a king can step one square in any direction, provided it stays safe.",
+        "overlay": "One thing he left out"
       },
       {
-        "seconds": "15–22",
+        "seconds": "39 to 50",
         "art": "shogi-t02b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "The joke works because a reader could recognise the game. Its rules stay off the page.",
-        "overlay": "An accomplished show-off"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "A square touches your king at one corner. May the king step there if it is empty and safe?",
+        "overlay": "A square touches your king at one corner. May the king step there if it is empty and safe?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "50 to 56",
         "art": "shogi-hero",
         "frame": "Return to the hall.",
-        "voice": "What game goes on your list?",
-        "overlay": "What game goes on your list?"
+        "voice": "Yes, diagonally. The king has eight possible directions in the open.",
+        "overlay": "Yes, diagonally"
       }
     ],
     "sound": "Paper screen sliding, one wooden click, then a soft bell.",
     "carousel": [
-      "A thousand-year-old humblebrag?",
-      "In an eleventh-century satire, someone lists a dazzling set of talents. Shogi makes the list.",
-      "The joke works because a reader could recognise the game. Its rules stay off the page.",
-      "What game goes on your list?"
+      "The Man Who Knew Everything",
+      "There is a fellow in an old Japanese comic tale who knows so many things you might wear out a scroll writing them down. Music? Certainly. Poetry? Of course. And there among his accomplishments sits a little game called Shogi.",
+      "“Splendid,” said the little penguin with the fan. “Now teach me.” The scroll was silent. All that boasting, and not one move! So here is your first. In Shogi today, a king can step one square in any direction, provided it stays safe.",
+      "A square touches your king at one corner. May the king step there if it is empty and safe?",
+      "The king has eight possible directions in the open."
     ],
-    "caption": "Shogi · c. 1058–1064 literary record · Written record. In an eleventh-century satire, someone lists a dazzling set of talents. Shogi makes the list. The joke works because a reader could recognise the game. Its rules stay off the page. What game goes on your list?",
-    "duration": 26
+    "caption": "Shogi · The Man Who Knew Everything\n\nThere is a fellow in an old Japanese comic tale who knows so many things you might wear out a scroll writing them down. Music? Certainly. Poetry? Of course. And there among his accomplishments sits a little game called Shogi.\n\n“Splendid,” said the little penguin with the fan. “Now teach me.” The scroll was silent. All that boasting, and not one move! So here is your first. In Shogi today, a king can step one square in any direction, provided it stays safe.\n\nA square touches your king at one corner. May the king step there if it is empty and safe?\n\nA written record · Eleventh century. Lantern Harbor scenes are fiction.",
+    "duration": 56
   },
   {
     "tale": "shogi-t03",
-    "opening": "An elephant in shogi?",
+    "opening": "Who put that in the drawer?",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "shogi-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "An elephant in shogi?",
-        "overlay": "An elephant in shogi?"
+        "frame": "Open with the book cover.",
+        "voice": "The Missing Elephant",
+        "overlay": "Who put that in the drawer?"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 20",
         "art": "shogi-t03",
-        "frame": "Green opens a drawer containing a plain wedge and a separate toy elephant.",
-        "voice": "At Kōfuku-ji, somebody practised writing Suizō. The name means Drunk Elephant.",
-        "overlay": "A name in practice ink"
+        "frame": "A penguin opens a drawer containing a plain wedge and a separate toy elephant.",
+        "voice": "Look in the drawer. Is that a trunk? In Nara somebody once practised writing the name Suizō, the Drunken Elephant. Then a dig turned up a real piece of that name beside a tablet dated 1098.",
+        "overlay": "Look for the elephant"
       },
       {
-        "seconds": "10–15",
+        "seconds": "20 to 38",
         "art": "shogi-t03b",
-        "frame": "The blue guide stands between an archive drawer and a single wooden wedge.",
-        "voice": "Blue says “Can we find the actual piece?”",
-        "overlay": "Can we find the actual piece?"
+        "frame": "The penguin stands between an archive drawer and a single wooden wedge.",
+        "voice": "In some later kinds of Shogi, turn over the Elephant and up comes a Crown Prince. Two royal pieces to look after! Now open a standard Shogi set. You may search all forty pieces. The Elephant has walked clean out of the game.",
+        "overlay": "A prince with a trunk"
       },
       {
-        "seconds": "15–22",
+        "seconds": "38 to 44",
         "art": "shogi-t03b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "A different find yielded the wooden piece in a context associated with 1098. Two clues survived.",
-        "overlay": "A second royal piece"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "Where could you meet this Elephant?",
+        "overlay": "Where could you meet this Elephant?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "44 to 52",
         "art": "shogi-hero",
         "frame": "Return to the hall.",
-        "voice": "Which clue would you display first?",
-        "overlay": "Which clue would you display first?"
+        "voice": "In an older form of Shogi. Different generations kept different pieces. The standard set has no Elephant.",
+        "overlay": "In an older form of Shogi"
       }
     ],
     "sound": "Paper screen sliding, one wooden click, then a soft bell.",
     "carousel": [
-      "An elephant in shogi?",
-      "At Kōfuku-ji, somebody practised writing Suizō. The name means Drunk Elephant.",
-      "A different find yielded the wooden piece in a context associated with 1098. Two clues survived.",
-      "Which clue would you display first?"
+      "The Missing Elephant",
+      "Look in the drawer. Is that a trunk? In Nara somebody once practised writing the name Suizō, the Drunken Elephant. Then a dig turned up a real piece of that name beside a tablet dated 1098.",
+      "In some later kinds of Shogi, turn over the Elephant and up comes a Crown Prince. Two royal pieces to look after! Now open a standard Shogi set. You may search all forty pieces. The Elephant has walked clean out of the game.",
+      "Where could you meet this Elephant?",
+      "Different generations kept different pieces. The standard set has no Elephant."
     ],
-    "caption": "Shogi · 1058 writing and 1098-associated piece · Archaeological evidence. At Kōfuku-ji, somebody practised writing Suizō. The name means Drunk Elephant. A different find yielded the wooden piece in a context associated with 1098. Two clues survived. Which clue would you display first?",
-    "duration": 26
+    "caption": "Shogi · The Missing Elephant\n\nLook in the drawer. Is that a trunk? In Nara somebody once practised writing the name Suizō, the Drunken Elephant. Then a dig turned up a real piece of that name beside a tablet dated 1098.\n\nIn some later kinds of Shogi, turn over the Elephant and up comes a Crown Prince. Two royal pieces to look after! Now open a standard Shogi set. You may search all forty pieces. The Elephant has walked clean out of the game.\n\nWhere could you meet this Elephant?\n\nAn old piece · Eleventh century. Lantern Harbor scenes are fiction.",
+    "duration": 52
   },
   {
     "tale": "shogi-t04",
-    "opening": "This board needs another room.",
+    "opening": "One more fold",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "shogi-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "This board needs another room.",
-        "overlay": "This board needs another room."
+        "frame": "Open with the book cover.",
+        "voice": "The Board That Ate the House",
+        "overlay": "One more fold"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 18",
         "art": "shogi-t04",
-        "frame": "Red holds an expanse of cloth spilling outside a snowy doorway.",
-        "voice": "A courtier wrote down a loss at large shogi in 1142. He left us a puzzle.",
-        "overlay": "A loss recorded at court"
+        "frame": "A penguin holds an expanse of cloth spilling outside a snowy doorway.",
+        "voice": "First the cloth covered the table. Then it covered the floor. Then it went under the door. “How big,” asked the porter at Lantern Harbor, “did you say this game was?”",
+        "overlay": "Follow the cloth"
       },
       {
-        "seconds": "10–15",
+        "seconds": "18 to 36",
         "art": "shogi-t04b",
-        "frame": "Blue bends to see the end of a long paper fold passing through a door.",
-        "voice": "Blue says “Where does the board end?”",
-        "overlay": "Where does the board end?"
+        "frame": "A penguin bends to see the end of a long paper fold passing through a door.",
+        "voice": "In 1142 a courtier called Fujiwara no Yorinaga wrote down a loss at great Shogi before a retired emperor. Larger and smaller games once shared the name. His diary leaves us the loss. It leaves us guessing how much floor he needed.",
+        "overlay": "A loss worth keeping"
       },
       {
-        "seconds": "15–22",
+        "seconds": "36 to 42",
         "art": "shogi-t04b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "Later variants grew enormous. We still can’t assign his match a particular later board.",
-        "overlay": "Open the other door"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "Which detail did the courtier leave us?",
+        "overlay": "Which detail did the courtier leave us?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "42 to 52",
         "art": "shogi-hero",
         "frame": "Return to the hall.",
-        "voice": "How many pieces could you remember?",
-        "overlay": "How many pieces could you remember?"
+        "voice": "The result of his game. He recorded his defeat at great Shogi. We cannot reconstruct his whole board from that line.",
+        "overlay": "The result of his game"
       }
     ],
     "sound": "Paper screen sliding, one wooden click, then a soft bell.",
     "carousel": [
-      "This board needs another room.",
-      "A courtier wrote down a loss at large shogi in 1142. He left us a puzzle.",
-      "Later variants grew enormous. We still can’t assign his match a particular later board.",
-      "How many pieces could you remember?"
+      "The Board That Ate the House",
+      "First the cloth covered the table. Then it covered the floor. Then it went under the door. “How big,” asked the porter at Lantern Harbor, “did you say this game was?”",
+      "In 1142 a courtier called Fujiwara no Yorinaga wrote down a loss at great Shogi before a retired emperor. Larger and smaller games once shared the name. His diary leaves us the loss. It leaves us guessing how much floor he needed.",
+      "Which detail did the courtier leave us?",
+      "He recorded his defeat at great Shogi. We cannot reconstruct his whole board from that line."
     ],
-    "caption": "Shogi · 1142 and later medieval records · Written record. A courtier wrote down a loss at large shogi in 1142. He left us a puzzle. Later variants grew enormous. We still can’t assign his match a particular later board. How many pieces could you remember?",
-    "duration": 26
+    "caption": "Shogi · The Board That Ate the House\n\nFirst the cloth covered the table. Then it covered the floor. Then it went under the door. “How big,” asked the porter at Lantern Harbor, “did you say this game was?”\n\nIn 1142 a courtier called Fujiwara no Yorinaga wrote down a loss at great Shogi before a retired emperor. Larger and smaller games once shared the name. His diary leaves us the loss. It leaves us guessing how much floor he needed.\n\nWhich detail did the courtier leave us?\n\nA court diary · 1142. Lantern Harbor scenes are fiction.",
+    "duration": 52
   },
   {
     "tale": "shogi-t05",
-    "opening": "That silver just switched sides.",
+    "opening": "Into your hand",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "shogi-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "That silver just switched sides.",
-        "overlay": "That silver just switched sides."
+        "frame": "Open with the book cover.",
+        "voice": "The Silver Who Changed Sides",
+        "overlay": "Into your hand"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 19",
         "art": "shogi-t05",
-        "frame": "Blue watches a small wooden piece poised above a table between two cushions.",
-        "voice": "In standard shogi, a captured silver waits in the captor’s hand. Watch its point.",
-        "overlay": "The captured silver"
+        "frame": "A penguin watches a small wooden piece poised above a table between two cushions.",
+        "voice": "“Out you go,” you tell the silver general you have just captured. “Into your hand, if you please,” says the silver. “I have another appointment.” And there it waits, while your opponent takes a turn.",
+        "overlay": "Take the silver"
       },
       {
-        "seconds": "10–15",
+        "seconds": "19 to 36",
         "art": "shogi-t05b",
-        "frame": "Red places a plain wood wedge on the table with a flipper.",
-        "voice": "Red says “I thought we’d said goodbye.”",
-        "overlay": "I thought we’d said goodbye."
+        "frame": "A penguin places a plain wood wedge on the table with a flipper.",
+        "voice": "Your turn again. Instead of moving a piece on the board, set the silver on a legal empty square, its point facing your opponent. This is called a drop. Yesterday it guarded that king. Today it might give him check.",
+        "overlay": "Back through an empty door"
       },
       {
-        "seconds": "15–22",
+        "seconds": "36 to 43",
         "art": "shogi-t05b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "On a later turn it can return unpromoted on a legal empty square, facing the other way.",
-        "overlay": "A different direction"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "You have just dropped the silver. What comes next?",
+        "overlay": "You have just dropped the silver. What comes next?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "43 to 51",
         "art": "shogi-hero",
         "frame": "Return to the hall.",
-        "voice": "Would you play it straight away?",
-        "overlay": "Would you play it straight away?"
+        "voice": "Let your opponent play. A drop uses the whole turn. The silver waits for its next move.",
+        "overlay": "Let your opponent play"
       }
     ],
     "sound": "Paper screen sliding, one wooden click, then a soft bell.",
     "carousel": [
-      "That silver just switched sides.",
-      "In standard shogi, a captured silver waits in the captor’s hand. Watch its point.",
-      "On a later turn it can return unpromoted on a legal empty square, facing the other way.",
-      "Would you play it straight away?"
+      "The Silver Who Changed Sides",
+      "“Out you go,” you tell the silver general you have just captured. “Into your hand, if you please,” says the silver. “I have another appointment.” And there it waits, while your opponent takes a turn.",
+      "Your turn again. Instead of moving a piece on the board, set the silver on a legal empty square, its point facing your opponent. This is called a drop. Yesterday it guarded that king. Today it might give him check.",
+      "You have just dropped the silver. What comes next?",
+      "A drop uses the whole turn. The silver waits for its next move."
     ],
-    "caption": "Shogi · 15th–16th centuries, approximate · Documented history. In standard shogi, a captured silver waits in the captor’s hand. Watch its point. On a later turn it can return unpromoted on a legal empty square, facing the other way. Would you play it straight away?",
-    "duration": 26
+    "caption": "Shogi · The Silver Who Changed Sides\n\n“Out you go,” you tell the silver general you have just captured. “Into your hand, if you please,” says the silver. “I have another appointment.” And there it waits, while your opponent takes a turn.\n\nYour turn again. Instead of moving a piece on the board, set the silver on a legal empty square, its point facing your opponent. This is called a drop. Yesterday it guarded that king. Today it might give him check.\n\nYou have just dropped the silver. What comes next?\n\nHow to play · Shogi today. Lantern Harbor scenes are fiction.",
+    "duration": 51
   },
   {
     "tale": "shogi-t06",
-    "opening": "Why celebrate on November seventeenth?",
+    "opening": "The quietest seat",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "shogi-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "Why celebrate on November seventeenth?",
-        "overlay": "Why celebrate on November seventeenth?"
+        "frame": "Open with the book cover.",
+        "voice": "An Appointment at the Castle",
+        "overlay": "The quietest seat"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 19",
         "art": "shogi-t06",
-        "frame": "Red pauses at the edge of a spare tatami room beside a low wooden stand.",
-        "voice": "Edo Castle once hosted elite shogi players. The occasion lived on in a curious way.",
-        "overlay": "Three professional houses"
+        "frame": "A penguin pauses at the edge of a spare tatami room beside a low wooden stand.",
+        "voice": "A low table. A waiting cushion. A visitor who has remembered to bow and forgotten how to breathe. In the days of the shoguns, the finest Shogi players were invited to play at Edo Castle.",
+        "overlay": "Take a seat"
       },
       {
-        "seconds": "10–15",
+        "seconds": "19 to 36",
         "art": "shogi-t06b",
-        "frame": "The pink observer lifts a folded formal collar beside an embroidered cushion.",
-        "voice": "Pink says “Do we have to dress up?”",
-        "overlay": "Do we have to dress up?"
+        "frame": "The penguin lifts a folded formal collar beside an embroidered cushion.",
+        "voice": "In 1716 the castle game got a regular place on the calendar. Today Japan celebrates Shogi Day on 17 November. You need no castle to mark it. Two players and a king who cannot escape check will do very nicely.",
+        "overlay": "A date for your diary"
       },
       {
-        "seconds": "15–22",
+        "seconds": "36 to 42",
         "art": "shogi-t06b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "Japan’s Shogi Day recalls that castle tradition. A family table works just as well.",
-        "overlay": "An evening at the castle"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "What ends an ordinary game of Shogi?",
+        "overlay": "What ends an ordinary game of Shogi?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "42 to 53",
         "art": "shogi-hero",
         "frame": "Return to the hall.",
-        "voice": "Who gets your invitation?",
-        "overlay": "Who gets your invitation?"
+        "voice": "A king has no escape from check. That is checkmate. Even a piece in hand might have saved the king by blocking the check.",
+        "overlay": "A king has no escape from check"
       }
     ],
     "sound": "Paper screen sliding, one wooden click, then a soft bell.",
     "carousel": [
-      "Why celebrate on November seventeenth?",
-      "Edo Castle once hosted elite shogi players. The occasion lived on in a curious way.",
-      "Japan’s Shogi Day recalls that castle tradition. A family table works just as well.",
-      "Who gets your invitation?"
+      "An Appointment at the Castle",
+      "A low table. A waiting cushion. A visitor who has remembered to bow and forgotten how to breathe. In the days of the shoguns, the finest Shogi players were invited to play at Edo Castle.",
+      "In 1716 the castle game got a regular place on the calendar. Today Japan celebrates Shogi Day on 17 November. You need no castle to mark it. Two players and a king who cannot escape check will do very nicely.",
+      "What ends an ordinary game of Shogi?",
+      "That is checkmate. Even a piece in hand might have saved the king by blocking the check."
     ],
-    "caption": "Shogi · Edo period, from 1612 · Documented history. Edo Castle once hosted elite shogi players. The occasion lived on in a curious way. Japan’s Shogi Day recalls that castle tradition. A family table works just as well. Who gets your invitation?",
-    "duration": 26
+    "caption": "Shogi · An Appointment at the Castle\n\nA low table. A waiting cushion. A visitor who has remembered to bow and forgotten how to breathe. In the days of the shoguns, the finest Shogi players were invited to play at Edo Castle.\n\nIn 1716 the castle game got a regular place on the calendar. Today Japan celebrates Shogi Day on 17 November. You need no castle to mark it. Two players and a king who cannot escape check will do very nicely.\n\nWhat ends an ordinary game of Shogi?\n\nA castle custom · Edo period. Lantern Harbor scenes are fiction.",
+    "duration": 53
   },
   {
     "tale": "shogi-t07",
-    "opening": "Where does a move begin?",
+    "opening": "Before the first move",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "shogi-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "Where does a move begin?",
-        "overlay": "Where does a move begin?"
+        "frame": "Open with the book cover.",
+        "voice": "The Town That Made a Click",
+        "overlay": "Before the first move"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 20",
         "art": "shogi-t07",
-        "frame": "Green catches a curled shaving next to an upright pentagonal blank on a workbench.",
-        "voice": "Long before a player touches the board, a maker in Tendō shapes a piece of wood.",
-        "overlay": "Work to take home"
+        "frame": "A penguin catches a curled shaving next to an upright pentagonal blank on a workbench.",
+        "voice": "Before the click of a piece comes the whisper of a shaving. In Tendō, samurai retainers were encouraged to make Shogi pieces to earn a little more. A household skill grew into the craft of a town.",
+        "overlay": "Catch the shaving"
       },
       {
-        "seconds": "10–15",
+        "seconds": "20 to 37",
         "art": "shogi-t07b",
-        "frame": "A green guide leans along a row of polished wooden wedges catching the light.",
-        "voice": "Green says “I can still smell the shavings.”",
-        "overlay": "I can still smell the shavings."
+        "frame": "A penguin leans along a row of polished wooden wedges catching the light.",
+        "voice": "In 1996 Tendō Shogi pieces won national recognition as a traditional craft. Line them up and see a street of tiny roofs. Now sit opposite a friend. Every roof on your side points down the street towards your friend.",
+        "overlay": "A row of tiny roofs"
       },
       {
-        "seconds": "15–22",
+        "seconds": "37 to 46",
         "art": "shogi-t07b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "In 1996, Tendō shogi pieces received national recognition as a traditional craft.",
-        "overlay": "The brush touches wood"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "With both sets cut from similar wood, what helps tell the armies apart?",
+        "overlay": "With both sets cut from similar wood, what helps tell the armies apart?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "46 to 55",
         "art": "shogi-hero",
         "frame": "Return to the hall.",
-        "voice": "Which detail would you watch them make?",
-        "overlay": "Which detail would you watch them make?"
+        "voice": "The direction of the points. Turn a captured piece to face its new opponent when you drop it.",
+        "overlay": "The direction of the points"
       }
     ],
     "sound": "Paper screen sliding, one wooden click, then a soft bell.",
     "carousel": [
-      "Where does a move begin?",
-      "Long before a player touches the board, a maker in Tendō shapes a piece of wood.",
-      "In 1996, Tendō shogi pieces received national recognition as a traditional craft.",
-      "Which detail would you watch them make?"
+      "The Town That Made a Click",
+      "Before the click of a piece comes the whisper of a shaving. In Tendō, samurai retainers were encouraged to make Shogi pieces to earn a little more. A household skill grew into the craft of a town.",
+      "In 1996 Tendō Shogi pieces won national recognition as a traditional craft. Line them up and see a street of tiny roofs. Now sit opposite a friend. Every roof on your side points down the street towards your friend.",
+      "With both sets cut from similar wood, what helps tell the armies apart?",
+      "Turn a captured piece to face its new opponent when you drop it."
     ],
-    "caption": "Shogi · Late Edo to 1996 and today · Living tradition. Long before a player touches the board, a maker in Tendō shapes a piece of wood. In 1996, Tendō shogi pieces received national recognition as a traditional craft. Which detail would you watch them make?",
-    "duration": 26
+    "caption": "Shogi · The Town That Made a Click\n\nBefore the click of a piece comes the whisper of a shaving. In Tendō, samurai retainers were encouraged to make Shogi pieces to earn a little more. A household skill grew into the craft of a town.\n\nIn 1996 Tendō Shogi pieces won national recognition as a traditional craft. Line them up and see a street of tiny roofs. Now sit opposite a friend. Every roof on your side points down the street towards your friend.\n\nWith both sets cut from similar wood, what helps tell the armies apart?\n\nA living craft · Edo era to 1996. Lantern Harbor scenes are fiction.",
+    "duration": 55
   },
   {
     "tale": "shogi-t08",
-    "opening": "Two dates for one title?",
+    "opening": "A seat for life",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "shogi-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "Two dates for one title?",
-        "overlay": "Two dates for one title?"
+        "frame": "Open with the book cover.",
+        "voice": "The Master and the Newspaper",
+        "overlay": "A seat for life"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 20",
         "art": "shogi-t08",
-        "frame": "Red stands behind an editor’s desk with blank slips arranged under a reading lamp.",
-        "voice": "Kimura Yoshio won the deciding game in December 1937. Now check the title table.",
-        "overlay": "A title changes hands"
+        "frame": "A penguin stands behind an editor’s desk with blank slips arranged under a reading lamp.",
+        "voice": "Once a man who became Meijin could hold the Shogi title for life. Then came a question big enough to fill a newspaper. What if the next master had to win his seat at the board?",
+        "overlay": "Read the editor’s desk"
       },
       {
-        "seconds": "10–15",
+        "seconds": "20 to 38",
         "art": "shogi-t08b",
-        "frame": "Blue closes a book across from a red cushion in a sunlit room.",
-        "voice": "Blue says “Somebody turned the calendar!”",
-        "overlay": "Somebody turned the calendar!"
+        "frame": "A penguin closes a book across from a red cushion in a sunlit room.",
+        "voice": "In December 1937 Kimura Yoshio won the deciding game. Look him up in the title table and you will find 1938. The reporter wrote down the day of the win. The record keeper filed the year of the title. Keep both clippings.",
+        "overlay": "Two dates for one victory"
       },
       {
-        "seconds": "15–22",
+        "seconds": "38 to 45",
         "art": "shogi-t08b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "The association lists 1938 for the title. Each record answers a different question.",
-        "overlay": "A competition produces a Meijin"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "Which year belongs on the report of the deciding game?",
+        "overlay": "Which year belongs on the report of the deciding game?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "45 to 52",
         "art": "shogi-hero",
         "frame": "Return to the hall.",
-        "voice": "Which date would you print on the photo?",
-        "overlay": "Which date would you print on the photo?"
+        "voice": "1937. The deciding game was in December 1937. The title table lists 1938.",
+        "overlay": "1937"
       }
     ],
     "sound": "Paper screen sliding, one wooden click, then a soft bell.",
     "carousel": [
-      "Two dates for one title?",
-      "Kimura Yoshio won the deciding game in December 1937. Now check the title table.",
-      "The association lists 1938 for the title. Each record answers a different question.",
-      "Which date would you print on the photo?"
+      "The Master and the Newspaper",
+      "Once a man who became Meijin could hold the Shogi title for life. Then came a question big enough to fill a newspaper. What if the next master had to win his seat at the board?",
+      "In December 1937 Kimura Yoshio won the deciding game. Look him up in the title table and you will find 1938. The reporter wrote down the day of the win. The record keeper filed the year of the title. Keep both clippings.",
+      "Which year belongs on the report of the deciding game?",
+      "The deciding game was in December 1937. The title table lists 1938."
     ],
-    "caption": "Shogi · 1924–1938 institutional changes · Documented history. Kimura Yoshio won the deciding game in December 1937. Now check the title table. The association lists 1938 for the title. Each record answers a different question. Which date would you print on the photo?",
-    "duration": 26
+    "caption": "Shogi · The Master and the Newspaper\n\nOnce a man who became Meijin could hold the Shogi title for life. Then came a question big enough to fill a newspaper. What if the next master had to win his seat at the board?\n\nIn December 1937 Kimura Yoshio won the deciding game. Look him up in the title table and you will find 1938. The reporter wrote down the day of the win. The record keeper filed the year of the title. Keep both clippings.\n\nWhich year belongs on the report of the deciding game?\n\nA title match · 1935 to 1938. Lantern Harbor scenes are fiction.",
+    "duration": 52
   },
   {
     "tale": "shogi-t09",
-    "opening": "Can an upgrade disappear?",
+    "opening": "One step left",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 5",
         "art": "shogi-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "Can an upgrade disappear?",
-        "overlay": "Can an upgrade disappear?"
+        "frame": "Open with the book cover.",
+        "voice": "The Pawn at the End of the World",
+        "overlay": "One step left"
       },
       {
-        "seconds": "3–10",
+        "seconds": "5 to 21",
         "art": "shogi-t09",
-        "frame": "Blue turns a large unmarked wedge on a dark cushion.",
-        "voice": "A shogi bishop can turn over when it promotes. Watch what happens after a capture.",
-        "overlay": "Turn the piece"
+        "frame": "A penguin turns a large unmarked wedge on a dark cushion.",
+        "voice": "The pawn went forward. It went forward again. At last it came to the very edge of the world, which in Shogi is the far end of the board. “And now,” said the pawn, “where is forward?”",
+        "overlay": "Turn the wedge over"
       },
       {
-        "seconds": "10–15",
+        "seconds": "21 to 39",
         "art": "shogi-t09b",
-        "frame": "Green watches a pale wedge tilt on a round stand beside the frozen harbor.",
-        "voice": "Green says “Which face comes back?”",
-        "overlay": "Which face comes back?"
+        "frame": "A penguin watches a pale wedge tilt on a round stand beside the frozen harbor.",
+        "voice": "An ordinary pawn can only step straight ahead. On the last rank it must turn over. Now it moves like a gold general and can even step straight back. The pawn that ran out of road has found a road home.",
+        "overlay": "A second sunrise"
       },
       {
-        "seconds": "15–22",
+        "seconds": "39 to 48",
         "art": "shogi-t09b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "The new owner gets the ordinary piece in hand. Some other pieces must promote in certain positions.",
-        "overlay": "What returns to the hand?"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "Can a promoted pawn take one step straight back if the way is clear?",
+        "overlay": "Can a promoted pawn take one step straight back if the way is clear?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "48 to 55",
         "art": "shogi-hero",
         "frame": "Return to the hall.",
-        "voice": "Would you miss the extra power?",
-        "overlay": "Would you miss the extra power?"
+        "voice": "Yes. The new moves include one step straight back. Try the last step yourself.",
+        "overlay": "Yes"
       }
     ],
     "sound": "Paper screen sliding, one wooden click, then a soft bell.",
     "carousel": [
-      "Can an upgrade disappear?",
-      "A shogi bishop can turn over when it promotes. Watch what happens after a capture.",
-      "The new owner gets the ordinary piece in hand. Some other pieces must promote in certain positions.",
-      "Would you miss the extra power?"
+      "The Pawn at the End of the World",
+      "The pawn went forward. It went forward again. At last it came to the very edge of the world, which in Shogi is the far end of the board. “And now,” said the pawn, “where is forward?”",
+      "An ordinary pawn can only step straight ahead. On the last rank it must turn over. Now it moves like a gold general and can even step straight back. The pawn that ran out of road has found a road home.",
+      "Can a promoted pawn take one step straight back if the way is clear?",
+      "The new moves include one step straight back. Try the last step yourself."
     ],
-    "caption": "Shogi · Modern standard rules, present-day coda · Living tradition. A shogi bishop can turn over when it promotes. Watch what happens after a capture. The new owner gets the ordinary piece in hand. Some other pieces must promote in certain positions. Would you miss the extra power?",
-    "duration": 26
+    "caption": "Shogi · The Pawn at the End of the World\n\nThe pawn went forward. It went forward again. At last it came to the very edge of the world, which in Shogi is the far end of the board. “And now,” said the pawn, “where is forward?”\n\nAn ordinary pawn can only step straight ahead. On the last rank it must turn over. Now it moves like a gold general and can even step straight back. The pawn that ran out of road has found a road home.\n\nCan a promoted pawn take one step straight back if the way is clear?\n\nHow to play · Shogi today. Lantern Harbor scenes are fiction.",
+    "duration": 55
   }
 ]

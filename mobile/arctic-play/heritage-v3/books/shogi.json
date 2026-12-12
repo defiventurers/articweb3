@@ -5,18 +5,18 @@
   "tales": [
     {
       "id": "shogi-t01",
-      "title": "Beneath the Temple Earth",
-      "navTitle": "Beneath the Temple Earth",
-      "date": "1058-associated excavation context",
-      "dateKind": "object era",
-      "dateContext": "The 1058 date is associated with the find context.",
-      "label": "Archaeological evidence",
+      "title": "The Piece That Came Back",
+      "navTitle": "Nara, Japan",
+      "date": "Around 1058",
+      "dateKind": "A real find",
+      "dateContext": "The wooden tablet dates the context of the find at Kōfukuji. The first game of Shogi has no known birthday.",
+      "label": "A real find",
       "chapters": [
         {
           "id": "shogi-t01-p01",
-          "title": "A piece in the soil",
-          "text": "Snow hushes Lantern Harbor as Green lifts a pentagonal piece from the soil tray. “Look at the point,” Blue says. Beneath Kōfuku-ji’s former precinct in Nara, archaeologists found shogi pieces beside material carrying the date 1058—a rare anchor in shogi’s uncertain early history.",
-          "alt": "The green observer lifts a pale wedge above a soil tray beside a separate spindle.",
+          "title": "A little wooden nose",
+          "text": "Out of the earth came a nose. No ears. No tail. Just a point on a little piece of wood. In Shogi, the chess of Japan, that point can tell you whose side a piece is on.",
+          "alt": "The penguin lifts a pale wedge above a soil tray beside a separate spindle.",
           "image": "assets/heritage/shogi/shogi-t01.webp",
           "assetId": "shogi-t01",
           "claimIds": [
@@ -28,13 +28,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "abster"
-          ]
+          ],
+          "clue": {
+            "name": "Turn the little piece",
+            "x": 59,
+            "y": 48,
+            "note": "Point it away from you. Now turn it round. The very same piece can serve the player across the board."
+          }
         },
         {
           "id": "shogi-t01-p02",
-          "title": "What can a date prove?",
-          "text": "Green peers at the faded ink. “So this is where shogi was invented?” Blue shakes his head. “No. It tells us shogi was here by this time.” One archaeological date can illuminate a century—without pretending it answers every question about where the game first came from.",
-          "alt": "The blue observer indicates a spindle and a wedge set on separate dishes in an archive.",
+          "title": "A date in the dirt",
+          "text": "In the grounds of Kōfukuji Temple in Nara, archaeologists found Shogi pieces beside a wooden tablet dated 1058. Somebody had played here a thousand years ago. I wonder which way the little nose was pointing when it fell.",
+          "alt": "The penguin indicates a spindle and a wedge set on separate dishes in an archive.",
           "image": "assets/heritage/shogi/shogi-t01b.webp",
           "assetId": "shogi-t01b",
           "claimIds": [
@@ -48,50 +54,62 @@
             "pengu"
           ],
           "question": {
-            "question": "What does the 1058-associated find establish?",
+            "question": "What does the date help us tell?",
             "answers": [
-              "Shogi was present at Nara by that period.",
-              "The exact year someone invented shogi."
+              "Who invented Shogi",
+              "When people played in Nara"
             ],
-            "correctIndex": 0,
-            "success": "The dated object anchors the excavation context. The route and moment of invention remain open.",
-            "retry": "Look again. The 1058 date is associated with the find context."
+            "correctIndex": 1,
+            "success": "The find puts the game in Nara about a thousand years ago.",
+            "retry": "A date can tell you when. It takes a name to tell you who."
           }
         }
       ],
       "evidence": {
-        "summary": "The 1058 date is associated with the find context.",
+        "summary": "The find puts the game in Nara about a thousand years ago.",
         "sources": [
           {
             "sourceId": "DR",
             "label": "Shogi historical dossier · editorial notes",
             "url": "",
-            "locator": "Beneath the Temple Earth"
+            "locator": "The Piece That Came Back"
           },
           {
             "sourceId": "NARA",
             "label": "Nara Prefecture cultural property account",
-            "url": "https://www.pref.nara.jp/secure/292352/R4-6-shogikoma.pdf",
-            "locator": "Object group from former Kōfuku-ji precinct, dated spindle and tablets"
+            "url": "https://www.pref.nara.lg.jp/documents/21225/r4-6-shogikoma.pdf",
+            "locator": "Shogi pieces and wooden tablets from the old grounds of Kōfukuji"
+          },
+          {
+            "sourceId": "ELE",
+            "label": "Archaeological Institute of Kashihara, Nara",
+            "url": "https://www.kashikoken.jp/under_construction/wp-content/uploads/2022/03/kiyo45-suzuki.pdf#page=2",
+            "locator": "The finds at Kōfukuji and the dates on nearby wooden tablets"
+          },
+          {
+            "sourceId": "PLAY",
+            "label": "FONSO practice rules",
+            "locator": "Shogi · How to Play",
+            "url": ""
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "shogi-t02",
-      "title": "A Word in a Satire",
-      "navTitle": "A Word in a Satire",
-      "date": "c. 1058–1064 literary record",
-      "dateKind": "recording era",
+      "title": "The Man Who Knew Everything",
+      "navTitle": "Japan",
+      "date": "Eleventh century",
+      "dateKind": "A written record",
       "dateContext": "The satire documents a name among accomplishments.",
-      "label": "Written record",
+      "label": "A written record",
       "chapters": [
         {
           "id": "shogi-t02-p01",
-          "title": "A game among the arts",
-          "text": "An eleventh-century literary character boasts a dazzling list of accomplishments—music, games, poetry, and among them, shogi. The text is Shin Sarugakuki, associated with Fujiwara no Akihira. It does not teach us how those pieces moved. It tells us something subtler: readers were expected to recognize the game.",
-          "alt": "A blue guide holds up a blank scroll with a fan and flute on the veranda table.",
+          "title": "A very long list",
+          "text": "There is a fellow in an old Japanese comic tale who knows so many things you might wear out a scroll writing them down. Music? Certainly. Poetry? Of course. And there among his accomplishments sits a little game called Shogi.",
+          "alt": "A penguin holds up a blank scroll with a fan and flute on the veranda table.",
           "image": "assets/heritage/shogi/shogi-t02.webp",
           "assetId": "shogi-t02",
           "claimIds": [
@@ -103,13 +121,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "pengu"
-          ]
+          ],
+          "clue": {
+            "name": "Unroll the scroll",
+            "x": 57,
+            "y": 45,
+            "note": "The book is called Shin Sarugakuki. A joke works best when the audience knows what the writer is talking about."
+          }
         },
         {
           "id": "shogi-t02-p02",
-          "title": "An accomplished show-off",
-          "text": "Pink smiles. “So a thousand years ago, showing off at games was already a personality trait?” Red folds his flippers. “Some traditions truly are timeless.” The joke belongs to FONSO; the evidence does not. The source simply places shogi inside the cultural vocabulary of the age.",
-          "alt": "The pink guide sits with a fan, flute and rolled scroll.",
+          "title": "One thing he left out",
+          "text": "“Splendid,” said the little penguin with the fan. “Now teach me.” The scroll was silent. All that boasting, and not one move! So here is your first. In Shogi today, a king can step one square in any direction, provided it stays safe.",
+          "alt": "The penguin sits with a fan, flute and rolled scroll.",
           "image": "assets/heritage/shogi/shogi-t02b.webp",
           "assetId": "shogi-t02b",
           "claimIds": [
@@ -123,50 +147,56 @@
             "polly"
           ],
           "question": {
-            "question": "What did the boastful character include among his talents?",
+            "question": "A square touches your king at one corner. May the king step there if it is empty and safe?",
             "answers": [
-              "Making lacquered shogi sets",
-              "Playing shogi"
+              "Yes, diagonally",
+              "Only straight ahead"
             ],
-            "correctIndex": 1,
-            "success": "He lists shogi alongside arts such as poetry. His boast gives us a name without a rulebook.",
-            "retry": "Look again. He lists shogi alongside arts such as poetry. His boast gives us a name without a rulebook."
+            "correctIndex": 0,
+            "success": "The king has eight possible directions in the open.",
+            "retry": "Imagine the eight squares touching the king, corners and all."
           }
         }
       ],
       "evidence": {
-        "summary": "The satire documents a name among accomplishments.",
+        "summary": "The king has eight possible directions in the open.",
         "sources": [
           {
             "sourceId": "DR",
             "label": "Shogi historical dossier · editorial notes",
             "url": "",
-            "locator": "A Word in a Satire"
+            "locator": "The Man Who Knew Everything"
           },
           {
             "sourceId": "JH",
             "label": "Japan Shogi Association, history",
             "url": "https://www.shogi.or.jp/history/",
-            "locator": "Association history series, early records and Meijin sections; see attached investigation for individual source tokens"
+            "locator": "History of Shogi in Japan, early records and the Meijin title"
+          },
+          {
+            "sourceId": "PLAY",
+            "label": "FONSO practice rules",
+            "locator": "Shogi · How to Play",
+            "url": ""
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "shogi-t03",
-      "title": "The Elephant in the Wood",
-      "navTitle": "The Elephant in the Wood",
-      "date": "1058 writing and 1098-associated piece",
-      "dateKind": "object era",
+      "title": "The Missing Elephant",
+      "navTitle": "Nara, Japan",
+      "date": "Eleventh century",
+      "dateKind": "An old piece",
       "dateContext": "Practice writing and the physical Suizō come from distinct contexts. Later promotion traditions have separate evidence.",
-      "label": "Archaeological evidence",
+      "label": "An old piece",
       "chapters": [
         {
           "id": "shogi-t03-p01",
-          "title": "A name in practice ink",
-          "text": "Green freezes mid-step. “Wait—did that piece say Drunk Elephant?” The strange name, Suizō, appears in early shogi evidence. At Kōfuku-ji, practice writing recorded the name, and a later excavation yielded an actual Suizō piece from an eleventh-century context. Shogi’s family tree once held creatures modern players never meet.",
-          "alt": "Green opens a drawer containing a plain wedge and a separate toy elephant.",
+          "title": "Who put that in the drawer?",
+          "text": "Look in the drawer. Is that a trunk? In Nara somebody once practised writing the name Suizō, the Drunken Elephant. Then a dig turned up a real piece of that name beside a tablet dated 1098.",
+          "alt": "A penguin opens a drawer containing a plain wedge and a separate toy elephant.",
           "image": "assets/heritage/shogi/shogi-t03.webp",
           "assetId": "shogi-t03",
           "claimIds": [
@@ -178,13 +208,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "abster"
-          ]
+          ],
+          "clue": {
+            "name": "Look for the elephant",
+            "x": 70,
+            "y": 62,
+            "note": "The toy in our drawer is imaginary. The name on a real wooden piece is the clue."
+          }
         },
         {
           "id": "shogi-t03-p02",
-          "title": "A second royal piece",
-          "text": "In later forms the Drunk Elephant could become a Crown Prince, creating another royal piece to protect. The blue host turns a modern king in his flipper. “Games do not always grow by adding things. Sometimes their identity comes from what disappears.” Standard shogi eventually left the elephant behind.",
-          "alt": "The blue guide stands between an archive drawer and a single wooden wedge.",
+          "title": "A prince with a trunk",
+          "text": "In some later kinds of Shogi, turn over the Elephant and up comes a Crown Prince. Two royal pieces to look after! Now open a standard Shogi set. You may search all forty pieces. The Elephant has walked clean out of the game.",
+          "alt": "The penguin stands between an archive drawer and a single wooden wedge.",
           "image": "assets/heritage/shogi/shogi-t03b.webp",
           "assetId": "shogi-t03b",
           "claimIds": [
@@ -198,56 +234,62 @@
             "pengu"
           ],
           "question": {
-            "question": "Which piece could become a Crown Prince in some later variants?",
+            "question": "Where could you meet this Elephant?",
             "answers": [
-              "The Drunk Elephant",
-              "The silver general"
+              "In every modern match",
+              "In an older form of Shogi"
             ],
-            "correctIndex": 0,
-            "success": "Suizō could acquire a royal role in some variants. Standard shogi leaves the elephant out.",
-            "retry": "Look again. Suizō could acquire a royal role in some variants. Standard shogi leaves the elephant out."
+            "correctIndex": 1,
+            "success": "Different generations kept different pieces. The standard set has no Elephant.",
+            "retry": "Count the pieces in a standard set. There is no trunk among them."
           }
         }
       ],
       "evidence": {
-        "summary": "Practice writing and the physical Suizō come from distinct contexts. Later promotion traditions have separate evidence.",
+        "summary": "Different generations kept different pieces. The standard set has no Elephant.",
         "sources": [
           {
             "sourceId": "DR",
             "label": "Shogi historical dossier · editorial notes",
             "url": "",
-            "locator": "The Elephant in the Wood"
+            "locator": "The Missing Elephant"
           },
           {
             "sourceId": "ELE",
             "label": "Kashihara Archaeological Institute, excavated wooden pieces",
             "url": "https://www.kashikoken.jp/under_construction/wp-content/uploads/2022/03/kiyo45-suzuki.pdf",
-            "locator": "Overview of 2013 excavation; 1098-associated tablet and Suizō"
+            "locator": "Overview of 2013 excavation. 1098 associated tablet and Suizō"
           },
           {
             "sourceId": "NARA",
             "label": "Nara Prefecture cultural property account",
-            "url": "https://www.pref.nara.jp/secure/292352/R4-6-shogikoma.pdf",
-            "locator": "Object group from former Kōfuku-ji precinct, dated spindle and tablets"
+            "url": "https://www.pref.nara.lg.jp/documents/21225/r4-6-shogikoma.pdf",
+            "locator": "Shogi pieces and wooden tablets from the old grounds of Kōfukuji"
+          },
+          {
+            "sourceId": "PLAY",
+            "label": "FONSO practice rules",
+            "locator": "Shogi · How to Play",
+            "url": ""
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "shogi-t04",
-      "title": "When the Board Would Not Stop Growing",
-      "navTitle": "When the Board Would Not Stop Growing",
-      "date": "1142 and later medieval records",
-      "dateKind": "recording era",
-      "dateContext": "The diary records a loss. Its exact board is uncertain.",
-      "label": "Written record",
+      "title": "The Board That Ate the House",
+      "navTitle": "Japan",
+      "date": "1142",
+      "dateKind": "A court diary",
+      "dateContext": "The court record describes a defeat at great Shogi. The size and rules of that particular game are uncertain.",
+      "label": "A court diary",
       "chapters": [
         {
           "id": "shogi-t04-p01",
-          "title": "A loss recorded at court",
-          "text": "In 1142, courtier Fujiwara no Yorinaga recorded losing a game of dai-shogi before the retired Emperor Sutoku. A later encyclopedia, Nichūreki, described both smaller and larger shogi forms. The surviving record is clear that multiple forms existed; it is less clear exactly which later giant-board rules match any one twelfth-century match.",
-          "alt": "Red holds an expanse of cloth spilling outside a snowy doorway.",
+          "title": "One more fold",
+          "text": "First the cloth covered the table. Then it covered the floor. Then it went under the door. “How big,” asked the porter at Lantern Harbor, “did you say this game was?”",
+          "alt": "A penguin holds an expanse of cloth spilling outside a snowy doorway.",
           "image": "assets/heritage/shogi/shogi-t04.webp",
           "assetId": "shogi-t04",
           "claimIds": [
@@ -259,13 +301,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "retsba"
-          ]
+          ],
+          "clue": {
+            "name": "Follow the cloth",
+            "x": 79,
+            "y": 72,
+            "note": "A standard board today has nine rows of nine squares. Try making room for a whole second board beside it."
+          }
         },
         {
           "id": "shogi-t04-p02",
-          "title": "Open the other door",
-          "text": "Centuries of variant tradition preserved boards with dozens of piece types—and, in some cases, hundreds of pieces. Blue unrolls a board until it vanishes under the doorway. Red stares. “We may need a larger palace.” Giant shogi was not one game, but a whole experimental landscape.",
-          "alt": "Blue bends to see the end of a long paper fold passing through a door.",
+          "title": "A loss worth keeping",
+          "text": "In 1142 a courtier called Fujiwara no Yorinaga wrote down a loss at great Shogi before a retired emperor. Larger and smaller games once shared the name. His diary leaves us the loss. It leaves us guessing how much floor he needed.",
+          "alt": "A penguin bends to see the end of a long paper fold passing through a door.",
           "image": "assets/heritage/shogi/shogi-t04b.webp",
           "assetId": "shogi-t04b",
           "claimIds": [
@@ -279,50 +327,56 @@
             "pengu"
           ],
           "question": {
-            "question": "What did the courtier record in 1142?",
+            "question": "Which detail did the courtier leave us?",
             "answers": [
-              "A defeat at large shogi",
-              "The precise size of every giant board"
+              "The result of his game",
+              "The exact size of his board"
             ],
             "correctIndex": 0,
-            "success": "We know about the loss. The later boards come in different forms.",
-            "retry": "Look again. We know about the loss. The later boards come in different forms."
+            "success": "He recorded his defeat at great Shogi. We cannot reconstruct his whole board from that line.",
+            "retry": "Remember what a proud player might be tempted to leave out."
           }
         }
       ],
       "evidence": {
-        "summary": "The diary records a loss. Its exact board is uncertain.",
+        "summary": "He recorded his defeat at great Shogi. We cannot reconstruct his whole board from that line.",
         "sources": [
           {
             "sourceId": "DR",
             "label": "Shogi historical dossier · editorial notes",
             "url": "",
-            "locator": "When the Board Would Not Stop Growing"
+            "locator": "The Board That Ate the House"
           },
           {
             "sourceId": "JH",
             "label": "Japan Shogi Association, history",
             "url": "https://www.shogi.or.jp/history/",
-            "locator": "Association history series, early records and Meijin sections; see attached investigation for individual source tokens"
+            "locator": "History of Shogi in Japan, early records and the Meijin title"
+          },
+          {
+            "sourceId": "PLAY",
+            "label": "FONSO practice rules",
+            "locator": "Shogi · How to Play",
+            "url": ""
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "shogi-t05",
-      "title": "The Second Sunrise",
-      "navTitle": "The Second Sunrise",
-      "date": "15th–16th centuries, approximate",
-      "dateKind": "historical event",
+      "title": "The Silver Who Changed Sides",
+      "navTitle": "Japan",
+      "date": "Shogi today",
+      "dateKind": "How to play",
       "dateContext": "The date and inventor of drops remain open. Modern rules explain the silver.",
-      "label": "Documented history",
+      "label": "How to play",
       "chapters": [
         {
           "id": "shogi-t05-p01",
-          "title": "The captured silver",
-          "text": "Red captures a silver. Instead of placing it aside, he turns it around. “Mine now?” Blue nods. In standard shogi, a captured piece joins the captor’s hand and may later be dropped back onto an empty square. Historical evidence places this remarkable practice in shogi’s late-medieval development, but no secure inventor or exact invention date survives.",
-          "alt": "Blue watches a small wooden piece poised above a table between two cushions.",
+          "title": "Into your hand",
+          "text": "“Out you go,” you tell the silver general you have just captured. “Into your hand, if you please,” says the silver. “I have another appointment.” And there it waits, while your opponent takes a turn.",
+          "alt": "A penguin watches a small wooden piece poised above a table between two cushions.",
           "image": "assets/heritage/shogi/shogi-t05.webp",
           "assetId": "shogi-t05",
           "claimIds": [
@@ -334,13 +388,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "pengu"
-          ]
+          ],
+          "clue": {
+            "name": "Take the silver",
+            "x": 57,
+            "y": 68,
+            "note": "In Shogi you keep captured pieces beside the board, in plain sight. Both players can see what might come back."
+          }
         },
         {
           "id": "shogi-t05-p02",
-          "title": "A different direction",
-          "text": "The silver returns, pointing the opposite way. Pink gasps. “It changed sides without changing shape.” That is the visual genius of shogi’s wedge-shaped pieces: allegiance is shown by orientation. A captured piece also returns unpromoted, so the battle keeps recycling possibility instead of steadily emptying the board.",
-          "alt": "Red places a plain wood wedge on the table with a flipper.",
+          "title": "Back through an empty door",
+          "text": "Your turn again. Instead of moving a piece on the board, set the silver on a legal empty square, its point facing your opponent. This is called a drop. Yesterday it guarded that king. Today it might give him check.",
+          "alt": "A penguin places a plain wood wedge on the table with a flipper.",
           "image": "assets/heritage/shogi/shogi-t05b.webp",
           "assetId": "shogi-t05b",
           "claimIds": [
@@ -354,31 +414,31 @@
             "retsba"
           ],
           "question": {
-            "question": "How does the captured silver return?",
+            "question": "You have just dropped the silver. What comes next?",
             "answers": [
-              "Still promoted and owned by the first player.",
-              "Unpromoted, under the captor’s control."
+              "Move your king as well",
+              "Let your opponent play"
             ],
             "correctIndex": 1,
-            "success": "The piece enters the captor’s hand in its unpromoted state. Its orientation marks its side on the board.",
-            "retry": "Look again. The date and inventor of drops remain open. Modern rules explain the silver."
+            "success": "A drop uses the whole turn. The silver waits for its next move.",
+            "retry": "You spent this turn putting the silver down."
           }
         }
       ],
       "evidence": {
-        "summary": "The date and inventor of drops remain open. Modern rules explain the silver.",
+        "summary": "A drop uses the whole turn. The silver waits for its next move.",
         "sources": [
           {
             "sourceId": "DR",
             "label": "Shogi historical dossier · editorial notes",
             "url": "",
-            "locator": "The Second Sunrise"
+            "locator": "The Silver Who Changed Sides"
           },
           {
             "sourceId": "JH",
             "label": "Japan Shogi Association, history",
             "url": "https://www.shogi.or.jp/history/",
-            "locator": "Association history series, early records and Meijin sections; see attached investigation for individual source tokens"
+            "locator": "History of Shogi in Japan, early records and the Meijin title"
           },
           {
             "sourceId": "JR",
@@ -387,23 +447,23 @@
             "locator": "Basics, capture, drops and promotion"
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "shogi-t06",
-      "title": "The Castle Game",
-      "navTitle": "The Castle Game",
-      "date": "Edo period, from 1612",
-      "dateKind": "historical event",
+      "title": "An Appointment at the Castle",
+      "navTitle": "Edo, Japan",
+      "date": "Edo period",
+      "dateKind": "A castle custom",
       "dateContext": "Later Shogi Day commemorates the castle tradition.",
-      "label": "Documented history",
+      "label": "A castle custom",
       "chapters": [
         {
           "id": "shogi-t06-p01",
-          "title": "Three professional houses",
-          "text": "By the Edo period, professional shogi developed under shogunal patronage. Three hereditary houses—the Ōhashi main house, Ōhashi branch, and Itō house—became central to the Meijin tradition. The first Meijin in the Association’s lineage is Ōhashi Sōkei, beginning in 1612.",
-          "alt": "Red pauses at the edge of a spare tatami room beside a low wooden stand.",
+          "title": "The quietest seat",
+          "text": "A low table. A waiting cushion. A visitor who has remembered to bow and forgotten how to breathe. In the days of the shoguns, the finest Shogi players were invited to play at Edo Castle.",
+          "alt": "A penguin pauses at the edge of a spare tatami room beside a low wooden stand.",
           "image": "assets/heritage/shogi/shogi-t06.webp",
           "assetId": "shogi-t06",
           "claimIds": [
@@ -415,13 +475,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "retsba"
-          ]
+          ],
+          "clue": {
+            "name": "Take a seat",
+            "x": 65,
+            "y": 72,
+            "note": "Meijin means a master. The Japan Shogi Association begins its line of Meijin with Ōhashi Sōkei in 1612."
+          }
         },
         {
           "id": "shogi-t06-p02",
-          "title": "An evening at the castle",
-          "text": "On designated occasions, elite players appeared for shogi at Edo Castle. Centuries later, November 17 became modern “Shogi Day,” preserving a cultural memory of that castle tradition. Red straightens his tiny formal collar. Pink whispers, “Try not to challenge the furniture.”",
-          "alt": "The pink observer lifts a folded formal collar beside an embroidered cushion.",
+          "title": "A date for your diary",
+          "text": "In 1716 the castle game got a regular place on the calendar. Today Japan celebrates Shogi Day on 17 November. You need no castle to mark it. Two players and a king who cannot escape check will do very nicely.",
+          "alt": "The penguin lifts a folded formal collar beside an embroidered cushion.",
           "image": "assets/heritage/shogi/shogi-t06b.webp",
           "assetId": "shogi-t06b",
           "claimIds": [
@@ -435,50 +501,62 @@
             "polly"
           ],
           "question": {
-            "question": "Which tradition does Shogi Day recall?",
+            "question": "What ends an ordinary game of Shogi?",
             "answers": [
-              "A Tendō workshop opening",
-              "Play at Edo Castle"
+              "The first silver is captured",
+              "A king has no escape from check"
             ],
             "correctIndex": 1,
-            "success": "The castle games are remembered on 17 November.",
-            "retry": "Look again. The castle games are remembered on 17 November."
+            "success": "That is checkmate. Even a piece in hand might have saved the king by blocking the check.",
+            "retry": "A captured silver has a way of coming back."
           }
         }
       ],
       "evidence": {
-        "summary": "Later Shogi Day commemorates the castle tradition.",
+        "summary": "That is checkmate. Even a piece in hand might have saved the king by blocking the check.",
         "sources": [
           {
             "sourceId": "DR",
             "label": "Shogi historical dossier · editorial notes",
             "url": "",
-            "locator": "The Castle Game"
+            "locator": "An Appointment at the Castle"
           },
           {
             "sourceId": "JH",
             "label": "Japan Shogi Association, history",
             "url": "https://www.shogi.or.jp/history/",
-            "locator": "Association history series, early records and Meijin sections; see attached investigation for individual source tokens"
+            "locator": "History of Shogi in Japan, early records and the Meijin title"
+          },
+          {
+            "sourceId": "CASTLE",
+            "label": "Japan Shogi Association",
+            "url": "https://www.shogi.or.jp/history/story/",
+            "locator": "Edo Castle games and Shogi Day"
+          },
+          {
+            "sourceId": "PLAY",
+            "label": "FONSO practice rules",
+            "locator": "Shogi · How to Play",
+            "url": ""
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "shogi-t07",
-      "title": "The Town That Carves the Game",
-      "navTitle": "The Town That Carves the Game",
-      "date": "Late Edo to 1996 and today",
-      "dateKind": "modern edition",
+      "title": "The Town That Made a Click",
+      "navTitle": "Tendō, Japan",
+      "date": "Edo era to 1996",
+      "dateKind": "A living craft",
       "dateContext": "The craft chapter begins in late Edo and follows that thread to its 1996 designation.",
-      "label": "Living tradition",
+      "label": "A living craft",
       "chapters": [
         {
           "id": "shogi-t07-p01",
-          "title": "Work to take home",
-          "text": "In Tendō, economic hardship helped turn piece-making into a local craft. Municipal and government records describe retainers being encouraged to manufacture shogi pieces as supplementary work. The craft developed into the identity of a city now strongly associated with shogi-piece production.",
-          "alt": "Green catches a curled shaving next to an upright pentagonal blank on a workbench.",
+          "title": "Before the first move",
+          "text": "Before the click of a piece comes the whisper of a shaving. In Tendō, samurai retainers were encouraged to make Shogi pieces to earn a little more. A household skill grew into the craft of a town.",
+          "alt": "A penguin catches a curled shaving next to an upright pentagonal blank on a workbench.",
           "image": "assets/heritage/shogi/shogi-t07.webp",
           "assetId": "shogi-t07",
           "claimIds": [
@@ -490,13 +568,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "abster"
-          ]
+          ],
+          "clue": {
+            "name": "Catch the shaving",
+            "x": 68,
+            "y": 27,
+            "note": "Look at the little roof on the wood. Its two sloping edges meet at the point that shows which way the piece faces."
+          }
         },
         {
           "id": "shogi-t07-p02",
-          "title": "The brush touches wood",
-          "text": "The camera closes on carved strokes filling with lacquer. Tendō shogi pieces received national traditional-craft designation in 1996. Today the city also celebrates shogi through tournaments, museums, and its famous human-shogi spectacle. Green watches a craftsman’s hand. “Every move begins long before the first move.”",
-          "alt": "A green guide leans along a row of polished wooden wedges catching the light.",
+          "title": "A row of tiny roofs",
+          "text": "In 1996 Tendō Shogi pieces won national recognition as a traditional craft. Line them up and see a street of tiny roofs. Now sit opposite a friend. Every roof on your side points down the street towards your friend.",
+          "alt": "A penguin leans along a row of polished wooden wedges catching the light.",
           "image": "assets/heritage/shogi/shogi-t07b.webp",
           "assetId": "shogi-t07b",
           "claimIds": [
@@ -510,50 +594,56 @@
             "abster"
           ],
           "question": {
-            "question": "What received recognition in 1996?",
+            "question": "With both sets cut from similar wood, what helps tell the armies apart?",
             "answers": [
-              "Tendō shogi pieces as a craft",
-              "The first competitive Meijin title"
+              "The thickness of the wood",
+              "The direction of the points"
             ],
-            "correctIndex": 0,
-            "success": "The designation honours the work of making the pieces.",
-            "retry": "Look again. The designation honours the work of making the pieces."
+            "correctIndex": 1,
+            "success": "Turn a captured piece to face its new opponent when you drop it.",
+            "retry": "Imagine sitting in your friend’s place. Look at the little roofs again."
           }
         }
       ],
       "evidence": {
-        "summary": "The craft chapter begins in late Edo and follows that thread to its 1996 designation.",
+        "summary": "Turn a captured piece to face its new opponent when you drop it.",
         "sources": [
           {
             "sourceId": "DR",
             "label": "Shogi historical dossier · editorial notes",
             "url": "",
-            "locator": "The Town That Carves the Game"
+            "locator": "The Town That Made a Click"
           },
           {
             "sourceId": "TEN",
             "label": "Tendō City, Tendō shōgi pieces",
             "url": "https://www.city.tendo.yamagata.jp/tourism/shogi/tenndoutosyougikoma.pdf#page=36",
             "locator": "Craft chronology, 1996 designation"
+          },
+          {
+            "sourceId": "PLAY",
+            "label": "FONSO practice rules",
+            "locator": "Shogi · How to Play",
+            "url": ""
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "shogi-t08",
-      "title": "A Title Must Be Won",
-      "navTitle": "A Title Must Be Won",
-      "date": "1924–1938 institutional changes",
-      "dateKind": "historical event",
+      "title": "The Master and the Newspaper",
+      "navTitle": "Japan",
+      "date": "1935 to 1938",
+      "dateKind": "A title match",
       "dateContext": "Competition reform spans several years.",
-      "label": "Documented history",
+      "label": "A title match",
       "chapters": [
         {
           "id": "shogi-t08-p01",
-          "title": "A title changes hands",
-          "text": "Modern professional shogi reorganized rapidly. Tokyo players formed the Tokyo Shogi Association in 1924. In 1935, thirteenth Meijin Sekine Kinjirō supported ending lifetime tenure in favor of a competitive system designed for a new era of professional play.",
-          "alt": "Red stands behind an editor’s desk with blank slips arranged under a reading lamp.",
+          "title": "A seat for life",
+          "text": "Once a man who became Meijin could hold the Shogi title for life. Then came a question big enough to fill a newspaper. What if the next master had to win his seat at the board?",
+          "alt": "A penguin stands behind an editor’s desk with blank slips arranged under a reading lamp.",
           "image": "assets/heritage/shogi/shogi-t08.webp",
           "assetId": "shogi-t08",
           "claimIds": [
@@ -565,13 +655,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "retsba"
-          ]
+          ],
+          "clue": {
+            "name": "Read the editor’s desk",
+            "x": 55,
+            "y": 69,
+            "note": "In 1935 the thirteenth Meijin, Sekine Kinjirō, helped open the way to a contest for the title."
+          }
         },
         {
           "id": "shogi-t08-p02",
-          "title": "A competition produces a Meijin",
-          "text": "Kimura Yoshio won the deciding game in December 1937. The Association’s title table records 1938 as his acquisition year. Blue closes the history book. “So the day the game was won and the year in the title record each tell us something.”",
-          "alt": "Blue closes a book across from a red cushion in a sunlit room.",
+          "title": "Two dates for one victory",
+          "text": "In December 1937 Kimura Yoshio won the deciding game. Look him up in the title table and you will find 1938. The reporter wrote down the day of the win. The record keeper filed the year of the title. Keep both clippings.",
+          "alt": "A penguin closes a book across from a red cushion in a sunlit room.",
           "image": "assets/heritage/shogi/shogi-t08b.webp",
           "assetId": "shogi-t08b",
           "claimIds": [
@@ -585,62 +681,68 @@
             "pengu"
           ],
           "question": {
-            "question": "The deciding game was in 1937. What year does the title table give?",
+            "question": "Which year belongs on the report of the deciding game?",
             "answers": [
               "1938",
-              "1935"
+              "1937"
             ],
-            "correctIndex": 0,
-            "success": "The table lists acquisition in 1938. The 1935 change concerned the title system.",
-            "retry": "Look again. The table lists acquisition in 1938. The 1935 change concerned the title system."
+            "correctIndex": 1,
+            "success": "The deciding game was in December 1937. The title table lists 1938.",
+            "retry": "The reporter went to press before the new year."
           }
         }
       ],
       "evidence": {
-        "summary": "Competition reform spans several years.",
+        "summary": "The deciding game was in December 1937. The title table lists 1938.",
         "sources": [
           {
             "sourceId": "DR",
             "label": "Shogi historical dossier · editorial notes",
             "url": "",
-            "locator": "A Title Must Be Won"
+            "locator": "The Master and the Newspaper"
           },
           {
             "sourceId": "JH",
             "label": "Japan Shogi Association, history",
             "url": "https://www.shogi.or.jp/history/",
-            "locator": "Association history series, early records and Meijin sections; see attached investigation for individual source tokens"
+            "locator": "History of Shogi in Japan, early records and the Meijin title"
           },
           {
             "sourceId": "MEIJIN",
             "label": "Japan Shogi Association, Japanese shogi history, part 20",
             "url": "https://www.shogi.or.jp/history/story/20.php",
-            "locator": "Opening paragraph, 5–6 December 1937 deciding game"
+            "locator": "Opening paragraph, 5 6 December 1937 deciding game"
           },
           {
             "sourceId": "TITLE",
             "label": "Japan Shogi Association, Meijin and ranking competition",
             "url": "https://www.shogi.or.jp/match/junni//",
             "locator": "Meijin history, 木村義雄 entry, acquisition year 1938"
+          },
+          {
+            "sourceId": "PLAY",
+            "label": "FONSO practice rules",
+            "locator": "Shogi · How to Play",
+            "url": ""
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "shogi-t09",
-      "title": "When Must You Promote?",
-      "navTitle": "When Must You Promote?",
-      "date": "Modern standard rules, present-day coda",
-      "dateKind": "modern edition",
+      "title": "The Pawn at the End of the World",
+      "navTitle": "Japan",
+      "date": "Shogi today",
+      "dateKind": "How to play",
       "dateContext": "Under modern shogi rules, a pawn reaching its last rank must promote. A bishop entering the zone has a choice.",
-      "label": "Living tradition",
+      "label": "How to play",
       "chapters": [
         {
           "id": "shogi-t09-p01",
-          "title": "Turn the piece",
-          "text": "Blue slides a bishop into the far three ranks. A second name waits on its reverse. In modern shogi, promotable pieces can transform when a move begins, ends, or occurs within the promotion zone; some promotions become mandatory when declining would leave a piece with no future legal move.",
-          "alt": "Blue turns a large unmarked wedge on a dark cushion.",
+          "title": "One step left",
+          "text": "The pawn went forward. It went forward again. At last it came to the very edge of the world, which in Shogi is the far end of the board. “And now,” said the pawn, “where is forward?”",
+          "alt": "A penguin turns a large unmarked wedge on a dark cushion.",
           "image": "assets/heritage/shogi/shogi-t09.webp",
           "assetId": "shogi-t09",
           "claimIds": [
@@ -652,13 +754,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "pengu"
-          ]
+          ],
+          "clue": {
+            "name": "Turn the wedge over",
+            "x": 60,
+            "y": 59,
+            "note": "A piece can have a second face. Turning it over to gain new moves is called promotion."
+          }
         },
         {
           "id": "shogi-t09-p02",
-          "title": "What returns to the hand?",
-          "text": "Green flips the piece carefully. “And if it gets captured?” “Back to its ordinary self,” Blue replies. Promotion and capture are intertwined: strength can grow, disappear, and return. Shogi’s board is not a parade toward permanent upgrades. It is a cycle of changing roles.",
-          "alt": "Green watches a pale wedge tilt on a round stand beside the frozen harbor.",
+          "title": "A second sunrise",
+          "text": "An ordinary pawn can only step straight ahead. On the last rank it must turn over. Now it moves like a gold general and can even step straight back. The pawn that ran out of road has found a road home.",
+          "alt": "A penguin watches a pale wedge tilt on a round stand beside the frozen harbor.",
           "image": "assets/heritage/shogi/shogi-t09b.webp",
           "assetId": "shogi-t09b",
           "claimIds": [
@@ -672,25 +780,25 @@
             "abster"
           ],
           "question": {
-            "question": "What happens to a promoted bishop when captured in standard shogi?",
+            "question": "Can a promoted pawn take one step straight back if the way is clear?",
             "answers": [
-              "It keeps its promotion in the hand.",
-              "It enters the hand as a bishop."
+              "No",
+              "Yes"
             ],
             "correctIndex": 1,
-            "success": "The new owner gets the original piece in hand.",
-            "retry": "Look again. The new owner gets the original piece in hand."
+            "success": "The new moves include one step straight back. Try the last step yourself.",
+            "retry": "Think of the road home that opened when the pawn turned over."
           }
         }
       ],
       "evidence": {
-        "summary": "Under modern shogi rules, a pawn reaching its last rank must promote. A bishop entering the zone has a choice.",
+        "summary": "The new moves include one step straight back. Try the last step yourself.",
         "sources": [
           {
             "sourceId": "DR",
             "label": "Shogi historical dossier · editorial notes",
             "url": "",
-            "locator": "When Must You Promote?"
+            "locator": "The Pawn at the End of the World"
           },
           {
             "sourceId": "JR",
@@ -699,9 +807,9 @@
             "locator": "Basics, capture, drops and promotion"
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     }
   ],
-  "heroAlt": "The blue guide opens a paper screen as dawn falls across a wooden wedge on a low stand."
+  "heroAlt": "The penguin opens a paper screen as dawn falls across a wooden wedge on a low stand."
 }

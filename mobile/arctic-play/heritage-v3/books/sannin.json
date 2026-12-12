@@ -5,18 +5,18 @@
   "tales": [
     {
       "id": "sannin-t01",
-      "title": "A present in the magazine",
-      "navTitle": "A present in the magazine",
+      "title": "A Game Fell Out of a Magazine",
+      "navTitle": "Japan",
       "date": "1 January 1933",
-      "dateKind": "recording era",
+      "dateKind": "A museum find",
       "dateContext": "The museum dates a surviving magazine supplement to 1 January 1933.",
-      "label": "Written record",
+      "label": "A museum find",
       "chapters": [
         {
           "id": "sannin-t01-p01",
-          "title": "Something thicker than a page",
-          "text": "Imagine bringing home the New Year special of Hinode. Part of the surprise is something you can take out and play. The Edo-Tokyo Museum holds a three-person shogi game issued as a supplement to that magazine. The object is dated 1 January 1933.",
-          "alt": "Blue opens a large folded paper insert beside a book and lantern.",
+          "title": "A present for three",
+          "text": "On New Year’s morning a reader opened a magazine, gave it a shake and out fell a game. “Fetch a friend,” he called. Then he opened the paper a little farther. “Fetch another!”",
+          "alt": "A penguin opens a large folded paper insert beside a book and lantern.",
           "image": "assets/heritage/sannin/sannin-t01.webp",
           "assetId": "sannin-t01",
           "claimIds": [
@@ -28,13 +28,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "pengu"
-          ]
+          ],
+          "clue": {
+            "name": "Open the folded sheet",
+            "x": 55,
+            "y": 44,
+            "note": "Sannin Shogi means Shogi for three people. In our version a board with six sides gives each player a way into the middle."
+          }
         },
         {
           "id": "sannin-t01-p02",
-          "title": "What the date belongs to",
-          "text": "Blue tucks a bookmark into the New Year issue. It gives us a firm date for this particular edition. It would take different evidence to identify the evening someone first tried the design. That earlier evening can stay open while we unfold the game.",
-          "alt": "Green slips a bookmark into an illustrated magazine.",
+          "title": "The extra in Hinode",
+          "text": "We imagined the reader. The gift was real. A museum in Tokyo keeps a game of Shogi for three that came with the New Year issue of Hinode in 1933. What a lot of Saturday afternoons to fold into one magazine.",
+          "alt": "A penguin slips a bookmark into an illustrated magazine.",
           "image": "assets/heritage/sannin/sannin-t01b.webp",
           "assetId": "sannin-t01b",
           "claimIds": [
@@ -48,44 +54,50 @@
             "abster"
           ],
           "question": {
-            "question": "Which event is dated 1 January 1933?",
+            "question": "You have the game and one friend. How many more friends do you need?",
             "answers": [
-              "The Hinode supplement in the museum collection.",
-              "The first-ever game of shogi."
+              "Two",
+              "One"
             ],
-            "correctIndex": 0,
-            "success": "The museum dates this issue. The date concerns this particular three-person game object.",
-            "retry": "Look again. The museum dates a surviving magazine supplement to 1 January 1933."
+            "correctIndex": 1,
+            "success": "You and two friends make three players.",
+            "retry": "Count yourself as the first player."
           }
         }
       ],
       "evidence": {
-        "summary": "The museum dates a surviving magazine supplement to 1 January 1933.",
+        "summary": "You and two friends make three players.",
         "sources": [
           {
             "sourceId": "HIN",
-            "label": "Edo-Tokyo Museum, Kokusai Sannin Shōgi",
+            "label": "Edo Tokyo Museum, Kokusai Sannin Shōgi",
             "url": "https://museumcollection.tokyo/works/6995760/",
             "locator": "Hinode New Year Special Edition, supplement No. 3, 1 January 1933"
+          },
+          {
+            "sourceId": "PLAY",
+            "label": "FONSO practice rules",
+            "locator": "Sannin Shogi · How to Play",
+            "url": ""
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "sannin-t02",
-      "title": "The game that folded away",
-      "navTitle": "The game that folded away",
-      "date": "1933 magazine supplement",
-      "dateKind": "publication",
+      "title": "The Rebellious Fold",
+      "navTitle": "Japan",
+      "date": "New Year 1933",
+      "dateKind": "A scene imagined",
       "dateContext": "The three readers and the springing fold are fictional.",
-      "label": "Documented history",
+      "label": "A scene imagined",
       "chapters": [
         {
           "id": "sannin-t02-p01",
-          "title": "From the shelf to the floor",
-          "text": "An ordinary book asks for one reader. A game tucked into a magazine asks for company. Green looks at the museum listing again. “Three Person Shōgi Board Game.” She clears her reading table and starts moving the lamps to make more elbow room.",
-          "alt": "Green sits beside a springing concertina of folded paper.",
+          "title": "Down, paper, down",
+          "text": "One corner of the paper curled up. The reader flattened it. Up came another. He put a book on that corner and down came the first, just in time to knock a pawn into his tea.",
+          "alt": "A penguin sits beside a springing concertina of folded paper.",
           "image": "assets/heritage/sannin/sannin-t02.webp",
           "assetId": "sannin-t02",
           "claimIds": [
@@ -97,13 +109,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "abster"
-          ]
+          ],
+          "clue": {
+            "name": "Press the crease",
+            "x": 58,
+            "y": 69,
+            "note": "Our little mishap is invented. A real printed game could bring a new pastime home with the reading."
+          }
         },
         {
           "id": "sannin-t02-p02",
-          "title": "Pass the other corner",
-          "text": "Picture three readers lifting the same sheet by different corners. One lets go too soon and the fold springs shut. The soggy winter boots and the argument over who holds which corner belong to our garden story. The magazine supplement is real.",
-          "alt": "Red tries to hold a springy folded sheet flat with a tea cup.",
+          "title": "A cup in the wrong place",
+          "text": "“Put the cup in the middle,” said a friend. “Certainly not,” said the reader. “That is the best place on the board.” That spot is the Pleasure Garden. In our game a king with no ally can win by stepping safely into it. A teacup would be very much in the way.",
+          "alt": "A penguin tries to hold a springy folded sheet flat with a tea cup.",
           "image": "assets/heritage/sannin/sannin-t02b.webp",
           "assetId": "sannin-t02b",
           "claimIds": [
@@ -117,44 +135,50 @@
             "retsba"
           ],
           "question": {
-            "question": "Which detail did the Harbor storytellers invent?",
+            "question": "Why keep the cup away from the centre?",
             "answers": [
-              "Three readers wrestling with a fold",
-              "A game supplied with a magazine"
+              "That is where captured pieces go",
+              "It covers the Garden"
             ],
-            "correctIndex": 0,
-            "success": "The museum records the supplement. We imagined the readers trying to keep it flat.",
-            "retry": "Look again. The museum records the supplement. We imagined the readers trying to keep it flat."
+            "correctIndex": 1,
+            "success": "The central space is the Pleasure Garden. Watch it even when it looks empty.",
+            "retry": "The best place in this story is a garden."
           }
         }
       ],
       "evidence": {
-        "summary": "The three readers and the springing fold are fictional.",
+        "summary": "The central space is the Pleasure Garden. Watch it even when it looks empty.",
         "sources": [
           {
             "sourceId": "HIN",
-            "label": "Edo-Tokyo Museum, Kokusai Sannin Shōgi",
+            "label": "Edo Tokyo Museum, Kokusai Sannin Shōgi",
             "url": "https://museumcollection.tokyo/works/6995760/",
             "locator": "Hinode New Year Special Edition, supplement No. 3, 1 January 1933"
+          },
+          {
+            "sourceId": "PLAY",
+            "label": "FONSO practice rules",
+            "locator": "Sannin Shogi · How to Play",
+            "url": ""
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "sannin-t03",
-      "title": "Three ways to face forward",
-      "navTitle": "Three ways to face forward",
-      "date": "Selected digital edition",
-      "dateKind": "modern edition",
+      "title": "Three Ways to Go Forward",
+      "navTitle": "Lantern Harbor",
+      "date": "Our edition",
+      "dateKind": "How to play",
       "dateContext": "127 cells describe the selected digital edition.",
-      "label": "Regional variant",
+      "label": "How to play",
       "chapters": [
         {
           "id": "sannin-t03-p01",
-          "title": "Walk around the garden",
-          "text": "In the selected edition the three armies sit around a hexagonal field of 127 cells. Blue sets one lantern by each approach. If every guest points forward from their own seat, their flippers point in three different directions. The board can stay perfectly still.",
-          "alt": "Blue looks down a snowy lantern path with several branches.",
+          "title": "A question for a snowman",
+          "text": "A snowman stood at the centre of a garden. “Walk straight towards me,” he called to three penguins at three different gates. They set off in three different directions. Was anybody disobeying him?",
+          "alt": "A penguin looks down a snowy lantern path with several branches.",
           "image": "assets/heritage/sannin/sannin-t03.webp",
           "assetId": "sannin-t03",
           "claimIds": [
@@ -166,13 +190,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "pengu"
-          ]
+          ],
+          "clue": {
+            "name": "Follow the footprints",
+            "x": 49,
+            "y": 77,
+            "note": "Our board has 127 spaces shaped like honeycomb cells. A space away from the edge has six neighbours."
+          }
         },
         {
           "id": "sannin-t03-p02",
-          "title": "Try the opposite chair",
-          "text": "From the next seat, what used to look sideways begins to look straight ahead. That is a fine trick for a garden tour. For a piece on the actual board, its orientation belongs to its army. Moving the camera can never give it a new legal direction.",
-          "alt": "Red looks through a succession of red wooden gates in the snow.",
+          "title": "Stand at the gate",
+          "text": "Stand behind one pawn and face into the board. It has two forward paths here. Now walk round to the next player’s gate. Forward has turned with you. All three penguins reached the snowman, who was very much obliged.",
+          "alt": "A penguin looks through a succession of red wooden gates in the snow.",
           "image": "assets/heritage/sannin/sannin-t03b.webp",
           "assetId": "sannin-t03b",
           "claimIds": [
@@ -186,19 +216,19 @@
             "retsba"
           ],
           "question": {
-            "question": "What determines the meaning of forward for a piece here?",
+            "question": "How do you work out which way a pawn faces?",
             "answers": [
-              "The direction of the camera",
-              "The army it belongs to"
+              "Always look up the screen",
+              "Look in from its own gate"
             ],
             "correctIndex": 1,
-            "success": "Three armies face different ways. Turning the view leaves their orientations intact.",
-            "retry": "Look again. Three armies face different ways. Turning the view leaves their orientations intact."
+            "success": "Each army advances from its own edge of the board.",
+            "retry": "Would the snowman send all three travellers north?"
           }
         }
       ],
       "evidence": {
-        "summary": "127 cells describe the selected digital edition.",
+        "summary": "Each army advances from its own edge of the board.",
         "sources": [
           {
             "sourceId": "CTX",
@@ -213,23 +243,23 @@
             "locator": "Sannin Shogi"
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "sannin-t04",
-      "title": "The garden has a name",
-      "navTitle": "The garden has a name",
-      "date": "Selected digital edition",
-      "dateKind": "modern edition",
+      "title": "The Garden That Would Not Open",
+      "navTitle": "Lantern Harbor",
+      "date": "Our edition",
+      "dateKind": "How to play",
       "dateContext": "Garden rules depend on the piece and position.",
-      "label": "Regional variant",
+      "label": "How to play",
       "chapters": [
         {
           "id": "sannin-t04-p01",
-          "title": "The tempting shortcut",
-          "text": "A spot called the Pleasure Garden catches Red's eye. In a game with a place that inviting, surely the first visitor gets a prize? Blue rolls up the welcome mat. The Garden has a special place in the selected rules, and the visitor and position matter.",
-          "alt": "Red holds a rolled mat beside a low garden gate.",
+          "title": "A carpet for a king",
+          "text": "The gardener rolled a carpet right up to the Pleasure Garden. An unallied king stepped safely into the centre. The game was over. Next evening a second king made the very same journey. Nobody rang the bell.",
+          "alt": "A penguin holds a rolled mat beside a low garden gate.",
           "image": "assets/heritage/sannin/sannin-t04.webp",
           "assetId": "sannin-t04",
           "claimIds": [
@@ -241,13 +271,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "retsba"
-          ]
+          ],
+          "clue": {
+            "name": "Roll out the carpet",
+            "x": 61,
+            "y": 62,
+            "note": "The carpet leads to the same central space each evening. Something about the visitor has changed."
+          }
         },
         {
           "id": "sannin-t04-p02",
-          "title": "Wait by the gate",
-          "text": "Red can point to the Garden now. “If I bring the welcome mat, can anyone come in?” Blue rests the mat beside the gate. “Tell me which piece, whose turn it is and where everyone stands. Then we can check.”",
-          "alt": "Blue rests a rolled mat beside an open garden gate.",
+          "title": "A promise at the gate",
+          "text": "That morning the second king had made an alliance. While the promise held, neither ally could win by entering the Garden. “But I walked all this way,” said the king. The gardener rolled up the carpet.",
+          "alt": "A penguin rests a rolled mat beside an open garden gate.",
           "image": "assets/heritage/sannin/sannin-t04b.webp",
           "assetId": "sannin-t04b",
           "claimIds": [
@@ -261,44 +297,50 @@
             "pengu"
           ],
           "question": {
-            "question": "Which special place did Red find?",
+            "question": "The king is safe in the Garden but still has an ally. Ring the victory bell?",
             "answers": [
-              "The Three Friends Observatory",
-              "The Pleasure Garden"
+              "Keep it quiet",
+              "Ring it"
             ],
-            "correctIndex": 1,
-            "success": "Red brought the welcome mat to the Pleasure Garden. A legal entry still needs a specific position.",
-            "retry": "Look again. Red brought the welcome mat to the Pleasure Garden. A legal entry still needs a specific position."
+            "correctIndex": 0,
+            "success": "The alliance suspends this way of winning for both partners.",
+            "retry": "Listen for the promise the second king made that morning."
           }
         }
       ],
       "evidence": {
-        "summary": "Garden rules depend on the piece and position.",
+        "summary": "The alliance suspends this way of winning for both partners.",
         "sources": [
           {
             "sourceId": "CTX",
             "label": "Lantern Harbor · hall notes",
             "url": "",
             "locator": "Garden of Three Paths"
+          },
+          {
+            "sourceId": "PLAY",
+            "label": "FONSO practice rules",
+            "locator": "Sannin Shogi · How to Play",
+            "url": ""
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "sannin-t05",
-      "title": "A conversation in threes",
-      "navTitle": "A conversation in threes",
-      "date": "Selected digital edition",
-      "dateKind": "modern edition",
+      "title": "The String Between Two Lamps",
+      "navTitle": "Lantern Harbor",
+      "date": "Our edition",
+      "dateKind": "How to play",
       "dateContext": "The selected edition includes alliances.",
-      "label": "Regional variant",
+      "label": "How to play",
       "chapters": [
         {
           "id": "sannin-t05-p01",
-          "title": "The empty pause",
-          "text": "In a two-player conversation a pause belongs to either you or the other person. At this table a third voice can fill it. The selected game includes alliance decisions. As Red considers a partner, another guest has just as much reason to watch the conversation.",
-          "alt": "Red watches three garden lanterns lean on curved branches.",
+          "title": "A useful knot",
+          "text": "Two players made a pact. The lamplighter tied their lanterns together so nobody would forget. “Very convenient,” said the first player. “If I lose my way, my friend will give me light.”",
+          "alt": "A penguin watches three garden lanterns lean on curved branches.",
           "image": "assets/heritage/sannin/sannin-t05.webp",
           "assetId": "sannin-t05",
           "claimIds": [
@@ -310,13 +352,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "retsba"
-          ]
+          ],
+          "clue": {
+            "name": "Join the lanterns",
+            "x": 73,
+            "y": 40,
+            "note": "Allies share a danger as well as a purpose. Look at the safety of both kings before you move."
+          }
         },
         {
           "id": "sannin-t05-p02",
-          "title": "Pull up your own stool",
-          "text": "Two lamps lean together in the garden breeze. The third stays lit. That is our image for an alliance. Three people still sit at the table, and the rules decide the effects of any agreement. No player disappears just because two others agree.",
-          "alt": "Green sits beside a steady lantern while two smaller lamps swing overhead.",
+          "title": "Two lights go out",
+          "text": "The third player put the second king in check. There was no escape. Out went one lamp and out went its neighbour. In our game, when either ally is checkmated, both allies lose. That is a very strong bit of string.",
+          "alt": "A penguin sits beside a steady lantern while two smaller lamps swing overhead.",
           "image": "assets/heritage/sannin/sannin-t05b.webp",
           "assetId": "sannin-t05b",
           "claimIds": [
@@ -330,19 +378,19 @@
             "abster"
           ],
           "question": {
-            "question": "How many people play at this table?",
+            "question": "Your king is safe. Your ally faces checkmate. Whose game is at risk?",
             "answers": [
-              "Two players and a spectator.",
-              "Three."
+              "Both of yours",
+              "Only your ally’s"
             ],
-            "correctIndex": 1,
-            "success": "The third seat belongs to a player with an army and decisions.",
-            "retry": "Look again. The selected edition includes alliances."
+            "correctIndex": 0,
+            "success": "The two partners can lose together.",
+            "retry": "Tug one end of the string. What happens to the other lamp?"
           }
         }
       ],
       "evidence": {
-        "summary": "The selected edition includes alliances.",
+        "summary": "The two partners can lose together.",
         "sources": [
           {
             "sourceId": "CTX",
@@ -357,23 +405,23 @@
             "locator": "Sannin Shogi"
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "sannin-t06",
-      "title": "Footprints after the snow",
-      "navTitle": "Footprints after the snow",
-      "date": "Tonight in Lantern Harbor",
-      "dateKind": "modern edition",
+      "title": "Tracks in the Snow",
+      "navTitle": "Lantern Harbor",
+      "date": "A fireside tale",
+      "dateKind": "Fiction",
       "dateContext": "Original Lantern Harbor fiction.",
-      "label": "Mascot fiction",
+      "label": "Fiction",
       "chapters": [
         {
           "id": "sannin-t06-p01",
-          "title": "Whose path is missing?",
-          "text": "A fresh fall of snow has erased the three paths to the garden. Blue starts at the gate and sets out in a straight line. Halfway there he hears two voices on either side. Everyone has been walking straight. Nobody has walked the same way.",
-          "alt": "Blue stands by three trails in snow beneath a pine.",
+          "title": "A thief with three feet",
+          "text": "At dawn the keeper found three trails leading to one spot in the snow. The carrot was gone from the snowman’s face. “A thief with three feet,” he murmured, and went indoors to think.",
+          "alt": "A penguin stands by three trails in snow beneath a pine.",
           "image": "assets/heritage/sannin/sannin-t06.webp",
           "assetId": "sannin-t06",
           "claimIds": [
@@ -385,13 +433,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "pengu"
-          ]
+          ],
+          "clue": {
+            "name": "Study the tracks",
+            "x": 52,
+            "y": 73,
+            "note": "Start at the middle and follow each trail back. Each begins at a different player’s gate."
+          }
         },
         {
           "id": "sannin-t06-p02",
-          "title": "Meet us in the middle",
-          "text": "By the time the snow lets up, three sets of tracks reach the same warm patch under the pines. Red looks back and laughs. From the gate he can see a shape that none of them could see alone. There is room beside the lantern to look for yourself.",
-          "alt": "Red looks out at converging footprints beneath a lit tree.",
+          "title": "A fourth set of tracks",
+          "text": "From the window he saw what he had missed. Three friends had come to play. A little rabbit had come for breakfast. When you study a board, count the paths to the centre. Then look once more for the visitor you forgot.",
+          "alt": "A penguin looks out at converging footprints beneath a lit tree.",
           "image": "assets/heritage/sannin/sannin-t06b.webp",
           "assetId": "sannin-t06b",
           "claimIds": [
@@ -405,30 +459,36 @@
             "retsba"
           ],
           "question": {
-            "question": "What do the tracks reveal from the gate?",
+            "question": "Which part of the board can all three players try to reach?",
             "answers": [
-              "Three paths meeting beneath a pine",
-              "One person walking in a circle"
+              "The central Garden",
+              "A private space outside the board"
             ],
             "correctIndex": 0,
-            "success": "All three friends walked straight from different starting points.",
-            "retry": "Look again. All three friends walked straight from different starting points."
+            "success": "All three can approach the centre. The position decides whether a king can win there.",
+            "retry": "The three trails meet at a single spot."
           }
         }
       ],
       "evidence": {
-        "summary": "Original Lantern Harbor fiction.",
+        "summary": "All three can approach the centre. The position decides whether a king can win there.",
         "sources": [
           {
             "sourceId": "FIC",
             "label": "Original Lantern Harbor fiction",
             "url": "",
-            "locator": "Footprints after the snow"
+            "locator": "Tracks in the Snow"
+          },
+          {
+            "sourceId": "PLAY",
+            "label": "FONSO practice rules",
+            "locator": "Sannin Shogi · How to Play",
+            "url": ""
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     }
   ],
-  "heroAlt": "Blue opens a garden gate onto three snowy paths around a golden pool."
+  "heroAlt": "A penguin opens a garden gate onto three snowy paths around a golden pool."
 }

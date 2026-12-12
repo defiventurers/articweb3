@@ -5,18 +5,18 @@
   "tales": [
     {
       "id": "shanshui-t01",
-      "title": "Walk into a painting",
-      "navTitle": "Walk into a painting",
-      "date": "Late Tang and Song cultural backdrop",
-      "dateKind": "approximate",
+      "title": "The Mountain That Stood Up",
+      "navTitle": "China",
+      "date": "A landscape tradition",
+      "dateKind": "Art and language",
       "dateContext": "Landscape art is cultural context for the illustrator. It does not establish the age or origin of this board game.",
-      "label": "Historical backdrop",
+      "label": "Art and language",
       "chapters": [
         {
           "id": "shanshui-t01-p01",
-          "title": "How far away is that ridge?",
-          "text": "On a paper landscape, a ridge a flipper's width away can feel like a day's walk. In China, landscape painting had become an independent genre by the late Tang. Later painters made mountains and retreats the subjects of pictures a viewer could linger over.",
-          "alt": "Green raises overlapping sheets painted with mountains against the evening light.",
+          "title": "A crease in the paper",
+          "text": "A small painter brought a picture to the window. “It wants a mountain,” he said. He pinched the paper between his flippers. Up stood a mountain. He drew a river across it. “There. Now we can play.”",
+          "alt": "A penguin raises overlapping sheets painted with mountains against the evening light.",
           "image": "assets/heritage/shanshui/shanshui-t01.webp",
           "assetId": "shanshui-t01",
           "claimIds": [
@@ -28,13 +28,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "abster"
-          ]
+          ],
+          "clue": {
+            "name": "Raise the mountain",
+            "x": 64,
+            "y": 27,
+            "note": "Shān means mountain. Shuǐ means water. Shanshui is a Chinese tradition of landscape painting. The game is modern."
+          }
         },
         {
           "id": "shanshui-t01-p02",
-          "title": "A painter's invitation",
-          "text": "Green holds a lamp behind two folded sheets of paper. A high peak appears, then a valley. The old art gives our studio a way to imagine mountains and water. The game in this book has its own much more recent reference.",
-          "alt": "Green watches a folded paper mountain cast an enormous pointed shadow.",
+          "title": "A journey across a picture",
+          "text": "Shanshui Xiangqi is Mountain and River Chess. Four armies start in four corners. A mountain runs down the board and a river runs across it. Your first little problem is deciding which way a soldier thinks is forward.",
+          "alt": "A penguin watches a folded paper mountain cast an enormous pointed shadow.",
           "image": "assets/heritage/shanshui/shanshui-t01b.webp",
           "assetId": "shanshui-t01b",
           "claimIds": [
@@ -48,44 +54,50 @@
             "abster"
           ],
           "question": {
-            "question": "What inspired the illustration of distant ridges?",
+            "question": "Which two features give the game its name?",
             "answers": [
-              "A dated record of the first match",
-              "Chinese landscape painting"
+              "A mountain and water",
+              "A palace and a bridge"
             ],
-            "correctIndex": 1,
-            "success": "The art tradition inspired the scenery. It cannot settle the date of the game.",
-            "retry": "Look again. The art tradition inspired the scenery. It cannot settle the date of the game."
+            "correctIndex": 0,
+            "success": "Look for the ridge and the river when you play. They help you read the board.",
+            "retry": "Remember the crease and the line the painter drew."
           }
         }
       ],
       "evidence": {
-        "summary": "Landscape art is cultural context for the illustrator. It does not establish the age or origin of this board game.",
+        "summary": "Look for the ridge and the river when you play. They help you read the board.",
         "sources": [
           {
             "sourceId": "LAND",
             "label": "Metropolitan Museum of Art, Landscape Painting in Chinese Art",
             "url": "https://www.metmuseum.org/essays/landscape-painting-in-chinese-art",
             "locator": "Opening paragraphs on late Tang and Song landscape"
+          },
+          {
+            "sourceId": "PLAY",
+            "label": "FONSO practice rules",
+            "locator": "Shanshui Xiangqi · How to Play",
+            "url": ""
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "shanshui-t02",
-      "title": "Two minutes at the worktable",
-      "navTitle": "Two minutes at the worktable",
-      "date": "August 2024 · edition notes",
-      "dateKind": "publication",
-      "dateContext": "2024 is the publication date reported for the introductory video. Creator identity and invention date remain open.",
-      "label": "Edition reference",
+      "title": "The Travelling Mountain",
+      "navTitle": "China",
+      "date": "A modern game",
+      "dateKind": "Edition notes",
+      "dateContext": "The video date comes from the edition notes. The date of invention and creator remain uncertain.",
+      "label": "Edition notes",
       "chapters": [
         {
           "id": "shanshui-t02-p01",
-          "title": "The diagram turns",
-          "text": "The project records a short basic-rules video from 棋行山水 as its source for Mountain & River Chess. The edition notes date that video to 28 August 2024. Blue watches a diagram change its orientation. The ridgeline seems to swing across the window. The rules on the paper stay put.",
-          "alt": "Blue turns a thin landscape sheet on a broad glowing worktable.",
+          "title": "A picture that moved",
+          "text": "The mountain ran from top to bottom. The painter turned his sheet and the mountain ran from side to side. “Extraordinary,” said the librarian. “I have never known a mountain to travel so far before breakfast.”",
+          "alt": "A penguin turns a thin landscape sheet on a broad glowing worktable.",
           "image": "assets/heritage/shanshui/shanshui-t02.webp",
           "assetId": "shanshui-t02",
           "claimIds": [
@@ -97,13 +109,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "pengu"
-          ]
+          ],
+          "clue": {
+            "name": "Turn the paper",
+            "x": 59,
+            "y": 63,
+            "note": "Turn a map a quarter turn. A route across your desk now points away from you. Its destination on the map stays put."
+          }
         },
         {
           "id": "shanshui-t02-p02",
-          "title": "A date we can point to",
-          "text": "A video can have a publication date even when the designer's identity and the game's first evening of play remain uncertain. Blue writes the date on a removable slip for the archive. Blue leaves room on the shelf for a fuller rulebook.",
-          "alt": "Blue puts a paper slip on a spacious wooden shelf.",
+          "title": "A film on a shelf",
+          "text": "Our guide to the game began with a short Chinese video. The notes give its date as August 2024. On screen the landscape turns. Watch the ridge instead of the edge of your phone and you will keep your bearings.",
+          "alt": "A penguin puts a paper slip on a spacious wooden shelf.",
           "image": "assets/heritage/shanshui/shanshui-t02b.webp",
           "assetId": "shanshui-t02b",
           "claimIds": [
@@ -117,19 +135,19 @@
             "pengu"
           ],
           "question": {
-            "question": "What does 28 August 2024 date in the project record?",
+            "question": "When a diagram turns, what should a mountain soldier keep in sight?",
             "answers": [
-              "The first-ever match",
-              "An introductory rules video"
+              "The ridge on the board",
+              "The top of your phone"
             ],
-            "correctIndex": 1,
-            "success": "The source video has a date. The identity of the designer remains open here.",
-            "retry": "Look again. The source video has a date. The identity of the designer remains open here."
+            "correctIndex": 0,
+            "success": "The piece belongs to the landscape. The page may turn underneath it.",
+            "retry": "The librarian knows the mountain has stayed in the picture."
           }
         }
       ],
       "evidence": {
-        "summary": "2024 is the publication date reported for the introductory video. Creator identity and invention date remain open.",
+        "summary": "The piece belongs to the landscape. The page may turn underneath it.",
         "sources": [
           {
             "sourceId": "SHAN",
@@ -139,28 +157,28 @@
           },
           {
             "sourceId": "VIDEO",
-            "label": "棋行山水, 山水象棋 basic-rules video",
+            "label": "棋行山水, 山水象棋 basic rules video",
             "url": "https://www.bilibili.com/video/BV1JqsKeuEGG/",
-            "locator": "2m35s basic-rules introduction, 28 August 2024, located via SHAN"
+            "locator": "2m35s basic rules introduction, 28 August 2024, located via SHAN"
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "shanshui-t03",
-      "title": "Two sorts of forward",
-      "navTitle": "Two sorts of forward",
-      "date": "Two-player source format",
-      "dateKind": "modern edition",
+      "title": "The Two Little Travellers",
+      "navTitle": "Lantern Harbor",
+      "date": "Our edition",
+      "dateKind": "How to play",
       "dateContext": "The edition record attributes the two infantry directions to the original video.",
-      "label": "Regional variant",
+      "label": "How to play",
       "chapters": [
         {
           "id": "shanshui-t03-p01",
-          "title": "Listen for the terrain",
-          "text": "On this board mountain infantry and river infantry have different forward directions. Red cuts one paper ridge and lays a blue ribbon across it. If you point a flipper toward the ridge, you can feel how different that is from pointing toward the water.",
-          "alt": "Red points across a folded paper mountain cut by a straight blue strip.",
+          "title": "An argument about forward",
+          "text": "“Straight ahead,” said the mountain soldier, setting off along a row. “Straight ahead,” agreed the river soldier, setting off along a column. They had walked one step apiece when each accused the other of getting lost.",
+          "alt": "A penguin points across a folded paper mountain cut by a straight blue strip.",
           "image": "assets/heritage/shanshui/shanshui-t03.webp",
           "assetId": "shanshui-t03",
           "claimIds": [
@@ -172,13 +190,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "retsba"
-          ]
+          ],
+          "clue": {
+            "name": "Follow the ridge",
+            "x": 68,
+            "y": 48,
+            "note": "In the opening view, the mountain runs down the board. To approach it from a corner you travel across a row."
+          }
         },
         {
           "id": "shanshui-t03-p02",
-          "title": "The name travels with the piece",
-          "text": "A player who only says “forward” has left out a useful detail. Which infantry do they mean, and which army is it in? Say the piece's name first. Green sets two paper figures beside the painted ridge. “I’ll start by remembering which one belongs to the water.”",
-          "alt": "Green stands by two textured paper figures at a ridge and water’s edge.",
+          "title": "Two perfectly good answers",
+          "text": "Both were right. Before crossing, a mountain soldier moves towards the ridge along its row. A river soldier moves towards the water along its column. Put one finger on each traveller. Your fingers should be heading in different directions.",
+          "alt": "A penguin stands by two textured paper figures at a ridge and water’s edge.",
           "image": "assets/heritage/shanshui/shanshui-t03b.webp",
           "assetId": "shanshui-t03b",
           "claimIds": [
@@ -192,19 +216,19 @@
             "abster"
           ],
           "question": {
-            "question": "Which two infantry names are associated with different forward directions?",
+            "question": "A river soldier is still on its home side. Which way is forward?",
             "answers": [
-              "Mountain and river",
-              "Flag and Fire"
+              "Along its column towards the water",
+              "Along its row towards the ridge"
             ],
             "correctIndex": 0,
-            "success": "The two terrain names belong to this edition. Exact destinations depend on the board position.",
-            "retry": "Look again. The two terrain names belong to this edition. Exact destinations depend on the board position."
+            "success": "The destination gives the soldier its direction. Try guiding the mountain soldier next.",
+            "retry": "The river runs across the board. Approach it from above or below."
           }
         }
       ],
       "evidence": {
-        "summary": "The edition record attributes the two infantry directions to the original video.",
+        "summary": "The destination gives the soldier its direction. Try guiding the mountain soldier next.",
         "sources": [
           {
             "sourceId": "SHAN",
@@ -214,28 +238,28 @@
           },
           {
             "sourceId": "VIDEO",
-            "label": "棋行山水, 山水象棋 basic-rules video",
+            "label": "棋行山水, 山水象棋 basic rules video",
             "url": "https://www.bilibili.com/video/BV1JqsKeuEGG/",
-            "locator": "2m35s basic-rules introduction, 28 August 2024, located via SHAN"
+            "locator": "2m35s basic rules introduction, 28 August 2024, located via SHAN"
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "shanshui-t04",
-      "title": "Four armies, two players",
-      "navTitle": "Four armies, two players",
-      "date": "Two-player source format",
-      "dateKind": "modern edition",
+      "title": "Two Cups for Four Corners",
+      "navTitle": "Lantern Harbor",
+      "date": "Game for two",
+      "dateKind": "How to play",
       "dateContext": "Four armies share two human controllers.",
-      "label": "Regional variant",
+      "label": "How to play",
       "chapters": [
         {
           "id": "shanshui-t04-p01",
-          "title": "Two chairs are enough",
-          "text": "The original format documented for this edition puts four armies under two people. One controls Red and Purple, the other Blue and Green. Blue sets out two tea cups. Green brings back four. The first pair is for the humans. The armies can do without tea.",
-          "alt": "Blue pours tea into one of two visible white cups.",
+          "title": "An inconvenient tea party",
+          "text": "“Four armies,” said the host. “Two cups,” said the guest. “Quite right,” said the host, and poured the tea. In the game for two people, each player commands a pair of armies in opposite corners.",
+          "alt": "A penguin pours tea into one of two visible white cups.",
           "image": "assets/heritage/shanshui/shanshui-t04-alt.webp",
           "assetId": "shanshui-t04-alt",
           "claimIds": [
@@ -247,13 +271,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "pengu"
-          ]
+          ],
+          "clue": {
+            "name": "Pour the tea",
+            "x": 60,
+            "y": 70,
+            "note": "Take the upper right corner and the lower left is yours as well. Your friend has the other diagonal pair."
+          }
         },
         {
           "id": "shanshui-t04-p02",
-          "title": "Wait your colour's turn",
-          "text": "The recorded order is Red, Blue, Purple, Green. A player who controls two armies still waits for the scheduled army. Imagine hearing the same voice speak twice in a round, from two different seats on a little stage. The voice stays the same. The role changes.",
-          "alt": "Red strings red, blue, purple and green ribbons along a bar.",
+          "title": "A journey round the rim",
+          "text": "You move from the upper right. Your friend answers from the upper left. Now your turn comes round again. Your first army will have to wait. It is your other army’s turn, all the way across the board.",
+          "alt": "A penguin strings red, blue, purple and green ribbons along a bar.",
           "image": "assets/heritage/shanshui/shanshui-t04b.webp",
           "assetId": "shanshui-t04b",
           "claimIds": [
@@ -267,19 +297,19 @@
             "retsba"
           ],
           "question": {
-            "question": "In the two-player source format, who controls Purple?",
+            "question": "Which corner belongs to the same player as the upper right?",
             "answers": [
-              "The person who also controls Red.",
-              "A third independent player."
+              "The upper left",
+              "The lower left"
             ],
-            "correctIndex": 0,
-            "success": "Red and Purple share a controller. Blue and Green share the other.",
-            "retry": "Look again. Four armies share two human controllers."
+            "correctIndex": 1,
+            "success": "Follow a diagonal through the middle to find your partner corner.",
+            "retry": "Your second army sits as far across the board as it can."
           }
         }
       ],
       "evidence": {
-        "summary": "Four armies share two human controllers.",
+        "summary": "Follow a diagonal through the middle to find your partner corner.",
         "sources": [
           {
             "sourceId": "SHAN",
@@ -288,23 +318,23 @@
             "locator": "Rules and original format"
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "shanshui-t05",
-      "title": "Two extra stools",
-      "navTitle": "Two extra stools",
-      "date": "FONSO four-player edition",
-      "dateKind": "modern edition",
+      "title": "Two More for Tea",
+      "navTitle": "Lantern Harbor",
+      "date": "Four player edition",
+      "dateKind": "Our adaptation",
       "dateContext": "Four people, one per army, is FONSO’s adaptation.",
-      "label": "Modern adaptation",
+      "label": "Our adaptation",
       "chapters": [
         {
           "id": "shanshui-t05-p01",
-          "title": "Hand a friend the second colour",
-          "text": "Now bring in the other two stools. FONSO's four-player adaptation gives each army to one person, with fixed diagonal allies. The four colours were already here. What changes is how many people get to answer when one colour's turn comes around.",
-          "alt": "Green opens a pair of folding stools beside a set table.",
+          "title": "A knock and another knock",
+          "text": "Two more friends arrived. The host opened the cupboard for the folding stools. “Shall we put the board away?” asked the guest. “Certainly not,” said the host. “We shall put the kettle on.”",
+          "alt": "A penguin opens a pair of folding stools beside a set table.",
           "image": "assets/heritage/shanshui/shanshui-t05.webp",
           "assetId": "shanshui-t05",
           "claimIds": [
@@ -316,13 +346,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "abster"
-          ]
+          ],
+          "clue": {
+            "name": "Fetch two stools",
+            "x": 33,
+            "y": 56,
+            "note": "Our four player version gives each person one army. Friends across the diagonal are partners."
+          }
         },
         {
           "id": "shanshui-t05-p02",
-          "title": "Who is across from me?",
-          "text": "Each pair still plays as a team. Before anyone reaches for a piece, ask your group to do one small thing. Name the ally across the board. Then name the person who would have controlled that same army in the two-player format.",
-          "alt": "Blue unrolls a paper sheet at a desk beside stools joined by a cord.",
+          "title": "The same four corners",
+          "text": "The board stayed just as it was. Only the hands changed. Now a friend across the table would play the army the host had meant to move himself. It is a curious thing to wait for your own plan to occur to somebody else.",
+          "alt": "A penguin unrolls a paper sheet at a desk beside stools joined by a cord.",
           "image": "assets/heritage/shanshui/shanshui-t05b.webp",
           "assetId": "shanshui-t05b",
           "claimIds": [
@@ -336,19 +372,19 @@
             "pengu"
           ],
           "question": {
-            "question": "Which format is a FONSO adaptation?",
+            "question": "What changes when four people sit down in this edition?",
             "answers": [
-              "Two people, each controlling two armies.",
-              "Four people, one per army, in fixed pairs."
+              "The river disappears",
+              "Each person commands one army"
             ],
             "correctIndex": 1,
-            "success": "The project distinguishes the four-seat 2v2 adaptation from the two-seat source format.",
-            "retry": "Look again. Four people, one per army, is FONSO’s adaptation."
+            "success": "The landscape and the partnerships stay put. You share the decisions with a friend.",
+            "retry": "Count four corners and four players."
           }
         }
       ],
       "evidence": {
-        "summary": "Four people, one per army, is FONSO’s adaptation.",
+        "summary": "The landscape and the partnerships stay put. You share the decisions with a friend.",
         "sources": [
           {
             "sourceId": "SHAN",
@@ -363,23 +399,23 @@
             "locator": "Shanshui Xiangqi"
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "shanshui-t06",
-      "title": "The river rolls up",
-      "navTitle": "The river rolls up",
-      "date": "Tonight in Lantern Harbor",
-      "dateKind": "modern edition",
+      "title": "The River in a Drawer",
+      "navTitle": "Lantern Harbor",
+      "date": "A fireside tale",
+      "dateKind": "Fiction",
       "dateContext": "Original Lantern Harbor fiction.",
-      "label": "Mascot fiction",
+      "label": "Fiction",
       "chapters": [
         {
           "id": "shanshui-t06-p01",
-          "title": "The mountain fits in a drawer",
-          "text": "When the studio closes, Green parts the sheets one at a time. The mountain flattens. The river rolls into a ribbon small enough to fit beside the brushes. All afternoon they looked too large to cross. Now both fit in a shallow drawer.",
-          "alt": "Green rolls a blue ribbon beside folded mountains in a drawer.",
+          "title": "A dreadful accident",
+          "text": "The painter put the mountains in a drawer and rolled the river up like a ribbon. “You have emptied our country,” cried the littlest soldier. “How shall I ever find my way home?”",
+          "alt": "A penguin rolls a blue ribbon beside folded mountains in a drawer.",
           "image": "assets/heritage/shanshui/shanshui-t06.webp",
           "assetId": "shanshui-t06",
           "claimIds": [
@@ -391,13 +427,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "abster"
-          ]
+          ],
+          "clue": {
+            "name": "Unroll the river",
+            "x": 51,
+            "y": 65,
+            "note": "The river and ridge divide a board of thirteen lines each way. The four corner palaces are home to four generals."
+          }
         },
         {
           "id": "shanshui-t06-p02",
-          "title": "A view to take home",
-          "text": "Blue has kept one narrow strip of blue paper. He folds it into a loop and gives it to the next visitor. Held up to the eye, it frames a faraway mountain through the real window. “Your turn,” he says. “Choose where to look.”",
-          "alt": "Green looks through a blue paper loop framing a distant peak.",
+          "title": "The country in a circle",
+          "text": "The painter held the loop to his eye. Through it he saw a real river, real mountains and lanterns in four windows. “There is your map,” he said. In our game a team wins by defeating both opposing generals. Remember the second window.",
+          "alt": "A penguin looks through a blue paper loop framing a distant peak.",
           "image": "assets/heritage/shanshui/shanshui-t06b.webp",
           "assetId": "shanshui-t06b",
           "claimIds": [
@@ -411,30 +453,36 @@
             "abster"
           ],
           "question": {
-            "question": "How does the visitor frame a real mountain?",
+            "question": "You have defeated one opposing general. Is your team finished?",
             "answers": [
-              "Unroll a game board.",
-              "Look through a loop of paper."
+              "Yes, pack the river away",
+              "No, one opposing general remains"
             ],
             "correctIndex": 1,
-            "success": "A strip from the painted river becomes a tiny viewfinder.",
-            "retry": "Look again. A strip from the painted river becomes a tiny viewfinder."
+            "success": "Both opposing generals must fall. Leave the river out a little longer.",
+            "retry": "Each team began with two armies."
           }
         }
       ],
       "evidence": {
-        "summary": "Original Lantern Harbor fiction.",
+        "summary": "Both opposing generals must fall. Leave the river out a little longer.",
         "sources": [
           {
             "sourceId": "FIC",
             "label": "Original Lantern Harbor fiction",
             "url": "",
-            "locator": "The river rolls up"
+            "locator": "The River in a Drawer"
+          },
+          {
+            "sourceId": "PLAY",
+            "label": "FONSO practice rules",
+            "locator": "Shanshui Xiangqi · How to Play",
+            "url": ""
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     }
   ],
-  "heroAlt": "Green lifts translucent paper above a layered mountain and river model."
+  "heroAlt": "A penguin lifts translucent paper above a layered mountain and river model."
 }

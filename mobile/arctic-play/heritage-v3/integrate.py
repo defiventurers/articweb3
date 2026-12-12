@@ -13,6 +13,7 @@ def change(s,old,new):
     return s.replace(old,new,1)
 def story_data(files):
     books={}
+    answers=json.loads((ROOT/'riddle-answers.json').read_text())
     moves=json.loads((ROOT/'exercises.json').read_text())
     check(len(moves)==14 and len({m['tale'] for m in moves})==14,'Move checks')
     for game in IDS:
@@ -33,8 +34,12 @@ def story_data(files):
             for s in t['evidence']['sources']:
                 u=urlsplit(s['url'])
                 check(not s['url'] or (u.scheme=='https' and u.hostname and not u.username),'Only HTTPS references')
+            clue=t['chapters'][0]['clue']
+            check(clue['name'] and clue['note'] and all(0 < clue[k] < 100 for k in ('x','y')),'Missing picture clue')
             page=t['chapters'][-1]
             check(page['question']['correctIndex'] in (0,1),'Missing reading interaction')
+            q=page['question']
+            check(len(set(q['answers']))==2 and q['answers'][q['correctIndex']]==answers[game][i-1],'Wrong answer for '+t['id'])
             exercise=next((m for m in moves if m['tale']==t['id']),None)
             if exercise:
                 page['exercise']=exercise; count+=1
@@ -102,6 +107,7 @@ def adapt(files):
     sub(" : isXiangqi ? `${xiangqiLesson", " : hall ? discovery(c) : isXiangqi ? `${xiangqiLesson")
     sub("if (tab) return changeTab(tab);", "if (button.dataset.discovery) return answerDiscovery(button);\n  if (tab) return changeTab(tab);")
     sub("if (c.interaction === 'grain') {", """if (hall) {
+      layOutScene(c,s);
       const strip = dialog.querySelector('.timeline-index');
       const active = strip.querySelector('[aria-current]');
       strip.scrollLeft = active.offsetLeft - (strip.clientWidth - active.offsetWidth) / 2;
@@ -111,18 +117,18 @@ def adapt(files):
     sub(old,'${heritageBooks[g.id] ? `<button class="secondary-button favorite-button" data-story="${heritageBooks[g.id].tales[0].id}">${icon("book")}Read Tales of ${g.title}</button>` : '+old[2:])
     sub('function bookFor(taleId) {',story_data(files)+'function bookFor(taleId) {')
     sub("function openDialog(html, storyMode = false) {",drills(files)+"function openDialog(html, storyMode = false) {")
-    sub("if (button.dataset.discovery)", "if (button.dataset.drill) return practiceAction(button.dataset.drill, Number(button.dataset.index));\n  if (button.dataset.discovery)")
+    sub("if (button.dataset.discovery)", "if (button.dataset.little) return playLittleScene(button);\n  if (button.dataset.drill) return practiceAction(button.dataset.drill, Number(button.dataset.index));\n  if (button.dataset.discovery)")
     sub("!dialog.classList.contains('story-dialog') ||","dialog.querySelector('.practice-board') || !dialog.classList.contains('story-dialog') ||")
-    sub("if (!dialog.open) return false;", "if (!dialog.open) return false;\n    if (leavePractice()) return true;")
+    sub("if (!dialog.open) return false;", "if (!dialog.open) return false;\n    if (leavePractice() || closeReadingLayer()) return true;")
     files[GAMES+'games.js']=js.encode()
     files[GAMES+'games.css']+=b'\n'+(ROOT/'reader.css').read_bytes()+b'\n'+(ROOT/'drills.css').read_bytes()
-    files['assets/app.js']=change(files['assets/app.js'],b'versionName:`5.12.1`,versionCode:121',b'versionName:`5.12.4`,versionCode:124')
+    files['assets/app.js']=change(files['assets/app.js'],b'versionName:`5.12.1`,versionCode:121',b'versionName:`5.12.5`,versionCode:125')
     files['assets/app.js']=passport_hold(files['assets/app.js'])
-    files['assets/game-assets-sw.js']=change(files['assets/game-assets-sw.js'],b'5.12.1-fonso',b'5.12.4-fonso')
+    files['assets/game-assets-sw.js']=change(files['assets/game-assets-sw.js'],b'5.12.1-fonso',b'5.12.5-fonso')
     for path in ('assets/app-version.json','assets/game-assets.json'):
         doc=json.loads(files[path]);check(doc['version']=='5.12.1','Unexpected embedded version')
-        doc['version']='5.12.4'
+        doc['version']='5.12.5'
         if 'assets' in doc:
             for r in doc['assets']:r['bytes']=len(files['assets/'+r['url']])
-        else:doc['versionCode']=124
+        else:doc['versionCode']=125
         files[path]=compact(doc)

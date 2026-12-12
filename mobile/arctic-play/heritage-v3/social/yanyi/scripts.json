@@ -1,302 +1,308 @@
 [
   {
     "tale": "yanyi-t01",
-    "opening": "Why is the brightest seat empty?",
+    "opening": "One light too many",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "yanyi-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "Why is the brightest seat empty?",
-        "overlay": "Why is the brightest seat empty?"
+        "frame": "Open with the book cover.",
+        "voice": "The Emperor Nobody Played",
+        "overlay": "One light too many"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 20",
         "art": "yanyi-t01",
-        "frame": "A red usher in a pillbox cap stands beside three counters under a stage lamp.",
-        "voice": "Three guests arrive in a court inspired by the Three Kingdoms. A golden lamp is already glowing.",
-        "overlay": "The usher counts to three"
+        "frame": "A penguin in a pillbox cap stands beside three counters under a stage lamp.",
+        "voice": "Count the tokens on the little table. One for Wei, one for Shu, one for Wu. Three players have come to play Sanguo Yan Yi Qi. Then who, if you please, has lit the great imperial lantern?",
+        "overlay": "Lift the lantern"
       },
       {
-        "seconds": "10–15",
+        "seconds": "20 to 36",
         "art": "yanyi-t01b",
-        "frame": "Blue holds an unmarked folder below a theatrical spotlight.",
-        "voice": "Blue says “Did we forget somebody?”",
-        "overlay": "Did we forget somebody?"
+        "frame": "A penguin holds an unmarked folder below a theatrical spotlight.",
+        "voice": "The usher looked behind the curtain. No fourth player. The names of these kingdoms come from a famous chapter of Chinese history. The trick of giving three players a fourth force belongs to a much newer game.",
+        "overlay": "The quiet court"
       },
       {
-        "seconds": "15–22",
+        "seconds": "36 to 43",
         "art": "yanyi-t01b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "The old setting inspired a modern design. The lamp in our hall stands for a separate force.",
-        "overlay": "An old setting for a design"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "Who moves the Han pieces at the beginning?",
+        "overlay": "Who moves the Han pieces at the beginning?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "43 to 50",
         "art": "yanyi-hero",
         "frame": "Return to the hall.",
-        "voice": "How many invitations would you send?",
-        "overlay": "How many invitations would you send?"
+        "voice": "Nobody yet. The Han court waits. An event on the board will change that.",
+        "overlay": "Nobody yet"
       }
     ],
     "sound": "The curtain ring slides. A wick catches and the stage goes quiet.",
     "carousel": [
-      "Why is the brightest seat empty?",
-      "Three guests arrive in a court inspired by the Three Kingdoms. A golden lamp is already glowing.",
-      "The old setting inspired a modern design. The lamp in our hall stands for a separate force.",
-      "How many invitations would you send?"
+      "The Emperor Nobody Played",
+      "Count the tokens on the little table. One for Wei, one for Shu, one for Wu. Three players have come to play Sanguo Yan Yi Qi. Then who, if you please, has lit the great imperial lantern?",
+      "The usher looked behind the curtain. No fourth player. The names of these kingdoms come from a famous chapter of Chinese history. The trick of giving three players a fourth force belongs to a much newer game.",
+      "Who moves the Han pieces at the beginning?",
+      "The Han court waits. An event on the board will change that."
     ],
-    "caption": "Sanguo Yan Yi Qi · Three Kingdoms story setting · Historical backdrop. Three guests arrive in a court inspired by the Three Kingdoms. A golden lamp is already glowing. The old setting inspired a modern design. The lamp in our hall stands for a separate force. How many invitations would you send?",
-    "duration": 26
+    "caption": "Sanguo Yan Yi Qi · The Emperor Nobody Played\n\nCount the tokens on the little table. One for Wei, one for Shu, one for Wu. Three players have come to play Sanguo Yan Yi Qi. Then who, if you please, has lit the great imperial lantern?\n\nThe usher looked behind the curtain. No fourth player. The names of these kingdoms come from a famous chapter of Chinese history. The trick of giving three players a fourth force belongs to a much newer game.\n\nWho moves the Han pieces at the beginning?\n\nStory setting · Three Kingdoms setting. Lantern Harbor scenes are fiction.",
+    "duration": 50
   },
   {
     "tale": "yanyi-t02",
-    "opening": "Fifty-three pieces. Why the odd number?",
+    "opening": "The clerk counts twice",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "yanyi-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "Fifty-three pieces. Why the odd number?",
-        "overlay": "Fifty-three pieces. Why the odd number?"
+        "frame": "Open with the book cover.",
+        "voice": "Five Left Over",
+        "overlay": "The clerk counts twice"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 20",
         "art": "yanyi-t02",
-        "frame": "Blue measures a square at an archive desk with a small dish beside it.",
-        "voice": "A design filed in China in 2005 describes three sets of sixteen. Count them out.",
-        "overlay": "Put a day in the margin"
+        "frame": "A penguin measures a square at an archive desk with a small dish beside it.",
+        "voice": "On a summer day in 2005 a design for this game was filed in China. Its board was square. It had 53 pieces. The clerk in our story made three piles of sixteen and reached for his coat.",
+        "overlay": "Count the counters"
       },
       {
-        "seconds": "10–15",
+        "seconds": "20 to 38",
         "art": "yanyi-t02b",
-        "frame": "Green sets a pale counter near a saucer and bags of pieces.",
-        "voice": "Green says “Forty-eight. I have some left.”",
-        "overlay": "Forty-eight. I have some left."
+        "frame": "A penguin sets a pale counter near a saucer and bags of pieces.",
+        "voice": "Rattle, rattle, rattle. Five pieces were rolling about in the saucer. Had the maker packed too many? The clerk turned the page, read the name Han and took off his coat again. The entire balance of the game lay in that saucer.",
+        "overlay": "A rattle in the saucer"
       },
       {
-        "seconds": "15–22",
+        "seconds": "38 to 47",
         "art": "yanyi-t02b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "Five pieces remain. Keep them together in a little dish for the Han force.",
-        "overlay": "Count the sets"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "If the clerk packed only the three armies, how many pieces would he leave behind?",
+        "overlay": "If the clerk packed only the three armies, how many pieces would he leave behind?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "47 to 52",
         "art": "yanyi-hero",
         "frame": "Return to the hall.",
-        "voice": "Would you have spotted the extra five?",
-        "overlay": "Would you have spotted the extra five?"
+        "voice": "Five. All five belong to the waiting Han force.",
+        "overlay": "Five"
       }
     ],
     "sound": "The curtain ring slides. A wick catches and the stage goes quiet.",
     "carousel": [
-      "Fifty-three pieces. Why the odd number?",
-      "A design filed in China in 2005 describes three sets of sixteen. Count them out.",
-      "Five pieces remain. Keep them together in a little dish for the Han force.",
-      "Would you have spotted the extra five?"
+      "Five Left Over",
+      "On a summer day in 2005 a design for this game was filed in China. Its board was square. It had 53 pieces. The clerk in our story made three piles of sixteen and reached for his coat.",
+      "Rattle, rattle, rattle. Five pieces were rolling about in the saucer. Had the maker packed too many? The clerk turned the page, read the name Han and took off his coat again. The entire balance of the game lay in that saucer.",
+      "If the clerk packed only the three armies, how many pieces would he leave behind?",
+      "All five belong to the waiting Han force."
     ],
-    "caption": "Sanguo Yan Yi Qi · 22 August 2005 · Written record. A design filed in China in 2005 describes three sets of sixteen. Count them out. Five pieces remain. Keep them together in a little dish for the Han force. Would you have spotted the extra five?",
-    "duration": 26
+    "caption": "Sanguo Yan Yi Qi · Five Left Over\n\nOn a summer day in 2005 a design for this game was filed in China. Its board was square. It had 53 pieces. The clerk in our story made three piles of sixteen and reached for his coat.\n\nRattle, rattle, rattle. Five pieces were rolling about in the saucer. Had the maker packed too many? The clerk turned the page, read the name Han and took off his coat again. The entire balance of the game lay in that saucer.\n\nIf the clerk packed only the three armies, how many pieces would he leave behind?\n\nA design record · 22 August 2005. Lantern Harbor scenes are fiction.",
+    "duration": 52
   },
   {
     "tale": "yanyi-t03",
-    "opening": "Two agree. Who gains help?",
+    "opening": "Three chariots and a crown",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "yanyi-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "Two agree. Who gains help?",
-        "overlay": "Two agree. Who gains help?"
+        "frame": "Open with the book cover.",
+        "voice": "The Emperor’s Box",
+        "overlay": "Three chariots and a crown"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 19",
         "art": "yanyi-t03",
-        "frame": "Green shows a lined box holding five light game counters.",
-        "voice": "The design published in 2007 begins with five Han pieces at rest. Two sides form an alliance.",
-        "overlay": "Read the small group last"
+        "frame": "A penguin shows a lined box holding five light game counters.",
+        "voice": "In 2007 the design appeared in print. Open the little box in our story and count the Han pieces. Three chariots, a cannon and a commander. Enough to make a lonely player rather good company.",
+        "overlay": "Open the little box"
       },
       {
-        "seconds": "10–15",
+        "seconds": "19 to 37",
         "art": "yanyi-t03b",
-        "frame": "Red brings a small lantern close to a saucer of counters.",
-        "voice": "Red says “Look at the guest left out.”",
-        "overlay": "Look at the guest left out."
+        "frame": "A penguin brings a small lantern close to a saucer of counters.",
+        "voice": "Two of the three rivals may join forces in the published game. A nasty surprise for the third? Here is the clever part. The third player gains the waiting Han force. Before you choose a friend, consider what you are giving away.",
+        "overlay": "An invitation declined"
       },
       {
-        "seconds": "15–22",
+        "seconds": "37 to 46",
         "art": "yanyi-t03b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "In that description the third side gains access to Han. Suddenly everybody is watching the middle.",
-        "overlay": "The third guest hears the news"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "In the published design, who gains the Han force when two players unite?",
+        "overlay": "In the published design, who gains the Han force when two players unite?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "46 to 54",
         "art": "yanyi-hero",
         "frame": "Return to the hall.",
-        "voice": "Would that change your choice of ally?",
-        "overlay": "Would that change your choice of ally?"
+        "voice": "The player left alone. The extra force gives the lone player a reply to an alliance.",
+        "overlay": "The player left alone"
       }
     ],
     "sound": "The curtain ring slides. A wick catches and the stage goes quiet.",
     "carousel": [
-      "Two agree. Who gains help?",
-      "The design published in 2007 begins with five Han pieces at rest. Two sides form an alliance.",
-      "In that description the third side gains access to Han. Suddenly everybody is watching the middle.",
-      "Would that change your choice of ally?"
+      "The Emperor’s Box",
+      "In 2007 the design appeared in print. Open the little box in our story and count the Han pieces. Three chariots, a cannon and a commander. Enough to make a lonely player rather good company.",
+      "Two of the three rivals may join forces in the published game. A nasty surprise for the third? Here is the clever part. The third player gains the waiting Han force. Before you choose a friend, consider what you are giving away.",
+      "In the published design, who gains the Han force when two players unite?",
+      "The extra force gives the lone player a reply to an alliance."
     ],
-    "caption": "Sanguo Yan Yi Qi · 21 February 2007 publication · Written record. The design published in 2007 begins with five Han pieces at rest. Two sides form an alliance. In that description the third side gains access to Han. Suddenly everybody is watching the middle. Would that change your choice of ally?",
-    "duration": 26
+    "caption": "Sanguo Yan Yi Qi · The Emperor’s Box\n\nIn 2007 the design appeared in print. Open the little box in our story and count the Han pieces. Three chariots, a cannon and a commander. Enough to make a lonely player rather good company.\n\nTwo of the three rivals may join forces in the published game. A nasty surprise for the third? Here is the clever part. The third player gains the waiting Han force. Before you choose a friend, consider what you are giving away.\n\nIn the published design, who gains the Han force when two players unite?\n\nA published design · 21 February 2007. Lantern Harbor scenes are fiction.",
+    "duration": 54
   },
   {
     "tale": "yanyi-t04",
-    "opening": "Four forces. How many chairs?",
+    "opening": "A hoof on the step",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "yanyi-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "Four forces. How many chairs?",
-        "overlay": "Four forces. How many chairs?"
+        "frame": "Open with the book cover.",
+        "voice": "One Horse at Court",
+        "overlay": "A hoof on the step"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 21",
         "art": "yanyi-t04-final",
-        "frame": "The blue narrator points to a single golden lamp against the snowy harbor.",
-        "voice": "Wei, Shu and Wu each have a player in our edition. The yellow Han force also has pieces.",
-        "overlay": "Count the players aloud"
+        "frame": "The penguin points to a single golden lamp against the snowy harbor.",
+        "voice": "There was a rule at the Yellow Lantern Court. No horses on the steps. The horse in our practice game had evidently never heard it. One leap and it took the Han Emperor. Every lantern in the court came alight.",
+        "overlay": "Light the court"
       },
       {
-        "seconds": "10–15",
+        "seconds": "21 to 38",
         "art": "yanyi-t04b",
-        "frame": "Red stands near coloured cushions in front of an illuminated dais.",
-        "voice": "Red says “I’ll put the fourth chair away.”",
-        "overlay": "I’ll put the fourth chair away."
+        "frame": "A penguin stands near coloured cushions in front of an illuminated dais.",
+        "voice": "You command the four Han pieces that remain. Across the board your two rivals have become allies. One move of one horse has changed every player’s job. Try it, and watch for the new rims around the Han pieces.",
+        "overlay": "Two friends in a hurry"
       },
       {
-        "seconds": "15–22",
+        "seconds": "38 to 46",
         "art": "yanyi-t04b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "Three people sit down. The central force can matter without a guest of its own.",
-        "overlay": "Name before colour"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "After your horse takes the Emperor here, whom do your rivals join?",
+        "overlay": "After your horse takes the Emperor here, whom do your rivals join?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "46 to 53",
         "art": "yanyi-hero",
         "frame": "Return to the hall.",
-        "voice": "Who did you think would sit there?",
-        "overlay": "Who did you think would sit there?"
+        "voice": "Each other. Your two rivals become partners. The surviving Han pieces answer to you.",
+        "overlay": "Each other"
       }
     ],
     "sound": "The curtain ring slides. A wick catches and the stage goes quiet.",
     "carousel": [
-      "Four forces. How many chairs?",
-      "Wei, Shu and Wu each have a player in our edition. The yellow Han force also has pieces.",
-      "Three people sit down. The central force can matter without a guest of its own.",
-      "Who did you think would sit there?"
+      "One Horse at Court",
+      "There was a rule at the Yellow Lantern Court. No horses on the steps. The horse in our practice game had evidently never heard it. One leap and it took the Han Emperor. Every lantern in the court came alight.",
+      "You command the four Han pieces that remain. Across the board your two rivals have become allies. One move of one horse has changed every player’s job. Try it, and watch for the new rims around the Han pieces.",
+      "After your horse takes the Emperor here, whom do your rivals join?",
+      "Your two rivals become partners. The surviving Han pieces answer to you."
     ],
-    "caption": "Sanguo Yan Yi Qi · FONSO edition · Modern adaptation. Wei, Shu and Wu each have a player in our edition. The yellow Han force also has pieces. Three people sit down. The central force can matter without a guest of its own. Who did you think would sit there?",
-    "duration": 26
+    "caption": "Sanguo Yan Yi Qi · One Horse at Court\n\nThere was a rule at the Yellow Lantern Court. No horses on the steps. The horse in our practice game had evidently never heard it. One leap and it took the Han Emperor. Every lantern in the court came alight.\n\nYou command the four Han pieces that remain. Across the board your two rivals have become allies. One move of one horse has changed every player’s job. Try it, and watch for the new rims around the Han pieces.\n\nAfter your horse takes the Emperor here, whom do your rivals join?\n\nHow to play · Our edition. Lantern Harbor scenes are fiction.",
+    "duration": 53
   },
   {
     "tale": "yanyi-t05",
-    "opening": "Can a colour tell two stories?",
+    "opening": "The order at the cushions",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "yanyi-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "Can a colour tell two stories?",
-        "overlay": "Can a colour tell two stories?"
+        "frame": "Open with the book cover.",
+        "voice": "A Chariot Keeps Its Name",
+        "overlay": "The order at the cushions"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 20",
         "art": "yanyi-t05",
-        "frame": "Red looks toward two cushions beside a stage curtain.",
-        "voice": "Pause when control changes. Look at the piece first. Then ask who has permission to move it.",
-        "overlay": "Hear the room change"
+        "frame": "A penguin looks toward two cushions beside a stage curtain.",
+        "voice": "Two cushions had been drawn together for the new allies. At the far end of the court a Han chariot stood waiting. “Have I changed sides?” it asked. “Yes.” “And have I changed into a horse?”",
+        "overlay": "Look at the cushions"
       },
       {
-        "seconds": "10–15",
+        "seconds": "20 to 38",
         "art": "yanyi-t05b",
-        "frame": "Blue holds a blank tag above a wooden tile in a lined case.",
-        "voice": "Blue says “I need another label.”",
-        "overlay": "I need another label."
+        "frame": "A penguin holds a blank tag above a wooden tile in a lined case.",
+        "voice": "The clerk took a tag and wrote two things on it. What am I? A chariot. Who may move me? You. The chariot seemed relieved. It had never cared for jumping. Give it a straight road and see what it can do.",
+        "overlay": "The answer on the tag"
       },
       {
-        "seconds": "15–22",
+        "seconds": "38 to 44",
         "art": "yanyi-t05b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "An original identity and a current controller can differ. The stage lighting is just our illustration.",
-        "overlay": "Follow the next owner"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "What tells you how this piece travels?",
+        "overlay": "What tells you how this piece travels?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "44 to 52",
         "art": "yanyi-hero",
         "frame": "Return to the hall.",
-        "voice": "How would you show both at once?",
-        "overlay": "How would you show both at once?"
+        "voice": "Its identity as a chariot. Control can change while a piece keeps its own way of moving.",
+        "overlay": "Its identity as a chariot"
       }
     ],
     "sound": "The curtain ring slides. A wick catches and the stage goes quiet.",
     "carousel": [
-      "Can a colour tell two stories?",
-      "Pause when control changes. Look at the piece first. Then ask who has permission to move it.",
-      "An original identity and a current controller can differ. The stage lighting is just our illustration.",
-      "How would you show both at once?"
+      "A Chariot Keeps Its Name",
+      "Two cushions had been drawn together for the new allies. At the far end of the court a Han chariot stood waiting. “Have I changed sides?” it asked. “Yes.” “And have I changed into a horse?”",
+      "The clerk took a tag and wrote two things on it. What am I? A chariot. Who may move me? You. The chariot seemed relieved. It had never cared for jumping. Give it a straight road and see what it can do.",
+      "What tells you how this piece travels?",
+      "Control can change while a piece keeps its own way of moving."
     ],
-    "caption": "Sanguo Yan Yi Qi · FONSO edition · Modern adaptation. Pause when control changes. Look at the piece first. Then ask who has permission to move it. An original identity and a current controller can differ. The stage lighting is just our illustration. How would you show both at once?",
-    "duration": 26
+    "caption": "Sanguo Yan Yi Qi · A Chariot Keeps Its Name\n\nTwo cushions had been drawn together for the new allies. At the far end of the court a Han chariot stood waiting. “Have I changed sides?” it asked. “Yes.” “And have I changed into a horse?”\n\nThe clerk took a tag and wrote two things on it. What am I? A chariot. Who may move me? You. The chariot seemed relieved. It had never cared for jumping. Give it a straight road and see what it can do.\n\nWhat tells you how this piece travels?\n\nHow to play · Our edition. Lantern Harbor scenes are fiction.",
+    "duration": 52
   },
   {
     "tale": "yanyi-t06",
-    "opening": "Somebody left one light on.",
+    "opening": "A chair too many",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "yanyi-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "Somebody left one light on.",
-        "overlay": "Somebody left one light on."
+        "frame": "Open with the book cover.",
+        "voice": "The Fourth Chair",
+        "overlay": "A chair too many"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 20",
         "art": "yanyi-t06",
-        "frame": "Blue folds a paper shade beside a chair-shaped patch of light.",
-        "voice": "The three guest lamps go dark. Our usher finds a note caught on the gold lamp.",
-        "overlay": "One lamp is still lit"
+        "frame": "A penguin folds a paper shade beside a chair shaped patch of light.",
+        "voice": "At closing time the usher counted four chairs on the floor. He had admitted only three guests. He counted again. Four. He reached down to pick up the fourth chair. His flipper touched a perfectly ordinary floorboard.",
+        "overlay": "Inspect the shadow"
       },
       {
-        "seconds": "10–15",
+        "seconds": "20 to 37",
         "art": "yanyi-t06b",
-        "frame": "Green arrives beside the chair-shaped light cast by a folded shade.",
-        "voice": "Green says “It’s a drawing of a chair.”",
-        "overlay": "It’s a drawing of a chair."
+        "frame": "A penguin arrives beside the chair shaped light cast by a folded shade.",
+        "voice": "He lifted the shade. Away went the fourth chair. He lowered it. Back it came. “Good night, Your Majesty,” said the usher, and put out the light. Three guests went home. The fourth force went back into its box.",
+        "overlay": "Good night, Your Majesty"
       },
       {
-        "seconds": "15–22",
+        "seconds": "37 to 45",
         "art": "yanyi-t06b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "Folded into a shade, the paper casts a chair on the floor for tomorrow’s visitors.",
-        "overlay": "A better place to wait"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "How many friends should you invite to join you at this board?",
+        "overlay": "How many friends should you invite to join you at this board?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "45 to 51",
         "art": "yanyi-hero",
         "frame": "Return to the hall.",
-        "voice": "Which shape would you cut in paper?",
-        "overlay": "Which shape would you cut in paper?"
+        "voice": "Two. Three players in all. Leave the extra chair to the lamplight.",
+        "overlay": "Two"
       }
     ],
     "sound": "The curtain ring slides. A wick catches and the stage goes quiet.",
     "carousel": [
-      "Somebody left one light on.",
-      "The three guest lamps go dark. Our usher finds a note caught on the gold lamp.",
-      "Folded into a shade, the paper casts a chair on the floor for tomorrow’s visitors.",
-      "Which shape would you cut in paper?"
+      "The Fourth Chair",
+      "At closing time the usher counted four chairs on the floor. He had admitted only three guests. He counted again. Four. He reached down to pick up the fourth chair. His flipper touched a perfectly ordinary floorboard.",
+      "He lifted the shade. Away went the fourth chair. He lowered it. Back it came. “Good night, Your Majesty,” said the usher, and put out the light. Three guests went home. The fourth force went back into its box.",
+      "How many friends should you invite to join you at this board?",
+      "Three players in all. Leave the extra chair to the lamplight."
     ],
-    "caption": "Sanguo Yan Yi Qi · Tonight in Lantern Harbor · Mascot fiction. The three guest lamps go dark. Our usher finds a note caught on the gold lamp. Folded into a shade, the paper casts a chair on the floor for tomorrow’s visitors. Which shape would you cut in paper?",
-    "duration": 26
+    "caption": "Sanguo Yan Yi Qi · The Fourth Chair\n\nAt closing time the usher counted four chairs on the floor. He had admitted only three guests. He counted again. Four. He reached down to pick up the fourth chair. His flipper touched a perfectly ordinary floorboard.\n\nHe lifted the shade. Away went the fourth chair. He lowered it. Back it came. “Good night, Your Majesty,” said the usher, and put out the light. Three guests went home. The fourth force went back into its box.\n\nHow many friends should you invite to join you at this board?\n\nFiction · A fireside tale. Lantern Harbor scenes are fiction.",
+    "duration": 51
   }
 ]

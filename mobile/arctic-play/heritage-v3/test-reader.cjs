@@ -7,7 +7,7 @@ const ids=['dominion','xiangqi','shogi','sanguo','sanyou','sannin','yanyi','co-t
  try{
  let page=await browser.newPage(),errors=[]
  page.on('pageerror',err=>errors.push(err.message))
- await page.route('**/*',r=>{let u=new URL(r.request().url());if(u.host==='appassets.androidplatform.net'&&u.pathname.startsWith('/assets/games-v3/'))return r.fulfill({path:path.join(folder,u.pathname.slice(17))});return r.abort()})
+ await page.route('**/*',r=>{let u=new URL(r.request().url());if(u.host==='appassets.androidplatform.net'&&u.pathname.startsWith('/assets/'))return r.fulfill({path:path.join(path.dirname(folder),u.pathname.slice(8))});return r.abort()})
  const reports=[]
  for (const [width,height] of [[393,852],[320,640],[430,932]]){
  await page.setViewportSize({width,height})
@@ -80,6 +80,8 @@ const ids=['dominion','xiangqi','shogi','sanguo','sanyou','sannin','yanyi','co-t
     await page.locator('#panel-adventure [data-story]').click({timeout:2200})
     await snap('-story');await page.keyboard.press('ArrowRight')
     await page.locator('summary').first().click({timeout:2000});await snap('-quiz')
+    await page.keyboard.press('Escape')
+    assert.equal(await page.locator('.tale-actions details[open]').count(),0)
     await page.keyboard.press('Escape')
    }
  }

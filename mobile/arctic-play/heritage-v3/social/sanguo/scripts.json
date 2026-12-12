@@ -1,302 +1,308 @@
 [
   {
     "tale": "sanguo-t01",
-    "opening": "Three kingdoms. Two clocks.",
+    "opening": "A quarrel in the wind",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "sanguo-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "Three kingdoms. Two clocks.",
-        "overlay": "Three kingdoms. Two clocks."
+        "frame": "Open with the book cover.",
+        "voice": "Three Ends to a Ribbon",
+        "overlay": "A quarrel in the wind"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 20",
         "art": "sanguo-t01",
-        "frame": "Red holds three ribbons at a window above Lantern Harbor.",
-        "voice": "Wei, Shu and Wu give this game a setting in a divided China. Now check the other clock.",
-        "overlay": "A banner at the window"
+        "frame": "A penguin holds three ribbons at a window above Lantern Harbor.",
+        "voice": "Three kingdoms, Wei, Shu and Wu. Three players, each guarding a general. The first player asks, “Who is my opponent?” The wind catches the ribbons of the other two and flicks them both against his beak.",
+        "overlay": "Gather the ribbons"
       },
       {
-        "seconds": "10–15",
+        "seconds": "20 to 38",
         "art": "sanguo-t01b",
-        "frame": "Green points to blank tags hanging beneath coloured ribbons.",
-        "voice": "Green says “It hasn’t got a date.”",
-        "overlay": "It hasn’t got a date."
+        "frame": "A penguin points to blank tags hanging beneath coloured ribbons.",
+        "voice": "Write a kingdom on each tag. The names come from a time when China was divided in three. The game borrows that splendid quarrel. To find a written description of the board itself, we must turn the calendar many centuries forward.",
+        "overlay": "A name on each tag"
       },
       {
-        "seconds": "15–22",
+        "seconds": "38 to 45",
         "art": "sanguo-t01b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "The setting reaches back to the third century. The first game is harder to date.",
-        "overlay": "Two different clocks"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "How many other players can threaten your general?",
+        "overlay": "How many other players can threaten your general?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "45 to 52",
         "art": "sanguo-hero",
         "frame": "Return to the hall.",
-        "voice": "Which clock would you follow first?",
-        "overlay": "Which clock would you follow first?"
+        "voice": "Both of them. Each of the three players has two rivals to watch.",
+        "overlay": "Both of them"
       }
     ],
     "sound": "Wind in cloth, a tightening thread, then a wooden tap.",
     "carousel": [
-      "Three kingdoms. Two clocks.",
-      "Wei, Shu and Wu give this game a setting in a divided China. Now check the other clock.",
-      "The setting reaches back to the third century. The first game is harder to date.",
-      "Which clock would you follow first?"
+      "Three Ends to a Ribbon",
+      "Three kingdoms, Wei, Shu and Wu. Three players, each guarding a general. The first player asks, “Who is my opponent?” The wind catches the ribbons of the other two and flicks them both against his beak.",
+      "Write a kingdom on each tag. The names come from a time when China was divided in three. The game borrows that splendid quarrel. To find a written description of the board itself, we must turn the calendar many centuries forward.",
+      "How many other players can threaten your general?",
+      "Each of the three players has two rivals to watch."
     ],
-    "caption": "Sanguo Qi · Third-century setting · Historical backdrop. Wei, Shu and Wu give this game a setting in a divided China. Now check the other clock. The setting reaches back to the third century. The first game is harder to date. Which clock would you follow first?",
-    "duration": 26
+    "caption": "Sanguo Qi · Three Ends to a Ribbon\n\nThree kingdoms, Wei, Shu and Wu. Three players, each guarding a general. The first player asks, “Who is my opponent?” The wind catches the ribbons of the other two and flicks them both against his beak.\n\nWrite a kingdom on each tag. The names come from a time when China was divided in three. The game borrows that splendid quarrel. To find a written description of the board itself, we must turn the calendar many centuries forward.\n\nHow many other players can threaten your general?\n\nStory setting · Three Kingdoms setting. Lantern Harbor scenes are fiction.",
+    "duration": 52
   },
   {
     "tale": "sanguo-t02",
-    "opening": "The board travelled on paper.",
+    "opening": "A very flat parcel",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "sanguo-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "The board travelled on paper.",
-        "overlay": "The board travelled on paper."
+        "frame": "Open with the book cover.",
+        "voice": "A Board Inside a Book",
+        "overlay": "A very flat parcel"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 21",
         "art": "sanguo-t02",
-        "frame": "Blue holds open a blank journal under a lamp.",
-        "voice": "A research trail leads to a description by Möllendorff in 1876. Imagine reading it far from China.",
-        "overlay": "Where the trail picks up"
+        "frame": "A penguin holds open a blank journal under a lamp.",
+        "voice": "Suppose you had to post a chessboard with three sides to a friend across the sea. What size box would you need? Here is a trick. Put the players, their pieces and the shape of the board into words.",
+        "overlay": "Open the journal"
       },
       {
-        "seconds": "10–15",
+        "seconds": "21 to 39",
         "art": "sanguo-t02b",
-        "frame": "Green reaches toward a gap in a bookshelf behind an open book.",
-        "voice": "Green says “Could we play from a paragraph?”",
-        "overlay": "Could we play from a paragraph?"
+        "frame": "A penguin reaches toward a gap in a bookshelf behind an open book.",
+        "voice": "Our reader finds the account and sets two friends opposite one another. Where shall the third sit? She takes three slips of paper and brings their short ends together. Now every friend has a home edge and a choice of neighbours.",
+        "overlay": "The reader’s missing edge"
       },
       {
-        "seconds": "15–22",
+        "seconds": "39 to 45",
         "art": "sanguo-t02b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "We have a reference to the account. The very first match still has no date here.",
-        "overlay": "The blank in the calendar"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "What travelled to readers in 1876?",
+        "overlay": "What travelled to readers in 1876?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "45 to 54",
         "art": "sanguo-hero",
         "frame": "Return to the hall.",
-        "voice": "What would you ask its writer?",
-        "overlay": "What would you ask its writer?"
+        "voice": "An account of the game. That year belongs to a description. The first players left us no such calling card.",
+        "overlay": "An account of the game"
       }
     ],
     "sound": "Wind in cloth, a tightening thread, then a wooden tap.",
     "carousel": [
-      "The board travelled on paper.",
-      "A research trail leads to a description by Möllendorff in 1876. Imagine reading it far from China.",
-      "We have a reference to the account. The very first match still has no date here.",
-      "What would you ask its writer?"
+      "A Board Inside a Book",
+      "Suppose you had to post a chessboard with three sides to a friend across the sea. What size box would you need? Here is a trick. Put the players, their pieces and the shape of the board into words.",
+      "Our reader finds the account and sets two friends opposite one another. Where shall the third sit? She takes three slips of paper and brings their short ends together. Now every friend has a home edge and a choice of neighbours.",
+      "What travelled to readers in 1876?",
+      "That year belongs to a description. The first players left us no such calling card."
     ],
-    "caption": "Sanguo Qi · 1876 account · Written record. A research trail leads to a description by Möllendorff in 1876. Imagine reading it far from China. We have a reference to the account. The very first match still has no date here. What would you ask its writer?",
-    "duration": 26
+    "caption": "Sanguo Qi · A Board Inside a Book\n\nSuppose you had to post a chessboard with three sides to a friend across the sea. What size box would you need? Here is a trick. Put the players, their pieces and the shape of the board into words.\n\nOur reader finds the account and sets two friends opposite one another. Where shall the third sit? She takes three slips of paper and brings their short ends together. Now every friend has a home edge and a choice of neighbours.\n\nWhat travelled to readers in 1876?\n\nA published account · 1876. Lantern Harbor scenes are fiction.",
+    "duration": 54
   },
   {
     "tale": "sanguo-t03",
-    "opening": "Watch that line bend.",
+    "opening": "Take a ribbon for a walk",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "sanguo-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "Watch that line bend.",
-        "overlay": "Watch that line bend."
+        "frame": "Open with the book cover.",
+        "voice": "The Crooked Straight Line",
+        "overlay": "Take a ribbon for a walk"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 16",
         "art": "sanguo-t03",
-        "frame": "Green bends a yellow ribbon at the centre of a folded paper shape.",
-        "voice": "In 1913 Murray printed a diagram of a game for three kingdoms. Follow the joins.",
-        "overlay": "A diagram travels again"
+        "frame": "A penguin bends a yellow ribbon at the centre of a folded paper shape.",
+        "voice": "Lay your ribbon along a line on the board. Keep going straight. Straight, mind you! Why, then, is the end of the ribbon pointing towards somebody else’s chair?",
+        "overlay": "Trace the fold"
       },
       {
-        "seconds": "10–15",
+        "seconds": "16 to 34",
         "art": "sanguo-t03b",
-        "frame": "Blue follows a curved blue line across a map towards a folding screen.",
-        "voice": "Blue says “Where do I put my elbow?”",
-        "overlay": "Where do I put my elbow?"
+        "frame": "A penguin follows a curved blue line across a map towards a folding screen.",
+        "voice": "In 1913 H. J. R. Murray printed a diagram of this curious board. At a join, a route can bend on the page. When you play, follow the connected points. Your ruler has never played Sanguo Qi. It will lead you astray.",
+        "overlay": "The bend in the road"
       },
       {
-        "seconds": "15–22",
+        "seconds": "34 to 41",
         "art": "sanguo-t03b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "Three sectors give each guest a side. A printed diagram can outlive the evening it depicts.",
-        "overlay": "Fold a third side in"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "How do you follow a route through a join?",
+        "overlay": "How do you follow a route through a join?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "41 to 49",
         "art": "sanguo-hero",
         "frame": "Return to the hall.",
-        "voice": "Draw a table for three friends.",
-        "overlay": "Draw a table for three friends."
+        "voice": "Trace the connected points. A line may change its angle where two parts of the board meet.",
+        "overlay": "Trace the connected points"
       }
     ],
     "sound": "Wind in cloth, a tightening thread, then a wooden tap.",
     "carousel": [
-      "Watch that line bend.",
-      "In 1913 Murray printed a diagram of a game for three kingdoms. Follow the joins.",
-      "Three sectors give each guest a side. A printed diagram can outlive the evening it depicts.",
-      "Draw a table for three friends."
+      "The Crooked Straight Line",
+      "Lay your ribbon along a line on the board. Keep going straight. Straight, mind you! Why, then, is the end of the ribbon pointing towards somebody else’s chair?",
+      "In 1913 H. J. R. Murray printed a diagram of this curious board. At a join, a route can bend on the page. When you play, follow the connected points. Your ruler has never played Sanguo Qi. It will lead you astray.",
+      "How do you follow a route through a join?",
+      "A line may change its angle where two parts of the board meet."
     ],
-    "caption": "Sanguo Qi · 1913 publication · Written record. In 1913 Murray printed a diagram of a game for three kingdoms. Follow the joins. Three sectors give each guest a side. A printed diagram can outlive the evening it depicts. Draw a table for three friends.",
-    "duration": 26
+    "caption": "Sanguo Qi · The Crooked Straight Line\n\nLay your ribbon along a line on the board. Keep going straight. Straight, mind you! Why, then, is the end of the ribbon pointing towards somebody else’s chair?\n\nIn 1913 H. J. R. Murray printed a diagram of this curious board. At a join, a route can bend on the page. When you play, follow the connected points. Your ruler has never played Sanguo Qi. It will lead you astray.\n\nHow do you follow a route through a join?\n\nA printed diagram · 1913. Lantern Harbor scenes are fiction.",
+    "duration": 49
   },
   {
     "tale": "sanguo-t04",
-    "opening": "Find room for one more.",
+    "opening": "A stool begins to rock",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "sanguo-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "Find room for one more.",
-        "overlay": "Find room for one more."
+        "frame": "Open with the book cover.",
+        "voice": "The Empty Stool",
+        "overlay": "A stool begins to rock"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 20",
         "art": "sanguo-t04",
-        "frame": "Blue leans over a miniature three-wing illuminated table surrounded by stools.",
-        "voice": "Three players share 135 intersections in our reconstruction. A third chair changes what you notice.",
-        "overlay": "Meet at the seam"
+        "frame": "A penguin leans over a miniature three wing illuminated table surrounded by stools.",
+        "voice": "Three stools. Three generals. 135 places where lines meet. In our game, your pieces stand on those meeting points. Now you have left one rival with no legal reply. A stool stands empty. What becomes of that army?",
+        "overlay": "Count the seats"
       },
       {
-        "seconds": "10–15",
+        "seconds": "20 to 38",
         "art": "sanguo-t04b",
-        "frame": "Green slides a folded card beneath a wooden stool.",
-        "voice": "Green says “My other neighbour just moved.”",
-        "overlay": "My other neighbour just moved."
+        "frame": "A penguin slides a folded card beneath a wooden stool.",
+        "voice": "In this position you claim the defeated army. Its general leaves the board. The other pieces stay exactly where they are, under your command. Have a look at the far side of the table. You have friends in some very surprising places.",
+        "overlay": "Unexpected guests"
       },
       {
-        "seconds": "15–22",
+        "seconds": "38 to 45",
         "art": "sanguo-t04b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "Sit at each edge in turn. You’ll see two different rivals across the middle.",
-        "overlay": "A seat for the last arrival"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "Which piece leaves when you claim the army?",
+        "overlay": "Which piece leaves when you claim the army?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "45 to 52",
         "art": "sanguo-hero",
         "frame": "Return to the hall.",
-        "voice": "Which seat would you choose?",
-        "overlay": "Which seat would you choose?"
+        "voice": "The defeated general. The general goes. Surviving pieces can change hands on the board.",
+        "overlay": "The defeated general"
       }
     ],
     "sound": "Wind in cloth, a tightening thread, then a wooden tap.",
     "carousel": [
-      "Find room for one more.",
-      "Three players share 135 intersections in our reconstruction. A third chair changes what you notice.",
-      "Sit at each edge in turn. You’ll see two different rivals across the middle.",
-      "Which seat would you choose?"
+      "The Empty Stool",
+      "Three stools. Three generals. 135 places where lines meet. In our game, your pieces stand on those meeting points. Now you have left one rival with no legal reply. A stool stands empty. What becomes of that army?",
+      "In this position you claim the defeated army. Its general leaves the board. The other pieces stay exactly where they are, under your command. Have a look at the far side of the table. You have friends in some very surprising places.",
+      "Which piece leaves when you claim the army?",
+      "The general goes. Surviving pieces can change hands on the board."
     ],
-    "caption": "Sanguo Qi · FONSO edition · Reconstruction. Three players share 135 intersections in our reconstruction. A third chair changes what you notice. Sit at each edge in turn. You’ll see two different rivals across the middle. Which seat would you choose?",
-    "duration": 26
+    "caption": "Sanguo Qi · The Empty Stool\n\nThree stools. Three generals. 135 places where lines meet. In our game, your pieces stand on those meeting points. Now you have left one rival with no legal reply. A stool stands empty. What becomes of that army?\n\nIn this position you claim the defeated army. Its general leaves the board. The other pieces stay exactly where they are, under your command. Have a look at the far side of the table. You have friends in some very surprising places.\n\nWhich piece leaves when you claim the army?\n\nHow to play · Our edition. Lantern Harbor scenes are fiction.",
+    "duration": 52
   },
   {
     "tale": "sanguo-t05",
-    "opening": "Put that paint pot down.",
+    "opening": "A very busy tailor",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "sanguo-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "Put that paint pot down.",
-        "overlay": "Put that paint pot down."
+        "frame": "Open with the book cover.",
+        "voice": "The Tailor and the Ring",
+        "overlay": "A very busy tailor"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 19",
         "art": "sanguo-t05",
-        "frame": "Red lowers a brass ring beside a wooden disc on a cloth.",
-        "voice": "In our edition a piece can change controller while keeping its original colours. Watch the marker.",
-        "overlay": "The paint stays put"
+        "frame": "A penguin lowers a brass ring beside a wooden disc on a cloth.",
+        "voice": "“New coats for the whole army? By tomorrow?” cried the tailor. “Give me a little brass ring and I shall have the work done before tea.” He slipped it round the foot of a chariot.",
+        "overlay": "Pick up the ring"
       },
       {
-        "seconds": "10–15",
+        "seconds": "19 to 35",
         "art": "sanguo-t05b",
-        "frame": "Green holds a blank tag beside a coat with a disc and ring on the bench.",
-        "voice": "Green says “Who gets to move it now?”",
-        "overlay": "Who gets to move it now?"
+        "frame": "A penguin holds a blank tag beside a coat with a disc and ring on the bench.",
+        "voice": "The chariot kept its old coat. It kept its chariot moves too. But when the third player had finished and your turn came round, the chariot answered to you. Changing command had cost the tailor exactly one ring.",
+        "overlay": "A coat remembers"
       },
       {
-        "seconds": "15–22",
+        "seconds": "35 to 42",
         "art": "sanguo-t05b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "The owner ring tells you who commands the piece. Its old appearance carries another clue.",
-        "overlay": "Read both signs"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "Does a change of command buy an extra turn?",
+        "overlay": "Does a change of command buy an extra turn?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "42 to 50",
         "art": "sanguo-hero",
         "frame": "Return to the hall.",
-        "voice": "What would work in grayscale?",
-        "overlay": "What would work in grayscale?"
+        "voice": "No, wait for your turn. You can use the inherited piece when your own turn comes round.",
+        "overlay": "No, wait for your turn"
       }
     ],
     "sound": "Wind in cloth, a tightening thread, then a wooden tap.",
     "carousel": [
-      "Put that paint pot down.",
-      "In our edition a piece can change controller while keeping its original colours. Watch the marker.",
-      "The owner ring tells you who commands the piece. Its old appearance carries another clue.",
-      "What would work in grayscale?"
+      "The Tailor and the Ring",
+      "“New coats for the whole army? By tomorrow?” cried the tailor. “Give me a little brass ring and I shall have the work done before tea.” He slipped it round the foot of a chariot.",
+      "The chariot kept its old coat. It kept its chariot moves too. But when the third player had finished and your turn came round, the chariot answered to you. Changing command had cost the tailor exactly one ring.",
+      "Does a change of command buy an extra turn?",
+      "You can use the inherited piece when your own turn comes round."
     ],
-    "caption": "Sanguo Qi · FONSO edition · Reconstruction. In our edition a piece can change controller while keeping its original colours. Watch the marker. The owner ring tells you who commands the piece. Its old appearance carries another clue. What would work in grayscale?",
-    "duration": 26
+    "caption": "Sanguo Qi · The Tailor and the Ring\n\n“New coats for the whole army? By tomorrow?” cried the tailor. “Give me a little brass ring and I shall have the work done before tea.” He slipped it round the foot of a chariot.\n\nThe chariot kept its old coat. It kept its chariot moves too. But when the third player had finished and your turn came round, the chariot answered to you. Changing command had cost the tailor exactly one ring.\n\nDoes a change of command buy an extra turn?\n\nHow to play · Our edition. Lantern Harbor scenes are fiction.",
+    "duration": 50
   },
   {
     "tale": "sanguo-t06",
-    "opening": "Who moved the banners overnight?",
+    "opening": "The mender’s bargain",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "sanguo-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "Who moved the banners overnight?",
-        "overlay": "Who moved the banners overnight?"
+        "frame": "Open with the book cover.",
+        "voice": "A Stitch for the Morning",
+        "overlay": "The mender’s bargain"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 21",
         "art": "sanguo-t06",
-        "frame": "Green sews a loop onto a blue banner beside a large spool.",
-        "voice": "Our banner mender found every flag sewn firmly to its own balcony. An awkward arrangement here.",
-        "overlay": "A knot that comes loose"
+        "frame": "A penguin sews a loop onto a blue banner beside a large spool.",
+        "voice": "Every evening the banner mender sewed three flags to three poles. Every morning a player came running. “Wrong pole! That kingdom changed hands last night.” By Thursday the mender had run out of patience and nearly out of thread.",
+        "overlay": "Find the golden loop"
       },
       {
-        "seconds": "10–15",
+        "seconds": "21 to 40",
         "art": "sanguo-t06b",
-        "frame": "Red finds three banners over adjacent archways with an unfinished loop beside a chair.",
-        "voice": "Red says “I only need one loop.”",
-        "overlay": "I only need one loop."
+        "frame": "A penguin finds three banners over adjacent archways with an unfinished loop beside a chair.",
+        "voice": "On Friday he made loops. On Saturday he sat down to play. While his two neighbours quarrelled over one banner, he marched a chariot through a door they had both left open. That night he hung up his own flag and went to bed early.",
+        "overlay": "The third door"
       },
       {
-        "seconds": "15–22",
+        "seconds": "40 to 49",
         "art": "sanguo-t06b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "In the morning the colours are unchanged. Every piece of silk is hanging somewhere else.",
-        "overlay": "Leave the dye alone"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "Before you make a tempting move against one rival, what else should you check?",
+        "overlay": "Before you make a tempting move against one rival, what else should you check?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "49 to 57",
         "art": "sanguo-hero",
         "frame": "Return to the hall.",
-        "voice": "Where would you hang the last one?",
-        "overlay": "Where would you hang the last one?"
+        "voice": "The other rival’s next move. A third player may profit from the opening you leave behind.",
+        "overlay": "The other rival’s next move"
       }
     ],
     "sound": "Wind in cloth, a tightening thread, then a wooden tap.",
     "carousel": [
-      "Who moved the banners overnight?",
-      "Our banner mender found every flag sewn firmly to its own balcony. An awkward arrangement here.",
-      "In the morning the colours are unchanged. Every piece of silk is hanging somewhere else.",
-      "Where would you hang the last one?"
+      "A Stitch for the Morning",
+      "Every evening the banner mender sewed three flags to three poles. Every morning a player came running. “Wrong pole! That kingdom changed hands last night.” By Thursday the mender had run out of patience and nearly out of thread.",
+      "On Friday he made loops. On Saturday he sat down to play. While his two neighbours quarrelled over one banner, he marched a chariot through a door they had both left open. That night he hung up his own flag and went to bed early.",
+      "Before you make a tempting move against one rival, what else should you check?",
+      "A third player may profit from the opening you leave behind."
     ],
-    "caption": "Sanguo Qi · Tonight in Lantern Harbor · Mascot fiction. Our banner mender found every flag sewn firmly to its own balcony. An awkward arrangement here. In the morning the colours are unchanged. Every piece of silk is hanging somewhere else. Where would you hang the last one?",
-    "duration": 26
+    "caption": "Sanguo Qi · A Stitch for the Morning\n\nEvery evening the banner mender sewed three flags to three poles. Every morning a player came running. “Wrong pole! That kingdom changed hands last night.” By Thursday the mender had run out of patience and nearly out of thread.\n\nOn Friday he made loops. On Saturday he sat down to play. While his two neighbours quarrelled over one banner, he marched a chariot through a door they had both left open. That night he hung up his own flag and went to bed early.\n\nBefore you make a tempting move against one rival, what else should you check?\n\nFiction · A fireside tale. Lantern Harbor scenes are fiction.",
+    "duration": 57
   }
 ]

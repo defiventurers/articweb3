@@ -1,156 +1,156 @@
 [
   {
     "tale": "shogi-t05",
-    "question": "You capture a silver. After your opponent replies, how can that silver return?",
+    "question": "You have a silver in hand. After your rival moves, where may you drop it?",
     "answers": [
-      "Drop it from your hand on a legal empty square.",
-      "Drop it on top of another piece."
+      "On a legal empty square",
+      "On an occupied square"
     ],
     "correctIndex": 0,
     "success": "It returns unpromoted. A drop uses your turn.",
-    "retry": "Check the position in the question and try the other choice."
+    "retry": "A returning silver needs a place of its own."
   },
   {
     "tale": "shogi-t09",
-    "question": "A pawn advances to the last rank. A bishop enters the promotion zone. Which one must promote?",
+    "question": "A pawn reaches the last rank. A bishop enters the promotion zone. Which must promote?",
     "answers": [
       "The bishop",
       "The pawn"
     ],
     "correctIndex": 1,
-    "success": "The pawn would have no forward move on the last rank. The bishop has a choice.",
-    "retry": "Check the position in the question and try the other choice."
+    "success": "The pawn would be stranded. The bishop still has a choice.",
+    "retry": "Which piece can only step forward?"
   },
   {
     "tale": "sanguo-t04",
-    "question": "Red leaves Green without a legal reply. Who controls the surviving Green pieces after the transfer?",
+    "question": "You claim a defeated army. Who controls its surviving pieces?",
     "answers": [
-      "Red",
-      "Blue"
+      "You",
+      "The third player"
     ],
     "correctIndex": 0,
-    "success": "The winning side takes control. The defeated general leaves the board.",
-    "retry": "Check the position in the question and try the other choice."
+    "success": "The defeated general leaves. You control the other pieces.",
+    "retry": "Think of the new orders given to the army."
   },
   {
     "tale": "sanguo-t05",
-    "question": "A Green piece now has a Red owner ring. When can Red move it?",
+    "question": "You have just claimed an army. When can you move one of its pieces?",
     "answers": [
-      "Immediately, during Blue’s turn",
-      "On Red’s turn, to a legal target"
+      "During the other player’s turn",
+      "On your next turn"
     ],
     "correctIndex": 1,
-    "success": "The ring changes control. It does not give Red an extra move.",
-    "retry": "Check the position in the question and try the other choice."
+    "success": "The ring changes command. The turn still passes.",
+    "retry": "You must wait for the other player to reply."
   },
   {
     "tale": "sanyou-t03",
-    "question": "A Flag at home has a clear forward route. Which move fits this board?",
+    "question": "The Flag has a clear path at home. Which move can it make?",
     "answers": [
       "Exactly two steps forward",
       "One step backwards"
     ],
     "correctIndex": 0,
-    "success": "The Flag at home uses a clear two-step route.",
-    "retry": "Check the position in the question and try the other choice."
+    "success": "Count the middle point before you land.",
+    "retry": "Two steps fit in one turn."
   },
   {
     "tale": "sanyou-t05",
-    "question": "A Fire piece has two clear forward diagonals. A friendly piece now occupies one landing point. Which can it use?",
+    "question": "A friend occupies one of the two forward diagonals. Which can Fire use?",
     "answers": [
       "Either diagonal",
       "Only the other clear diagonal"
     ],
     "correctIndex": 1,
-    "success": "It cannot finish on its own team’s piece.",
-    "retry": "Check the position in the question and try the other choice."
+    "success": "Fire cannot land on a friendly piece here.",
+    "retry": "Leave your friend to finish supper."
   },
   {
     "tale": "sannin-t03",
-    "question": "The turn moves from Red to Green. How do you choose Green’s pawn move?",
+    "question": "You take a different seat. How do you find forward for the new pawn?",
     "answers": [
-      "Use Green’s forward directions.",
-      "Copy Red’s direction across the page."
+      "Look in from that seat",
+      "Use the last player’s direction"
     ],
     "correctIndex": 0,
-    "success": "Each seat faces into the hexagon from a different edge.",
-    "retry": "Check the position in the question and try the other choice."
+    "success": "Each seat faces in from its own edge.",
+    "retry": "Picture the three paths to the snowman."
   },
   {
     "tale": "sannin-t04",
-    "question": "An unallied king moves safely into the Pleasure Garden. Does the same entry grant a Garden victory to an allied king?",
+    "question": "Does a safe king entering the Garden win while it has an ally?",
     "answers": [
       "Yes",
       "No"
     ],
     "correctIndex": 1,
-    "success": "In this edition an alliance removes the Garden victory condition.",
-    "retry": "Check the position in the question and try the other choice."
+    "success": "An alliance suspends the Garden victory for both partners.",
+    "retry": "Remember the second visitor and the silent bell."
   },
   {
     "tale": "yanyi-t04",
-    "question": "Red’s horse takes the Han Emperor in this practice position. Who controls the remaining Han pieces?",
+    "question": "Your horse takes the Han Emperor here. Who can command the four remaining Han pieces?",
     "answers": [
-      "Red",
+      "You",
       "A fourth player"
     ],
     "correctIndex": 0,
-    "success": "Red activates Han. The other two kingdoms become allies.",
-    "retry": "Check the position in the question and try the other choice."
+    "success": "The other two players become allies.",
+    "retry": "Your horse brought the Han court into play."
   },
   {
     "tale": "yanyi-t05",
-    "question": "A yellow Han chariot has passed to Red. Who can move it to a legal target?",
+    "question": "You now command a Han chariot. When can you move it?",
     "answers": [
-      "The next player, regardless of colour",
-      "Red on its turn"
+      "During another player’s turn",
+      "On your turn"
     ],
     "correctIndex": 1,
     "success": "The chariot keeps its identity and follows its new controller.",
-    "retry": "Check the position in the question and try the other choice."
+    "retry": "Read the two lines on the clerk’s tag."
   },
   {
     "tale": "co-tu-lenh-t05",
-    "question": "In this practice setup, a Red unit has a legal move to an empty neighbour. Can you also place it on an ordinary friendly unit that cannot carry it?",
+    "question": "Can the Commander move onto an ordinary friendly piece that cannot carry it?",
     "answers": [
       "No",
       "Yes"
     ],
     "correctIndex": 0,
-    "success": "The destination must be legal for that unit. This is a practice reconstruction.",
-    "retry": "Check the position in the question and try the other choice."
+    "success": "An ordinary friendly piece occupies the point. Try the open point instead.",
+    "retry": "This piece has no passenger seat."
   },
   {
     "tale": "co-tu-lenh-t06",
-    "question": "In this practice setup a passenger is aboard. The carrier changes squares. Where does the passenger finish?",
+    "question": "A passenger is aboard when the boat moves. Where does the passenger finish?",
     "answers": [
-      "At the departure square",
-      "Aboard the carrier at its new square"
+      "At the departure point",
+      "Aboard the carrier at its new point"
     ],
     "correctIndex": 1,
-    "success": "This example follows the selected practice rules. Other transport cases still need review.",
-    "retry": "Check the position in the question and try the other choice."
+    "success": "Both pieces arrive together in these practice rules.",
+    "retry": "Remember the ferryman and the extra fare."
   },
   {
     "tale": "shanshui-t03",
-    "question": "Before crossing, which way does Mountain infantry move in this edition?",
+    "question": "Before crossing, which way does the mountain soldier move?",
     "answers": [
       "Along its row towards the mountain",
       "Along its column towards the river"
     ],
     "correctIndex": 0,
-    "success": "The two kinds of infantry follow different axes. River infantry advances along its column.",
-    "retry": "Check the position in the question and try the other choice."
+    "success": "River soldiers use the other direction.",
+    "retry": "Approach the upright ridge from the side."
   },
   {
     "tale": "shanshui-t05",
-    "question": "In the two-player edition, Red’s player also controls which army?",
+    "question": "When two people play, which other army belongs to the player at the upper right?",
     "answers": [
-      "Green",
-      "Purple"
+      "Upper left",
+      "Lower left"
     ],
     "correctIndex": 1,
-    "success": "Red and Purple share a player. With four players they keep their team but take separate seats.",
-    "retry": "Check the position in the question and try the other choice."
+    "success": "Opposite corners form a pair. In the four player game a partner takes the second seat.",
+    "retry": "Follow the diagonal across the board."
   }
 ]

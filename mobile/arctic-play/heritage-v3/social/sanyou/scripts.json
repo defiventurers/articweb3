@@ -1,302 +1,308 @@
 [
   {
     "tale": "sanyou-t01",
-    "opening": "Where does friend three sit?",
+    "opening": "The knock at the door",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "sanyou-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "Where does friend three sit?",
-        "overlay": "Where does friend three sit?"
+        "frame": "Open with the book cover.",
+        "voice": "A Stool for the Third Friend",
+        "overlay": "The knock at the door"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 21",
         "art": "sanyou-t01",
-        "frame": "Green carries a third padded stool towards a study table.",
-        "voice": "Two friends face each other. The third has nowhere to put an elbow. This game makes room.",
-        "overlay": "Make room at the edge"
+        "frame": "A penguin carries a third padded stool towards a study table.",
+        "voice": "Two friends had set out their chessmen when a third came knocking. You know the usual fate of a third friend. He gets a splendid view of the game and never a move. This time somebody fetched a stool.",
+        "overlay": "Pull up the stool"
       },
       {
-        "seconds": "10–15",
+        "seconds": "21 to 39",
         "art": "sanyou-t01b",
-        "frame": "Blue studies a reading cabinet with a rolled paper in its upper slot.",
-        "voice": "Blue says “I brought my own stool.”",
-        "overlay": "I brought my own stool."
+        "frame": "A penguin studies a reading cabinet with a rolled paper in its upper slot.",
+        "voice": "Later accounts give the credit for this Chinese game to Zheng Jinde in the Qing dynasty. The year is uncertain. Our three friends have no time to argue about it. They have found mountains, water and two pieces they have never met.",
+        "overlay": "A name in the cabinet"
       },
       {
-        "seconds": "15–22",
+        "seconds": "39 to 46",
         "art": "sanyou-t01b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "Accounts associate Three Friends Chess with Zheng Jinde in Qing China. Its exact year remains uncertain.",
-        "overlay": "A name beside the game"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "What can the third friend do in San You Qi?",
+        "overlay": "What can the third friend do in San You Qi?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "46 to 52",
         "art": "sanyou-hero",
         "frame": "Return to the hall.",
-        "voice": "Who gets the third stool?",
-        "overlay": "Who gets the third stool?"
+        "voice": "Command an army. All three take part at the same board.",
+        "overlay": "Command an army"
       }
     ],
     "sound": "Wind at the shutters, a pulley squeak, then a small chime.",
     "carousel": [
-      "Where does friend three sit?",
-      "Two friends face each other. The third has nowhere to put an elbow. This game makes room.",
-      "Accounts associate Three Friends Chess with Zheng Jinde in Qing China. Its exact year remains uncertain.",
-      "Who gets the third stool?"
+      "A Stool for the Third Friend",
+      "Two friends had set out their chessmen when a third came knocking. You know the usual fate of a third friend. He gets a splendid view of the game and never a move. This time somebody fetched a stool.",
+      "Later accounts give the credit for this Chinese game to Zheng Jinde in the Qing dynasty. The year is uncertain. Our three friends have no time to argue about it. They have found mountains, water and two pieces they have never met.",
+      "What can the third friend do in San You Qi?",
+      "All three take part at the same board."
     ],
-    "caption": "San You Qi · Qing attribution · Regional variant. Two friends face each other. The third has nowhere to put an elbow. This game makes room. Accounts associate Three Friends Chess with Zheng Jinde in Qing China. Its exact year remains uncertain. Who gets the third stool?",
-    "duration": 26
+    "caption": "San You Qi · A Stool for the Third Friend\n\nTwo friends had set out their chessmen when a third came knocking. You know the usual fate of a third friend. He gets a splendid view of the game and never a move. This time somebody fetched a stool.\n\nLater accounts give the credit for this Chinese game to Zheng Jinde in the Qing dynasty. The year is uncertain. Our three friends have no time to argue about it. They have found mountains, water and two pieces they have never met.\n\nWhat can the third friend do in San You Qi?\n\nAn attribution · Qing dynasty. Lantern Harbor scenes are fiction.",
+    "duration": 52
   },
   {
     "tale": "sanyou-t02",
-    "opening": "What’s inside the second drawer?",
+    "opening": "A surprising pair",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "sanyou-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "What’s inside the second drawer?",
-        "overlay": "What’s inside the second drawer?"
+        "frame": "Open with the book cover.",
+        "voice": "The Flag and the Fire",
+        "overlay": "A surprising pair"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 21",
         "art": "sanyou-t02",
-        "frame": "Blue raises a case lid to reveal a pennant and a glowing lamp.",
-        "voice": "One unusual piece is called Flag. Its neighbour sounds like something you’d keep away from cloth.",
-        "overlay": "Something among the familiar pieces"
+        "frame": "A penguin raises a case lid to reveal a pennant and a glowing lamp.",
+        "voice": "The first friend knew the chariot. The second knew the horse. The third opened a small case. “Well,” he said, “I have found a Flag and I have found Fire. Do we wave the Flag or put out the Fire?”",
+        "overlay": "Lift the case lid"
       },
       {
-        "seconds": "10–15",
+        "seconds": "21 to 38",
         "art": "sanyou-t02b",
-        "frame": "Green holds up a lit lantern beside a dark folded pennant.",
-        "voice": "Green says “Fire? In the same box?”",
-        "overlay": "Fire? In the same box?"
+        "frame": "A penguin holds up a lit lantern beside a dark folded pennant.",
+        "voice": "The friends held up a lantern. A shadow sprang halfway up the wall. On our board Fire is much better behaved. At the start it steps one point diagonally forward. The Flag goes straight ahead in a splendid hurry.",
+        "overlay": "The shadow on the wall"
       },
       {
-        "seconds": "15–22",
+        "seconds": "38 to 45",
         "art": "sanyou-t02b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "Flag and Fire are both names from this game. Our lantern is a memory aid.",
-        "overlay": "Another name in the box"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "Which piece takes a diagonal step at the start?",
+        "overlay": "Which piece takes a diagonal step at the start?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "45 to 52",
         "art": "sanyou-hero",
         "frame": "Return to the hall.",
-        "voice": "Which name will you remember tomorrow?",
-        "overlay": "Which name will you remember tomorrow?"
+        "voice": "Fire. Fire starts on a slant. Watch the Flag take a very different path next.",
+        "overlay": "Fire"
       }
     ],
     "sound": "Wind at the shutters, a pulley squeak, then a small chime.",
     "carousel": [
-      "What’s inside the second drawer?",
-      "One unusual piece is called Flag. Its neighbour sounds like something you’d keep away from cloth.",
-      "Flag and Fire are both names from this game. Our lantern is a memory aid.",
-      "Which name will you remember tomorrow?"
+      "The Flag and the Fire",
+      "The first friend knew the chariot. The second knew the horse. The third opened a small case. “Well,” he said, “I have found a Flag and I have found Fire. Do we wave the Flag or put out the Fire?”",
+      "The friends held up a lantern. A shadow sprang halfway up the wall. On our board Fire is much better behaved. At the start it steps one point diagonally forward. The Flag goes straight ahead in a splendid hurry.",
+      "Which piece takes a diagonal step at the start?",
+      "Fire starts on a slant. Watch the Flag take a very different path next."
     ],
-    "caption": "San You Qi · In the recorded variant tradition · Regional variant. One unusual piece is called Flag. Its neighbour sounds like something you’d keep away from cloth. Flag and Fire are both names from this game. Our lantern is a memory aid. Which name will you remember tomorrow?",
-    "duration": 26
+    "caption": "San You Qi · The Flag and the Fire\n\nThe first friend knew the chariot. The second knew the horse. The third opened a small case. “Well,” he said, “I have found a Flag and I have found Fire. Do we wave the Flag or put out the Fire?”\n\nThe friends held up a lantern. A shadow sprang halfway up the wall. On our board Fire is much better behaved. At the start it steps one point diagonally forward. The Flag goes straight ahead in a splendid hurry.\n\nWhich piece takes a diagonal step at the start?\n\nGame tradition · A chess variant. Lantern Harbor scenes are fiction.",
+    "duration": 52
   },
   {
     "tale": "sanyou-t03",
-    "opening": "Count the places between mountains.",
+    "opening": "The short cut",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "sanyou-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "Count the places between mountains.",
-        "overlay": "Count the places between mountains."
+        "frame": "Open with the book cover.",
+        "voice": "A Flag in a Hurry",
+        "overlay": "The short cut"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 19",
         "art": "sanyou-t03",
-        "frame": "Green holds a tiny ridge near sunset while a folded ridge casts a shadow below.",
-        "voice": "Green makes one ridge from clay and one from paper. A bigger shadow changes the view.",
-        "overlay": "A mountain the light can climb"
+        "frame": "A penguin holds a tiny ridge near sunset while a folded ridge casts a shadow below.",
+        "voice": "“I shall be there in two steps,” called the Flag. “Then I shall wait for your second turn,” said the watchman. He sat down, took off his boots and found the Flag already beside him.",
+        "overlay": "Measure two steps"
       },
       {
-        "seconds": "10–15",
+        "seconds": "19 to 36",
         "art": "sanyou-t03b",
-        "frame": "Blue looks across a miniature relief of a wall, ridge and lit crossings.",
-        "voice": "Blue says “Did I add a crossing?”",
-        "overlay": "Did I add a crossing?"
+        "frame": "A penguin looks across a miniature relief of a wall, ridge and lit crossings.",
+        "voice": "Here are 156 places to stand in our version of the game. For this little race you need only three. The point where you start, the point you pass and the point where you stop. Put your boots on, watchman.",
+        "overlay": "Count the spaces between"
       },
       {
-        "seconds": "15–22",
+        "seconds": "36 to 44",
         "art": "sanyou-t03b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "Our digital reconstruction has 156 intersections. Its connections decide where paths exist.",
-        "overlay": "Count the meeting places"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "From home, how far does the Flag go on a clear path?",
+        "overlay": "From home, how far does the Flag go on a clear path?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "44 to 51",
         "art": "sanyou-hero",
         "frame": "Return to the hall.",
-        "voice": "Could you draw it without the hills?",
-        "overlay": "Could you draw it without the hills?"
+        "voice": "Two steps in one turn. The watchman counted steps when he should have counted turns.",
+        "overlay": "Two steps in one turn"
       }
     ],
     "sound": "Wind at the shutters, a pulley squeak, then a small chime.",
     "carousel": [
-      "Count the places between mountains.",
-      "Green makes one ridge from clay and one from paper. A bigger shadow changes the view.",
-      "Our digital reconstruction has 156 intersections. Its connections decide where paths exist.",
-      "Could you draw it without the hills?"
+      "A Flag in a Hurry",
+      "“I shall be there in two steps,” called the Flag. “Then I shall wait for your second turn,” said the watchman. He sat down, took off his boots and found the Flag already beside him.",
+      "Here are 156 places to stand in our version of the game. For this little race you need only three. The point where you start, the point you pass and the point where you stop. Put your boots on, watchman.",
+      "From home, how far does the Flag go on a clear path?",
+      "The watchman counted steps when he should have counted turns."
     ],
-    "caption": "San You Qi · FONSO reconstruction · Reconstruction. Green makes one ridge from clay and one from paper. A bigger shadow changes the view. Our digital reconstruction has 156 intersections. Its connections decide where paths exist. Could you draw it without the hills?",
-    "duration": 26
+    "caption": "San You Qi · A Flag in a Hurry\n\n“I shall be there in two steps,” called the Flag. “Then I shall wait for your second turn,” said the watchman. He sat down, took off his boots and found the Flag already beside him.\n\nHere are 156 places to stand in our version of the game. For this little race you need only three. The point where you start, the point you pass and the point where you stop. Put your boots on, watchman.\n\nFrom home, how far does the Flag go on a clear path?\n\nHow to play · Our edition. Lantern Harbor scenes are fiction.",
+    "duration": 51
   },
   {
     "tale": "sanyou-t04",
-    "opening": "A route made of string?",
+    "opening": "The mapmaker’s string",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "sanyou-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "A route made of string?",
-        "overlay": "A route made of string?"
+        "frame": "Open with the book cover.",
+        "voice": "A Road That Ends in Water",
+        "overlay": "The mapmaker’s string"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 19",
         "art": "sanyou-t04",
-        "frame": "Blue points along a painted landscape map beside a hanging lantern.",
-        "voice": "Through one window you see a sea. From the next, a wall comes into view.",
-        "overlay": "Water from one window"
+        "frame": "A penguin points along a painted landscape map beside a hanging lantern.",
+        "voice": "The mapmaker laid a string from one country to the next. “A fine straight road for a chariot,” he said. The youngest friend put a flipper on the map. “What about that bit of sea?”",
+        "overlay": "Find the water"
       },
       {
-        "seconds": "10–15",
+        "seconds": "19 to 37",
         "art": "sanyou-t04b",
-        "frame": "Green stretches a cord over a miniature ridge, wall and water basin.",
-        "voice": "Green says “My string went straight over!”",
-        "overlay": "My string went straight over!"
+        "frame": "A penguin stretches a cord over a miniature ridge, wall and water basin.",
+        "voice": "The mapmaker stretched his string over the water. The chariot stayed where it was. So he took up the string and found a longer route by land. A short road is of very little use to a traveller who cannot take it.",
+        "overlay": "The long way round"
       },
       {
-        "seconds": "15–22",
+        "seconds": "37 to 45",
         "art": "sanyou-t04b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "A string can cross the model easily. A piece needs a legal route in the selected edition.",
-        "overlay": "Read the edge first"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "The line continues across a sea crossing. Can the chariot follow it?",
+        "overlay": "The line continues across a sea crossing. Can the chariot follow it?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "45 to 52",
         "art": "sanyou-hero",
         "frame": "Return to the hall.",
-        "voice": "Which obstacle caught your eye first?",
-        "overlay": "Which obstacle caught your eye first?"
+        "voice": "No, find a land route. Terrain changes which lines a piece can follow.",
+        "overlay": "No, find a land route"
       }
     ],
     "sound": "Wind at the shutters, a pulley squeak, then a small chime.",
     "carousel": [
-      "A route made of string?",
-      "Through one window you see a sea. From the next, a wall comes into view.",
-      "A string can cross the model easily. A piece needs a legal route in the selected edition.",
-      "Which obstacle caught your eye first?"
+      "A Road That Ends in Water",
+      "The mapmaker laid a string from one country to the next. “A fine straight road for a chariot,” he said. The youngest friend put a flipper on the map. “What about that bit of sea?”",
+      "The mapmaker stretched his string over the water. The chariot stayed where it was. So he took up the string and found a longer route by land. A short road is of very little use to a traveller who cannot take it.",
+      "The line continues across a sea crossing. Can the chariot follow it?",
+      "Terrain changes which lines a piece can follow."
     ],
-    "caption": "San You Qi · FONSO reconstruction · Reconstruction. Through one window you see a sea. From the next, a wall comes into view. A string can cross the model easily. A piece needs a legal route in the selected edition. Which obstacle caught your eye first?",
-    "duration": 26
+    "caption": "San You Qi · A Road That Ends in Water\n\nThe mapmaker laid a string from one country to the next. “A fine straight road for a chariot,” he said. The youngest friend put a flipper on the map. “What about that bit of sea?”\n\nThe mapmaker stretched his string over the water. The chariot stayed where it was. So he took up the string and found a longer route by land. A short road is of very little use to a traveller who cannot take it.\n\nThe line continues across a sea crossing. Can the chariot follow it?\n\nHow to play · Our edition. Lantern Harbor scenes are fiction.",
+    "duration": 52
   },
   {
     "tale": "sanyou-t05",
-    "opening": "Remember a flash or a flutter?",
+    "opening": "Two ways out",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "sanyou-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "Remember a flash or a flutter?",
-        "overlay": "Remember a flash or a flutter?"
+        "frame": "Open with the book cover.",
+        "voice": "The Lantern at the Fork",
+        "overlay": "Two ways out"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 20",
         "art": "sanyou-t05",
-        "frame": "Green opens a pair of drawers in a twilight study.",
-        "voice": "One guest recalls a golden light. Another remembers something red catching in the breeze.",
-        "overlay": "Which light did you see?"
+        "frame": "A penguin opens a pair of drawers in a twilight study.",
+        "voice": "The watchman kept a lamp in one drawer and a scrap of flag cloth in another. Tonight he wanted Fire. Two slanting paths ran forward from its point. On one of them sat a friend eating his supper.",
+        "overlay": "Choose the lantern"
       },
       {
-        "seconds": "10–15",
+        "seconds": "20 to 36",
         "art": "sanyou-t05b",
-        "frame": "Blue folds a plain red pennant on a table beside a lamp.",
-        "voice": "Blue says “Can you name both with your eyes closed?”",
-        "overlay": "Can you name both with your eyes closed?"
+        "frame": "A penguin folds a plain red pennant on a table beside a lamp.",
+        "voice": "“Must I move my supper?” asked the friend. The watchman folded the Flag and put it back. “Stay where you are. There is still a path on the other side.” Find that path before the lantern goes out.",
+        "overlay": "Somewhere to sit"
       },
       {
-        "seconds": "15–22",
+        "seconds": "36 to 42",
         "art": "sanyou-t05b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "The lantern reminds us of Fire. The folding cloth reminds us of Flag. Both are story clues.",
-        "overlay": "Give the lights their names"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "Whose place must Fire leave alone?",
+        "overlay": "Whose place must Fire leave alone?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "42 to 49",
         "art": "sanyou-hero",
         "frame": "Return to the hall.",
-        "voice": "Invent a clue using sound alone.",
-        "overlay": "Invent a clue using sound alone."
+        "voice": "A friend’s occupied point. One occupied landing closes just that path. Try the other diagonal.",
+        "overlay": "A friend’s occupied point"
       }
     ],
     "sound": "Wind at the shutters, a pulley squeak, then a small chime.",
     "carousel": [
-      "Remember a flash or a flutter?",
-      "One guest recalls a golden light. Another remembers something red catching in the breeze.",
-      "The lantern reminds us of Fire. The folding cloth reminds us of Flag. Both are story clues.",
-      "Invent a clue using sound alone."
+      "The Lantern at the Fork",
+      "The watchman kept a lamp in one drawer and a scrap of flag cloth in another. Tonight he wanted Fire. Two slanting paths ran forward from its point. On one of them sat a friend eating his supper.",
+      "“Must I move my supper?” asked the friend. The watchman folded the Flag and put it back. “Stay where you are. There is still a path on the other side.” Find that path before the lantern goes out.",
+      "Whose place must Fire leave alone?",
+      "One occupied landing closes just that path. Try the other diagonal."
     ],
-    "caption": "San You Qi · FONSO discovery · Reconstruction. One guest recalls a golden light. Another remembers something red catching in the breeze. The lantern reminds us of Fire. The folding cloth reminds us of Flag. Both are story clues. Invent a clue using sound alone.",
-    "duration": 26
+    "caption": "San You Qi · The Lantern at the Fork\n\nThe watchman kept a lamp in one drawer and a scrap of flag cloth in another. Tonight he wanted Fire. Two slanting paths ran forward from its point. On one of them sat a friend eating his supper.\n\n“Must I move my supper?” asked the friend. The watchman folded the Flag and put it back. “Stay where you are. There is still a path on the other side.” Find that path before the lantern goes out.\n\nWhose place must Fire leave alone?\n\nHow to play · Our edition. Lantern Harbor scenes are fiction.",
+    "duration": 49
   },
   {
     "tale": "sanyou-t06",
-    "opening": "Three friends. Two bowls.",
+    "opening": "Soup at the observatory",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "sanyou-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "Three friends. Two bowls.",
-        "overlay": "Three friends. Two bowls."
+        "frame": "Open with the book cover.",
+        "voice": "The Third Bowl",
+        "overlay": "Soup at the observatory"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 21",
         "art": "sanyou-t06",
-        "frame": "Green appears in an observatory window over a steaming bowl with reflections on either side.",
-        "voice": "Supper is going cold in the observatory. Green can find only two places to eat.",
-        "overlay": "One place too few"
+        "frame": "A penguin appears in an observatory window over a steaming bowl with reflections on either side.",
+        "voice": "The cook set out three bowls and went up to watch the game. One friend had just lost his general. “Two bowls will do,” said the cook. “Wait,” said the player who had won the army. “I need his advice.”",
+        "overlay": "Look in the window"
       },
       {
-        "seconds": "10–15",
+        "seconds": "21 to 37",
         "art": "sanyou-t06b",
-        "frame": "Green holds a third steaming bowl outside a row of warm windows.",
-        "voice": "Green says “Who put a latch under the stars?”",
-        "overlay": "Who put a latch under the stars?"
+        "frame": "A penguin holds a third steaming bowl outside a row of warm windows.",
+        "voice": "“Why should I help you?” asked the third friend. “Because I have inherited a whole army of troubles and you know the way round that mountain.” The cook fetched the third bowl. It came back empty.",
+        "overlay": "A most useful neighbour"
       },
       {
-        "seconds": "15–22",
+        "seconds": "37 to 45",
         "art": "sanyou-t06b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "A chart swings aside. A third window opens on the valley and the friends finally see one another.",
-        "overlay": "The third window opens"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "What may stay on the board after a general is defeated?",
+        "overlay": "What may stay on the board after a general is defeated?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "45 to 53",
         "art": "sanyou-hero",
         "frame": "Return to the hall.",
-        "voice": "Who always saves you a seat?",
-        "overlay": "Who always saves you a seat?"
+        "voice": "Its surviving pieces under new command. Pieces can change hands, and knowing the terrain still matters.",
+        "overlay": "Its surviving pieces under new command"
       }
     ],
     "sound": "Wind at the shutters, a pulley squeak, then a small chime.",
     "carousel": [
-      "Three friends. Two bowls.",
-      "Supper is going cold in the observatory. Green can find only two places to eat.",
-      "A chart swings aside. A third window opens on the valley and the friends finally see one another.",
-      "Who always saves you a seat?"
+      "The Third Bowl",
+      "The cook set out three bowls and went up to watch the game. One friend had just lost his general. “Two bowls will do,” said the cook. “Wait,” said the player who had won the army. “I need his advice.”",
+      "“Why should I help you?” asked the third friend. “Because I have inherited a whole army of troubles and you know the way round that mountain.” The cook fetched the third bowl. It came back empty.",
+      "What may stay on the board after a general is defeated?",
+      "Pieces can change hands, and knowing the terrain still matters."
     ],
-    "caption": "San You Qi · Tonight in Lantern Harbor · Mascot fiction. Supper is going cold in the observatory. Green can find only two places to eat. A chart swings aside. A third window opens on the valley and the friends finally see one another. Who always saves you a seat?",
-    "duration": 26
+    "caption": "San You Qi · The Third Bowl\n\nThe cook set out three bowls and went up to watch the game. One friend had just lost his general. “Two bowls will do,” said the cook. “Wait,” said the player who had won the army. “I need his advice.”\n\n“Why should I help you?” asked the third friend. “Because I have inherited a whole army of troubles and you know the way round that mountain.” The cook fetched the third bowl. It came back empty.\n\nWhat may stay on the board after a general is defeated?\n\nFiction · A fireside tale. Lantern Harbor scenes are fiction.",
+    "duration": 53
   }
 ]

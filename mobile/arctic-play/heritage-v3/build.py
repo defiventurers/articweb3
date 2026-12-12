@@ -10,7 +10,7 @@ CERT='20d0b3350e4ce0db32b5df678dbaea4967de560ac4da59db0a57154213c7ec37'
 digest=lambda b:hashlib.sha256(b).hexdigest()
 def axml(data):
     # Same-length name in the string pool. Change only the typed android:versionCode attribute.
-    b=bytearray(change(data,'5.12.1'.encode('utf-16le'),'5.12.4'.encode('utf-16le')))
+    b=bytearray(change(data,'5.12.1'.encode('utf-16le'),'5.12.5'.encode('utf-16le')))
     pos=8; edits=0; u16=lambda i:struct.unpack_from('<H',b,i)[0]; u32=lambda i:struct.unpack_from('<I',b,i)[0]
     while pos<len(b):
         kind,head,sz=struct.unpack_from('<HHI',b,pos)
@@ -23,7 +23,7 @@ def axml(data):
                 idx=u32(attr+4)
                 if idx<len(resources) and resources[idx]==0x0101021b:
                     check(u32(attr+16)==121 and b[attr+15]==16,'Unexpected version code')
-                    struct.pack_into('<I',b,attr+16,124);edits+=1
+                    struct.pack_into('<I',b,attr+16,125);edits+=1
         pos+=sz
     check(edits==1,'Expected one versionCode')
     return bytes(b)
@@ -60,10 +60,10 @@ def build(args):
         with zipfile.ZipFile(apk) as z:
             check(z.testzip() is None and {n:z.read(n) for n in z.namelist()}==files,'Payload mismatch')
         def tree(p):return run(tool/'aapt2','dump','xmltree','--file','AndroidManifest.xml',p)
-        check(tree(apk)==tree(args.base).replace('5.12.1','5.12.4').replace('0x0101021b)=121','0x0101021b)=124'),'Unexpected XML change')
+        check(tree(apk)==tree(args.base).replace('5.12.1','5.12.5').replace('0x0101021b)=121','0x0101021b)=125'),'Unexpected XML change')
         badge=run(tool/'aapt2','dump','badging',apk)
-        check(all(n in badge for n in ("name='antarcticgaming.co.fonso' versionCode='124' versionName='5.12.4'","targetSdkVersion:'36'","minSdkVersion:'24'","application-label:'FONSO'")),'Identity check failed')
-        report=dict(version='5.12.4',code=124,baseSha256=BASE,unsignedSha256=digest(apk.read_bytes()),existingUnchanged=len(before)-len(changed),changed=sorted(changed),newWebP=111,sha256ByFile={n:digest(v) for n,v in files.items()})
+        check(all(n in badge for n in ("name='antarcticgaming.co.fonso' versionCode='125' versionName='5.12.5'","targetSdkVersion:'36'","minSdkVersion:'24'","application-label:'FONSO'")),'Identity check failed')
+        report=dict(version='5.12.5',code=125,baseSha256=BASE,unsignedSha256=digest(apk.read_bytes()),existingUnchanged=len(before)-len(changed),changed=sorted(changed),newWebP=111,sha256ByFile={n:digest(v) for n,v in files.items()})
         args.out.mkdir(parents=True)
         (args.out/'unsigned.apk').write_bytes(apk.read_bytes())
         (args.out/'build.json').write_text(json.dumps(report,indent=2)+'\n')

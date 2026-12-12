@@ -70,10 +70,10 @@ function arrange(id,title,state){
 }
 {
   const r=arrange('shogi-t05','Capture and return',shogi([[58,'red','silver'],[49,'blue','silver']]))
-  r.turn('Take Blue’s silver with your red silver.',a=>a.raw.from===58&&a.raw.to===49,'You now have a silver in hand. Blue will move its king.')
+  r.turn('Capture the other silver with your highlighted silver.',a=>a.raw.from===58&&a.raw.to===49,'You now have a silver in hand. Your rival will move the king.')
   r.auto(a=>a.raw.from===0)
-  r.turn('Blue has replied. Select your silver in hand and drop it on any marked square.',a=>a.source==='hand:silver'&&['29','33','56','60'].includes(a.target),
-    'The captured silver returns for Red, unpromoted.')
+  r.turn('Your rival has replied. Select your silver in hand and drop it on any marked square.',a=>a.source==='hand:silver'&&['29','33','56','60'].includes(a.target),
+    'The silver returns on your side, unpromoted.')
 }
 arrange('shogi-t09','The last rank',shogi([[13,'red','pawn']])).turn('Move the red pawn onto the last rank.',a=>a.raw.from===13&&a.raw.to===4&&a.promote,
   'The pawn promoted automatically. A pawn cannot move forward from the last rank.')
@@ -85,11 +85,11 @@ for(const [n,name,role] of [['04','A change of command','icebreaker'],['05','The
   assert.equal(r.state().turn,'red')
   const legal=moves('sanguo',r.state()).filter(a=>a.source.startsWith('piece:green-'))
   const unit=legal.find(a=>a.source.includes(role))||legal.at(-1)
-  r.turn('Red claimed Green’s army. Blue replied. Move the highlighted former Green unit for Red.',a=>a.source===unit.source,
-    'The red rim marks control. The unit still moves by its own rules.')
+  r.turn('You claimed an army. Your rival has replied. Move the highlighted piece you inherited.',a=>a.source===unit.source,
+    'The new rim marks your command. The unit still moves by its own rules.')
 }
-arrange('sanyou-t03','Advance the flag',e.create('sanyou')).turn('Send the red Flag two steps straight ahead.',a=>a.source==='piece:red-flag-1',
-  'The Flag has a clear two-step path from home.')
+arrange('sanyou-t03','Advance the flag',e.create('sanyou')).turn('Send your Flag two steps straight ahead.',a=>a.source==='piece:red-flag-1',
+  'The Flag has a clear two step path from home.')
 {
   const s=e.create('sanyou')
   const fire=a=>a.source==='piece:red-fire-1'
@@ -97,34 +97,34 @@ arrange('sanyou-t03','Advance the flag',e.create('sanyou')).turn('Send the red F
   arrange('sanyou-t05','One diagonal left',s).turn('An ally blocks one diagonal. Move the highlighted Fire piece along the other.',fire,
     'You found the clear diagonal and left your ally in place.')
 }
-arrange('sannin-t03','Which way is forward?',{...e.create('sannin'),turn:'green'}).turn('Choose either forward route for Green’s pawn.',a=>a.source==='piece:green-pawn-1',
-  'The pawn advances from Green’s edge of the hexagon.')
+arrange('sannin-t03','Which way is forward?',{...e.create('sannin'),turn:'green'}).turn('Find either forward route for the pawn in the gold ring.',a=>a.source==='piece:green-pawn-1',
+  'The pawn advances from your own edge of the hexagon.')
 {
   const s=e.create('sannin');s.alliance=['green','red'];s.pieces.find(p=>p.id.includes('red-king')).cell='1,0'
   const r=arrange('sannin-t04','Inside the Garden',s)
-  r.turn('Red and Green are allies. Move the red king into the central Garden.',a=>a.source.includes('king')&&a.target==='0,0',
+  r.turn('You have an ally. Move your king into the central Garden.',a=>a.source.includes('king')&&a.target==='0,0',
     'The king is in the Garden. The alliance keeps the game going.')
   assert.notEqual(r.state().outcome?.type,'garden')
 }
 {
   const y=lesson('yanyi','special')
   const r=arrange('yanyi-t04','Awaken the Han court',y.state)
-  r.turn('Use Red’s horse to activate the Han court.',a=>a.id===y.legal[0].id,'Han joins Red. The other kingdoms become allies.')
+  r.turn('Use your horse to take the Han Emperor.',a=>a.id===y.legal[0].id,'The other Han pieces now follow you. The other kingdoms become allies.')
   assert.equal(r.state().hanOwner,'red')
   const s={...r.state(),turn:'red'}
   const unit=e.actions('yanyi',s).find(a=>a.source.startsWith('piece:han-chariot'))
-  arrange('yanyi-t05','Two banners, one turn',s).turn('On Red’s next turn, move a Han chariot along a marked route.',a=>a.source===unit.source,
-    'Red controls the chariot. Its Han identity remains.')
+  arrange('yanyi-t05','Two banners, one turn',s).turn('It is your turn again. Move a Han chariot along a marked route.',a=>a.source===unit.source,
+    'You control the chariot. Its Han identity remains.')
 }
 {
   const s=ct.createInitialState();assert.equal(s.rulesProfile,'youtuber_rules')
-  arrange('co-tu-lenh-t05','A clear path',s).turn('Practice rules · Move the red Commander one point to the right.',a=>a.source==='red-01'&&a.kind==='move'&&a.target==='7,0',
+  arrange('co-tu-lenh-t05','A clear path',s).turn('Move your Commander one point to the right.',a=>a.source==='red-01'&&a.kind==='move'&&a.target==='7,0',
     'That point is reachable. An empty diagonal alone does not make a legal move.')
   const r=arrange('co-tu-lenh-t06','Travel together',ct.createInitialState())
-  r.turn('Practice rules · Move the highlighted piece onto its friendly carrier.',a=>a.source==='red-15'&&a.kind==='embark'&&a.target==='2,3',
-    'The gold dot marks a passenger. Blue will reply.')
+  r.turn('Move the highlighted piece onto its friendly carrier.',a=>a.source==='red-15'&&a.kind==='embark'&&a.target==='2,3',
+    'The gold dot marks a passenger. Your rival will reply.')
   r.auto(a=>a.source==='blue-01'&&a.kind==='move')
-  r.turn('Blue has replied. Advance the carrier by one point.',a=>a.source==='red-10'&&a.kind==='move'&&a.target==='2,4',
+  r.turn('Your rival has replied. Advance the carrier by one point.',a=>a.source==='red-10'&&a.kind==='move'&&a.target==='2,4',
     'Both pieces reached the new point together.')
   assert(r.state().pieces.some(p=>p.id==='red-15'&&p.carrier==='red-10'&&p.x===2&&p.y===4))
 }
@@ -135,8 +135,8 @@ arrange('sannin-t03','Which way is forward?',{...e.create('sannin'),turn:'green'
   const v=arrange('shanshui-t05','The second army',sh.createInitialState({controlMode:'two'}))
   v.auto();v.auto();assert.equal(v.state().turn,'purple');assert.equal(sh.controllingSeat(v.state()),'red')
   const u=moves('shanshui',v.state()).find(a=>a.source.startsWith('purple-'))
-  v.turn('Two players · Red and Blue have moved. Take Purple’s turn as the Red player.',a=>a.source===u.source,
-    'Red and Purple share a player here. Four-player seats stay separate.')
+  v.turn('Two armies have moved. Now take your turn in the lower left corner.',a=>a.source===u.source,
+    'You control both opposite corners here. With four players each gets one corner.')
 }
 assert.deepEqual(Object.keys(drills).sort(),cases.map(c=>c.tale).sort())
 process.stdout.write(JSON.stringify({boards,drills}))

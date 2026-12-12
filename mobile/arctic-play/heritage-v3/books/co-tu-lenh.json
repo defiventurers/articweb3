@@ -5,18 +5,18 @@
   "tales": [
     {
       "id": "co-tu-lenh-t01",
-      "title": "A writer puts down his pen",
-      "navTitle": "A writer puts down his pen",
-      "date": "2010 recognition",
-      "dateKind": "historical event",
+      "title": "The Writer Who Packed a Sea",
+      "navTitle": "Việt Nam",
+      "date": "16 November 2010",
+      "dateKind": "A modern game",
       "dateContext": "The sports authority records recognition in November 2010.",
-      "label": "Documented history",
+      "label": "A modern game",
       "chapters": [
         {
           "id": "co-tu-lenh-t01-p01",
-          "title": "The author and the game",
-          "text": "Blue is sorting the Harbor's shelves. Where should a game by a Vietnamese writer go? Nguyễn Quý Hải was a writer and a colonel, and he created Cờ Tư Lệnh. A Vietnamese sports authority records official recognition of his work on 16 November 2010.",
-          "alt": "Blue sets a pen beside a closed game case on a round table.",
+          "title": "A story with two authors",
+          "text": "A writer puts down his pen. He packs a coast, a river and a little boat into a wooden case. Then he shuts the lid. “Who writes the ending?” you ask. The answer is waiting in the two empty chairs.",
+          "alt": "A penguin sets a pen beside a closed game case on a round table.",
           "image": "assets/heritage/co-tu-lenh/co-tu-lenh-t01.webp",
           "assetId": "co-tu-lenh-t01",
           "claimIds": [
@@ -28,13 +28,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "pengu"
-          ]
+          ],
+          "clue": {
+            "name": "Open the wooden case",
+            "x": 62,
+            "y": 57,
+            "note": "Cờ Tư Lệnh is Vietnamese Commander Chess. Two players decide what happens on a board that includes both land and sea."
+          }
         },
         {
           "id": "co-tu-lenh-t01-p02",
-          "title": "Open the box instead",
-          "text": "The title is commonly rendered Commander Chess. Imagine opening a box expecting the familiar outline of a horse and finding pieces representing a modern world of land, air and sea. The author's subject is part of the game. The two players at the table supply its decisions.",
-          "alt": "Blue opens a case containing a boat, paper glider and curved land model.",
+          "title": "An ending for every game",
+          "text": "Nguyễn Quý Hải was a Vietnamese writer and a colonel. He created this game, and his work received official recognition in 2010. Sit opposite a friend. You each have a Commander to keep safe. The rest of the story is yours to write.",
+          "alt": "A penguin opens a case containing a boat, paper glider and curved land model.",
           "image": "assets/heritage/co-tu-lenh/co-tu-lenh-t01b.webp",
           "assetId": "co-tu-lenh-t01b",
           "claimIds": [
@@ -48,44 +54,50 @@
             "pengu"
           ],
           "question": {
-            "question": "Who created Cờ Tư Lệnh?",
+            "question": "What makes the little boat at home on this board?",
             "answers": [
-              "Nguyễn Quý Hải.",
-              "An anonymous ancient court."
+              "A strip of sea",
+              "A row of ordinary chess squares"
             ],
             "correctIndex": 0,
-            "success": "Vietnam’s sports authority identifies the writer and colonel as creator.",
-            "retry": "Look again. The sports authority records recognition in November 2010."
+            "success": "The coastline matters to play. Different pieces belong on different parts of the board.",
+            "retry": "Think of what the writer packed beside the river."
           }
         }
       ],
       "evidence": {
-        "summary": "The sports authority records recognition in November 2010.",
+        "summary": "The coastline matters to play. Different pieces belong on different parts of the board.",
         "sources": [
           {
             "sourceId": "VN",
             "label": "Vietnam sports authority, profile of Nguyễn Quý Hải",
             "url": "https://tdtt.gov.vn/the-thao-trong-nuoc/id/14113/nguoi-thoi-hon-dat-nuoc-vao-co-tu-lenh",
             "locator": "19 January 2013, introduction, photograph caption and recognition date"
+          },
+          {
+            "sourceId": "PLAY",
+            "label": "FONSO practice rules",
+            "locator": "Cờ Tư Lệnh · How to Play",
+            "url": ""
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "co-tu-lenh-t02",
-      "title": "The little audience",
-      "navTitle": "The little audience",
-      "date": "January 2013 report",
-      "dateKind": "historical event",
+      "title": "A Lesson on a Little Stool",
+      "navTitle": "Việt Nam",
+      "date": "January 2013",
+      "dateKind": "A reported lesson",
       "dateContext": "A 2013 report depicts the author introducing the game to children.",
-      "label": "Documented history",
+      "label": "A reported lesson",
       "chapters": [
         {
           "id": "co-tu-lenh-t02-p01",
-          "title": "Be small enough to ask",
-          "text": "A January 2013 article shows Nguyễn Quý Hải introducing the game to children. In the Harbor, Green has a question small enough to get the whole lesson going. “If I know the name of a piece, do I know everything it can do?”",
-          "alt": "Green leans from a small stool toward a wooden boat model.",
+          "title": "Small enough to see",
+          "text": "A photograph in a Vietnamese article shows Nguyễn Quý Hải introducing the game to children. At Lantern Harbor our smallest pupil climbed on a stool to see. He studied the boat for a long time. “Is there room for me?”",
+          "alt": "A penguin leans from a small stool toward a wooden boat model.",
           "image": "assets/heritage/co-tu-lenh/co-tu-lenh-t02.webp",
           "assetId": "co-tu-lenh-t02",
           "claimIds": [
@@ -97,13 +109,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "abster"
-          ]
+          ],
+          "clue": {
+            "name": "Look inside the boat",
+            "x": 70,
+            "y": 56,
+            "note": "Some pieces in our practice game can travel aboard another. The name for the piece that takes them along is a carrier."
+          }
         },
         {
           "id": "co-tu-lenh-t02-p02",
-          "title": "Start by listening",
-          "text": "A name gives the players a place to start. The person teaching still has to explain what the piece may do on this particular board. Green puts away the big pointer, pulls a little stool up to the table, and waits for the answer.",
-          "alt": "Green reaches towards a small stool beside a box of teaching props.",
+          "title": "One point, two travellers",
+          "text": "Usually a friendly piece already sitting on a point means you must stop elsewhere. A suitable carrier is a lovely exception. A passenger can board it. The pupil pulled his stool a little closer. “Show me that again.”",
+          "alt": "A penguin reaches towards a small stool beside a box of teaching props.",
           "image": "assets/heritage/co-tu-lenh/co-tu-lenh-t02b.webp",
           "assetId": "co-tu-lenh-t02b",
           "claimIds": [
@@ -117,44 +135,50 @@
             "abster"
           ],
           "question": {
-            "question": "Who appears in the teaching scene described in January 2013?",
+            "question": "What makes it possible for two friendly pieces to share this point?",
             "answers": [
-              "Children learning from the creator",
-              "The eight contestants at a later event"
+              "One can carry the other",
+              "They arrived on the same turn"
             ],
             "correctIndex": 0,
-            "success": "The profile shows an introduction to children. The contest was a separate event.",
-            "retry": "Look again. The profile shows an introduction to children. The contest was a separate event."
+            "success": "A permitted passenger may board its carrier. Friendship alone is not enough.",
+            "retry": "The pupil was looking for a seat on the boat."
           }
         }
       ],
       "evidence": {
-        "summary": "A 2013 report depicts the author introducing the game to children.",
+        "summary": "A permitted passenger may board its carrier. Friendship alone is not enough. This example follows the FONSO practice rules, which are under review.",
         "sources": [
           {
             "sourceId": "VN",
             "label": "Vietnam sports authority, profile of Nguyễn Quý Hải",
             "url": "https://tdtt.gov.vn/the-thao-trong-nuoc/id/14113/nguoi-thoi-hon-dat-nuoc-vao-co-tu-lenh",
             "locator": "19 January 2013, introduction, photograph caption and recognition date"
+          },
+          {
+            "sourceId": "PLAY",
+            "label": "FONSO practice rules",
+            "locator": "Cờ Tư Lệnh · How to Play",
+            "url": ""
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "co-tu-lenh-t03",
-      "title": "Eight people, four groups",
-      "navTitle": "Eight people, four groups",
-      "date": "30 April 2013 event",
-      "dateKind": "historical event",
+      "title": "Eight Coats and Two Stools",
+      "navTitle": "Việt Nam",
+      "date": "30 April 2013",
+      "dateKind": "A school contest",
       "dateContext": "The school records eight participants on 30 April 2013.",
-      "label": "Documented history",
+      "label": "A school contest",
       "chapters": [
         {
           "id": "co-tu-lenh-t03-p01",
-          "title": "The room fills up",
-          "text": "Later that year a Vietnamese school reported a Commander Chess contest. Eight participants represented four groups at an event on 30 April. Red runs his flipper along the row of imaginary coat pegs in the Harbor. Eight coats on the wall is already quite a crowd.",
-          "alt": "Red sets two wooden stools in a room with coats on pegs.",
+          "title": "The caretaker’s sums",
+          "text": "Eight contestants came from four groups to a school contest in Việt Nam in 2013. In our telling, a caretaker heard the number eight and fetched eight stools for a single board. The door would hardly shut.",
+          "alt": "A penguin sets two wooden stools in a room with coats on pegs.",
           "image": "assets/heritage/co-tu-lenh/co-tu-lenh-t03.webp",
           "assetId": "co-tu-lenh-t03",
           "claimIds": [
@@ -166,13 +190,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "retsba"
-          ]
+          ],
+          "clue": {
+            "name": "Arrange the stools",
+            "x": 50,
+            "y": 70,
+            "note": "Two players sit at one board. How many boards would you want if all eight contestants played at once?"
+          }
         },
         {
           "id": "co-tu-lenh-t03-p02",
-          "title": "Two at a table",
-          "text": "A competition can bring a roomful of people together while the game itself gives decisions to two players. Close your eyes and picture the sound of a small gathering. Coats shifting, a stool scraping, one piece set down, then an entire room waiting for an answer.",
-          "alt": "Blue stands in a room facing two stools beneath a large harbor window.",
+          "title": "Room to breathe",
+          "text": "Two at this board. Two at the next. Two more by the window and two by the door. Four boards would do it. That is our seating plan. The school report gives us the eight contestants, and a crowd who came to cheer.",
+          "alt": "A penguin stands in a room facing two stools beneath a large harbor window.",
           "image": "assets/heritage/co-tu-lenh/co-tu-lenh-t03b.webp",
           "assetId": "co-tu-lenh-t03b",
           "claimIds": [
@@ -186,44 +216,50 @@
             "pengu"
           ],
           "question": {
-            "question": "How many people were reported in the April 2013 contest?",
+            "question": "You have eight players and three boards. How many players must wait?",
             "answers": [
-              "Four",
-              "Eight"
+              "Two",
+              "Four"
             ],
-            "correctIndex": 1,
-            "success": "The eight participants represented four groups.",
-            "retry": "Look again. The eight participants represented four groups."
+            "correctIndex": 0,
+            "success": "Three boards seat six players. Two are waiting for their turn.",
+            "retry": "Put a pair at each board before you count the players left over."
           }
         }
       ],
       "evidence": {
-        "summary": "The school records eight participants on 30 April 2013.",
+        "summary": "Three boards seat six players. Two are waiting for their turn.",
         "sources": [
           {
             "sourceId": "VNCON",
             "label": "Trường Đại học Chính trị, Cờ tư lệnh",
             "url": "https://daihocchinhtri.edu.vn/vi/tuoi-tre-sang-tao/Co-tu-lenh/",
             "locator": "Event account, 30 April 2013, eight participants from four groups"
+          },
+          {
+            "sourceId": "PLAY",
+            "label": "FONSO practice rules",
+            "locator": "Cờ Tư Lệnh · How to Play",
+            "url": ""
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "co-tu-lenh-t04",
-      "title": "An invitation by the lake",
-      "navTitle": "An invitation by the lake",
-      "date": "30 September 2018 programme",
-      "dateKind": "publication",
-      "dateContext": "The 2018 programme announces four friendly tables. It gives no match results.",
-      "label": "Written record",
+      "title": "The Bicycle That Missed Lunch",
+      "navTitle": "Hà Nội",
+      "date": "30 September 2018",
+      "dateKind": "A public event",
+      "dateContext": "A club report describes friendly games at four tables by Hồ Gươm on 30 September 2018.",
+      "label": "A public event",
       "chapters": [
         {
           "id": "co-tu-lenh-t04-p01",
-          "title": "A game on the walking street",
-          "text": "A 2018 programme for Hồ Gươm in Hà Nội advertised an introduction by Nguyễn Quý Hải and friendly play at four tables. Blue likes the scale of that invitation. You could be out for a walk and find yourself looking over somebody's shoulder at a new game.",
-          "alt": "Blue raises a striped awning beside a waterside bicycle and small stools.",
+          "title": "Only a minute",
+          "text": "On a Sunday by Hồ Gươm in Hà Nội, Nguyễn Quý Hải introduced his game to the people strolling past. Visitors played friendly games at four tables. Now imagine a cyclist who stopped to watch for just one minute.",
+          "alt": "A penguin raises a striped awning beside a waterside bicycle and small stools.",
           "image": "assets/heritage/co-tu-lenh/co-tu-lenh-t04.webp",
           "assetId": "co-tu-lenh-t04",
           "claimIds": [
@@ -235,13 +271,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "pengu"
-          ]
+          ],
+          "clue": {
+            "name": "Raise the awning",
+            "x": 72,
+            "y": 30,
+            "note": "A club report describes visitors on the walking street taking seats at the boards. The cyclist belongs to our story."
+          }
         },
         {
           "id": "co-tu-lenh-t04-p02",
-          "title": "Read the programme carefully",
-          "text": "An announcement tells us what the organisers invited people to see. It leaves out the part Green most wants to know. Who stopped walking? Who stayed for another game? At Lantern Harbor we can imagine those passers-by, while the programme keeps its own place in the record.",
-          "alt": "Green pauses with a bicycle by a warmly lit game table.",
+          "title": "The second minute",
+          "text": "In the first minute the cyclist saw a piece board a boat. In the second he saw the boat move away, passenger and all. He leant his bicycle against the rail. At lunchtime the bicycle was still waiting. The cyclist had found a chair.",
+          "alt": "A penguin pauses with a bicycle by a warmly lit game table.",
           "image": "assets/heritage/co-tu-lenh/co-tu-lenh-t04b.webp",
           "assetId": "co-tu-lenh-t04b",
           "claimIds": [
@@ -255,44 +297,50 @@
             "abster"
           ],
           "question": {
-            "question": "What did the 2018 Hồ Gươm programme document?",
+            "question": "When the boat moved, what happened to the passenger?",
             "answers": [
-              "The exact result of every game.",
-              "An invitation to an introduction and friendly play."
+              "The passenger stayed behind",
+              "The passenger travelled too"
             ],
             "correctIndex": 1,
-            "success": "A programme describes a planned gathering. It cannot establish an individual game result.",
-            "retry": "Look again. The 2018 programme announces four friendly tables. It gives no match results."
+            "success": "The carrier brings its passenger along. You can try this in the last tale.",
+            "retry": "Picture the piece already sitting aboard."
           }
         }
       ],
       "evidence": {
-        "summary": "The 2018 programme announces four friendly tables. It gives no match results.",
+        "summary": "The carrier brings its passenger along. You can try this in the last tale.",
         "sources": [
           {
             "sourceId": "VNL",
             "label": "Hồ Gươm programme, edition 74",
             "url": "https://saigonchess.org.vn/news/kydaihoguom74",
             "locator": "30 September 2018, opening section and four proposed friendly tables"
+          },
+          {
+            "sourceId": "PLAY",
+            "label": "FONSO practice rules",
+            "locator": "Cờ Tư Lệnh · How to Play",
+            "url": ""
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "co-tu-lenh-t05",
-      "title": "A coastline on the table",
-      "navTitle": "A coastline on the table",
-      "date": "FONSO practice reconstruction",
-      "dateKind": "modern edition",
+      "title": "The Map on the Table",
+      "navTitle": "Lantern Harbor",
+      "date": "Practice rules",
+      "dateKind": "How to play",
       "dateContext": "The selected practice reconstruction is under rules review.",
-      "label": "Reconstruction",
+      "label": "How to play",
       "chapters": [
         {
           "id": "co-tu-lenh-t05-p01",
-          "title": "Look at the water",
-          "text": "Blue points to the water in this practice edition. The coast and river give the board a character of its own. Units have different roles. If a player asks exactly how to carry a piece or resolve a capture, the edition and its rules matter.",
-          "alt": "Blue traces a cloth coastline with a small boat and bridge.",
+          "title": "The shore is part of the game",
+          "text": "The mapmaker cut a winding coast out of cloth. “Pretty,” said the captain. “Now take it away so we can play.” The mapmaker laughed. “Take it away and how will you know where the boat can go?”",
+          "alt": "A penguin traces a cloth coastline with a small boat and bridge.",
           "image": "assets/heritage/co-tu-lenh/co-tu-lenh-t05.webp",
           "assetId": "co-tu-lenh-t05",
           "claimIds": [
@@ -304,13 +352,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "pengu"
-          ]
+          ],
+          "clue": {
+            "name": "Trace the coast",
+            "x": 62,
+            "y": 71,
+            "note": "This board has eleven columns and twelve rows of points. The lines, their meeting places and the terrain all matter."
+          }
         },
         {
           "id": "co-tu-lenh-t05-p02",
-          "title": "Keep your place",
-          "text": "“How many places?” asks Red, carrying stools down to the model. “Two,” says Blue. There are three landscapes to notice, though. A paper glider casts its shadow across the land and the sea. The exact routes in this practice edition are still under review.",
-          "alt": "Red studies picture cards showing a boat and aircraft beside a cloth coastline.",
+          "title": "An empty place",
+          "text": "The captain chose his Commander and pointed to an empty spot on the slant. No move. He tried the clear point directly beside it. There! An empty place is an invitation. The piece still has to know how to get there.",
+          "alt": "A penguin studies picture cards showing a boat and aircraft beside a cloth coastline.",
           "image": "assets/heritage/co-tu-lenh/co-tu-lenh-t05b.webp",
           "assetId": "co-tu-lenh-t05b",
           "claimIds": [
@@ -324,19 +378,19 @@
             "retsba"
           ],
           "question": {
-            "question": "What is the status of this edition in FONSO?",
+            "question": "Which point should you try with the Commander here?",
             "answers": [
-              "Practice reconstruction under review",
-              "All routes independently confirmed"
+              "The diagonal point",
+              "The clear point beside it"
             ],
-            "correctIndex": 0,
-            "success": "A coastline is visible in the model. The exact legal routes still require rules review.",
-            "retry": "Look again. A coastline is visible in the model. The exact legal routes still require rules review."
+            "correctIndex": 1,
+            "success": "In this position the Commander can step straight to the side. Try it on the board.",
+            "retry": "Trace the line straight across from the Commander."
           }
         }
       ],
       "evidence": {
-        "summary": "The selected practice reconstruction is under rules review.",
+        "summary": "In this position the Commander can step straight to the side. Try it on the board. This example follows the FONSO practice rules, which are under review.",
         "sources": [
           {
             "sourceId": "CAT",
@@ -345,23 +399,23 @@
             "locator": "Cờ Tư Lệnh"
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "co-tu-lenh-t06",
-      "title": "The case comes home",
-      "navTitle": "The case comes home",
-      "date": "Tonight in Lantern Harbor",
-      "dateKind": "modern edition",
+      "title": "The Fare Home",
+      "navTitle": "Lantern Harbor",
+      "date": "A waterside tale",
+      "dateKind": "Fiction",
       "dateContext": "Original Lantern Harbor fiction.",
-      "label": "Mascot fiction",
+      "label": "Fiction",
       "chapters": [
         {
           "id": "co-tu-lenh-t06-p01",
-          "title": "The missing sound",
-          "text": "After the last guest leaves, Green closes the carrying case. It gives a small rattle. Something has slipped loose inside. He opens the lid under the street lamp. A little wooden boat is resting on its side beside the folded cloth.",
-          "alt": "Green wraps a small boat inside a lined case, stools behind.",
+          "title": "One fare or two?",
+          "text": "At dusk a passenger stepped aboard the little boat. The ferryman asked for two fares. “One for you and one for the little fellow you left on the bank.” The passenger looked back. There was nobody there.",
+          "alt": "A penguin wraps a small boat inside a lined case, stools behind.",
           "image": "assets/heritage/co-tu-lenh/co-tu-lenh-t06.webp",
           "assetId": "co-tu-lenh-t06",
           "claimIds": [
@@ -373,13 +427,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "abster"
-          ]
+          ],
+          "clue": {
+            "name": "Unwrap the boat",
+            "x": 47,
+            "y": 68,
+            "note": "In the practice position you can put the passenger aboard. A small dot will remind you that somebody is travelling inside."
+          }
         },
         {
           "id": "co-tu-lenh-t06-p02",
-          "title": "An invitation for tomorrow",
-          "text": "Green folds the cloth around the boat and closes the lid again. This time there is only the click of the catch. At the door he stops, comes back and sets out two stools for morning. A stranger will know where to sit.",
-          "alt": "Blue pauses near two stools by a closed waterside shop as a bicycle casts its shadow.",
+          "title": "The empty landing",
+          "text": "“You counted me where I was and where I am,” said the passenger. The ferryman refunded one fare. Now try the journey. Put the passenger aboard, wait for the other player to reply, then move the boat. Look back at the empty bank.",
+          "alt": "A penguin pauses near two stools by a closed waterside shop as a bicycle casts its shadow.",
           "image": "assets/heritage/co-tu-lenh/co-tu-lenh-t06b.webp",
           "assetId": "co-tu-lenh-t06b",
           "claimIds": [
@@ -393,30 +453,36 @@
             "pengu"
           ],
           "question": {
-            "question": "What stopped the case from rattling?",
+            "question": "How many places does this passenger occupy after the boat moves?",
             "answers": [
-              "A folded cloth around the boat",
-              "Two stools set outside"
+              "Two, the bank and the boat",
+              "One, aboard the boat"
             ],
-            "correctIndex": 0,
-            "success": "The cloth held the model still. The stools were an invitation.",
-            "retry": "Look again. The cloth held the model still. The stools were an invitation."
+            "correctIndex": 1,
+            "success": "The passenger has travelled. The starting point keeps no extra copy.",
+            "retry": "The ferryman’s mistake was counting one traveller twice."
           }
         }
       ],
       "evidence": {
-        "summary": "Original Lantern Harbor fiction.",
+        "summary": "The passenger has travelled. The starting point keeps no extra copy. This example follows the FONSO practice rules, which are under review.",
         "sources": [
           {
             "sourceId": "FIC",
             "label": "Original Lantern Harbor fiction",
             "url": "",
-            "locator": "The case comes home"
+            "locator": "The Fare Home"
+          },
+          {
+            "sourceId": "PLAY",
+            "label": "FONSO practice rules",
+            "locator": "Cờ Tư Lệnh · How to Play",
+            "url": ""
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     }
   ],
-  "heroAlt": "Blue opens a wooden case at a waterside table with a bicycle reflected in the lid."
+  "heroAlt": "A penguin opens a wooden case at a waterside table with a bicycle reflected in the lid."
 }

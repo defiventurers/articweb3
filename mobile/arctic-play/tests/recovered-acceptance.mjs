@@ -24,6 +24,7 @@ const versions={
  '7e2e25a06577262bd2cfba8ff753a0e1608f3df6037aa6bcda2afbb74bd0081f':'5.11.2',
 };
 const migration=true;
+versions['86ccbd88ebafd4214e2cb920e09e9a90a7107aa6d1b642689c4eee84526087b1']='5.12.5';
 versions['345bfd6a68f47b71943e11f4f1a59166c6247ff96e560897ea731ef0e47d9a80']='5.12.4';
 versions['79725d99c2a876b6823f374b74197c6bd668210892faaa680f867f5e2431faf3']='5.12.1';
 versions['4c43de24fb9d7582e59ec076154ccab358bc72f9855a020d285a8a5167bd8f36']='5.12.3';
@@ -65,15 +66,15 @@ const previous=process.env.FONSO_UPGRADE_FROM;
 const initialSource=previous?fs.readFileSync(path.join(previous,'app.js'),'utf8'):source;
 const initialVersion=versions[sha(initialSource)];
 if(previous){
- assert.equal(versions[appHash],'5.12.4');
- assert.ok(['5.12.1','5.12.2','5.12.3'].includes(initialVersion));
+ assert.ok(['5.12.4','5.12.5'].includes(versions[appHash]));
+ assert.ok(['5.12.1','5.12.2','5.12.3','5.12.4'].includes(initialVersion));
  for(const name of ['local-transfer.js',...Object.keys(expectedWorkers)]){
    assert.equal(sha(fs.readFileSync(path.join(previous,name))),sha(fs.readFileSync(path.join(assets,name))),name);
  }
 }
 function open({stored={},signedIn=true,unavailable=false,scenario='',script=source}={}){
  const nativeVersion=versions[sha(script)];
- const nativeCode={'5.12.1':121,'5.12.2':122,'5.12.3':123,'5.12.4':124}[nativeVersion];
+ const nativeCode={'5.12.1':121,'5.12.2':122,'5.12.3':123,'5.12.4':124,'5.12.5':125}[nativeVersion];
  const errors=[],requests=[],workerRequests=[],authOpens=[];
  const virtualConsole=new VirtualConsole();
  virtualConsole.on('jsdomError',error=>errors.push(error.message));
@@ -263,8 +264,8 @@ try{
  assert.equal(login.w.localStorage.getItem('arctic-play.v1.auth-handoff'),'null');
  checks.push('Unsigned app stays gated; mocked Para PKCE handoff and duplicate native callbacks establish exactly one fixture session.');
 
- if(versions[appHash]==='5.12.4'){
-  if(previous){
+ if(['5.12.4','5.12.5'].includes(versions[appHash])){
+  if(previous && initialVersion!=='5.12.4'){
    const older=open({signedIn:false,scenario:'pause',script:initialSource});
    try{
     const ready=()=>containing(older.d,'Sign in or create account');

@@ -1,302 +1,308 @@
 [
   {
     "tale": "co-tu-lenh-t01",
-    "opening": "A writer closes his notebook.",
+    "opening": "A story with two authors",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "co-tu-lenh-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "A writer closes his notebook.",
-        "overlay": "A writer closes his notebook."
+        "frame": "Open with the book cover.",
+        "voice": "The Writer Who Packed a Sea",
+        "overlay": "A story with two authors"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 21",
         "art": "co-tu-lenh-t01",
-        "frame": "Blue sets a pen beside a closed game case on a round table.",
-        "voice": "Nguyễn Quý Hải created a Vietnamese board game called Cờ Tư Lệnh. Open the case.",
-        "overlay": "The author and the game"
+        "frame": "A penguin sets a pen beside a closed game case on a round table.",
+        "voice": "A writer puts down his pen. He packs a coast, a river and a little boat into a wooden case. Then he shuts the lid. “Who writes the ending?” you ask. The answer is waiting in the two empty chairs.",
+        "overlay": "Open the wooden case"
       },
       {
-        "seconds": "10–15",
+        "seconds": "21 to 39",
         "art": "co-tu-lenh-t01b",
-        "frame": "Blue opens a case containing a boat, paper glider and curved land model.",
-        "voice": "Blue says “Where does the sea go?”",
-        "overlay": "Where does the sea go?"
+        "frame": "A penguin opens a case containing a boat, paper glider and curved land model.",
+        "voice": "Nguyễn Quý Hải was a Vietnamese writer and a colonel. He created this game, and his work received official recognition in 2010. Sit opposite a friend. You each have a Commander to keep safe. The rest of the story is yours to write.",
+        "overlay": "An ending for every game"
       },
       {
-        "seconds": "15–22",
+        "seconds": "39 to 46",
         "art": "co-tu-lenh-t01b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "A sports profile records official recognition in November 2010. The game is also known as Commander Chess.",
-        "overlay": "Open the box instead"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "What makes the little boat at home on this board?",
+        "overlay": "What makes the little boat at home on this board?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "46 to 55",
         "art": "co-tu-lenh-hero",
         "frame": "Return to the hall.",
-        "voice": "What would you ask its creator?",
-        "overlay": "What would you ask its creator?"
+        "voice": "A strip of sea. The coastline matters to play. Different pieces belong on different parts of the board.",
+        "overlay": "A strip of sea"
       }
     ],
     "sound": "A case opens, water laps the quay and a stool scrapes the floor.",
     "carousel": [
-      "A writer closes his notebook.",
-      "Nguyễn Quý Hải created a Vietnamese board game called Cờ Tư Lệnh. Open the case.",
-      "A sports profile records official recognition in November 2010. The game is also known as Commander Chess.",
-      "What would you ask its creator?"
+      "The Writer Who Packed a Sea",
+      "A writer puts down his pen. He packs a coast, a river and a little boat into a wooden case. Then he shuts the lid. “Who writes the ending?” you ask. The answer is waiting in the two empty chairs.",
+      "Nguyễn Quý Hải was a Vietnamese writer and a colonel. He created this game, and his work received official recognition in 2010. Sit opposite a friend. You each have a Commander to keep safe. The rest of the story is yours to write.",
+      "What makes the little boat at home on this board?",
+      "The coastline matters to play. Different pieces belong on different parts of the board."
     ],
-    "caption": "Cờ Tư Lệnh · 2010 recognition · Documented history. Nguyễn Quý Hải created a Vietnamese board game called Cờ Tư Lệnh. Open the case. A sports profile records official recognition in November 2010. The game is also known as Commander Chess. What would you ask its creator?",
-    "duration": 26
+    "caption": "Cờ Tư Lệnh · The Writer Who Packed a Sea\n\nA writer puts down his pen. He packs a coast, a river and a little boat into a wooden case. Then he shuts the lid. “Who writes the ending?” you ask. The answer is waiting in the two empty chairs.\n\nNguyễn Quý Hải was a Vietnamese writer and a colonel. He created this game, and his work received official recognition in 2010. Sit opposite a friend. You each have a Commander to keep safe. The rest of the story is yours to write.\n\nWhat makes the little boat at home on this board?\n\nA modern game · 16 November 2010. Lantern Harbor scenes are fiction.",
+    "duration": 55
   },
   {
     "tale": "co-tu-lenh-t02",
-    "opening": "What would a child ask first?",
+    "opening": "Small enough to see",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "co-tu-lenh-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "What would a child ask first?",
-        "overlay": "What would a child ask first?"
+        "frame": "Open with the book cover.",
+        "voice": "A Lesson on a Little Stool",
+        "overlay": "Small enough to see"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 21",
         "art": "co-tu-lenh-t02",
-        "frame": "Green leans from a small stool toward a wooden boat model.",
-        "voice": "A 2013 article shows the creator introducing the game to children. Our smallest guest speaks up.",
-        "overlay": "Be small enough to ask"
+        "frame": "A penguin leans from a small stool toward a wooden boat model.",
+        "voice": "A photograph in a Vietnamese article shows Nguyễn Quý Hải introducing the game to children. At Lantern Harbor our smallest pupil climbed on a stool to see. He studied the boat for a long time. “Is there room for me?”",
+        "overlay": "Look inside the boat"
       },
       {
-        "seconds": "10–15",
+        "seconds": "21 to 37",
         "art": "co-tu-lenh-t02b",
-        "frame": "Green reaches towards a small stool beside a box of teaching props.",
-        "voice": "Green says “Is knowing its name enough?”",
-        "overlay": "Is knowing its name enough?"
+        "frame": "A penguin reaches towards a small stool beside a box of teaching props.",
+        "voice": "Usually a friendly piece already sitting on a point means you must stop elsewhere. A suitable carrier is a lovely exception. A passenger can board it. The pupil pulled his stool a little closer. “Show me that again.”",
+        "overlay": "One point, two travellers"
       },
       {
-        "seconds": "15–22",
+        "seconds": "37 to 45",
         "art": "co-tu-lenh-t02b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "The teacher pulls up a stool. At our imaginary table, a good lesson starts with that question.",
-        "overlay": "Start by listening"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "What makes it possible for two friendly pieces to share this point?",
+        "overlay": "What makes it possible for two friendly pieces to share this point?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "45 to 53",
         "art": "co-tu-lenh-hero",
         "frame": "Return to the hall.",
-        "voice": "What question helped you learn a game?",
-        "overlay": "What question helped you learn a game?"
+        "voice": "One can carry the other. A permitted passenger may board its carrier. Friendship alone is not enough.",
+        "overlay": "One can carry the other"
       }
     ],
     "sound": "A case opens, water laps the quay and a stool scrapes the floor.",
     "carousel": [
-      "What would a child ask first?",
-      "A 2013 article shows the creator introducing the game to children. Our smallest guest speaks up.",
-      "The teacher pulls up a stool. At our imaginary table, a good lesson starts with that question.",
-      "What question helped you learn a game?"
+      "A Lesson on a Little Stool",
+      "A photograph in a Vietnamese article shows Nguyễn Quý Hải introducing the game to children. At Lantern Harbor our smallest pupil climbed on a stool to see. He studied the boat for a long time. “Is there room for me?”",
+      "Usually a friendly piece already sitting on a point means you must stop elsewhere. A suitable carrier is a lovely exception. A passenger can board it. The pupil pulled his stool a little closer. “Show me that again.”",
+      "What makes it possible for two friendly pieces to share this point?",
+      "A permitted passenger may board its carrier. Friendship alone is not enough."
     ],
-    "caption": "Cờ Tư Lệnh · January 2013 report · Documented history. A 2013 article shows the creator introducing the game to children. Our smallest guest speaks up. The teacher pulls up a stool. At our imaginary table, a good lesson starts with that question. What question helped you learn a game?",
-    "duration": 26
+    "caption": "Cờ Tư Lệnh · A Lesson on a Little Stool\n\nA photograph in a Vietnamese article shows Nguyễn Quý Hải introducing the game to children. At Lantern Harbor our smallest pupil climbed on a stool to see. He studied the boat for a long time. “Is there room for me?”\n\nUsually a friendly piece already sitting on a point means you must stop elsewhere. A suitable carrier is a lovely exception. A passenger can board it. The pupil pulled his stool a little closer. “Show me that again.”\n\nWhat makes it possible for two friendly pieces to share this point?\n\nA reported lesson · January 2013. Lantern Harbor scenes are fiction.",
+    "duration": 53
   },
   {
     "tale": "co-tu-lenh-t03",
-    "opening": "Eight coats. How many games?",
+    "opening": "The caretaker’s sums",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "co-tu-lenh-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "Eight coats. How many games?",
-        "overlay": "Eight coats. How many games?"
+        "frame": "Open with the book cover.",
+        "voice": "Eight Coats and Two Stools",
+        "overlay": "The caretaker’s sums"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 20",
         "art": "co-tu-lenh-t03",
-        "frame": "Red sets two wooden stools in a room with coats on pegs.",
-        "voice": "A school reported eight participants from four groups at an event in April 2013.",
-        "overlay": "The room fills up"
+        "frame": "A penguin sets two wooden stools in a room with coats on pegs.",
+        "voice": "Eight contestants came from four groups to a school contest in Việt Nam in 2013. In our telling, a caretaker heard the number eight and fetched eight stools for a single board. The door would hardly shut.",
+        "overlay": "Arrange the stools"
       },
       {
-        "seconds": "10–15",
+        "seconds": "20 to 38",
         "art": "co-tu-lenh-t03b",
-        "frame": "Blue stands in a room facing two stools beneath a large harbor window.",
-        "voice": "Blue says “I’ve only set out two stools.”",
-        "overlay": "I’ve only set out two stools."
+        "frame": "A penguin stands in a room facing two stools beneath a large harbor window.",
+        "voice": "Two at this board. Two at the next. Two more by the window and two by the door. Four boards would do it. That is our seating plan. The school report gives us the eight contestants, and a crowd who came to cheer.",
+        "overlay": "Room to breathe"
       },
       {
-        "seconds": "15–22",
+        "seconds": "38 to 46",
         "art": "co-tu-lenh-t03b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "Two people play at a table. A room full of competitors and a single match count different things.",
-        "overlay": "Two at a table"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "You have eight players and three boards. How many players must wait?",
+        "overlay": "You have eight players and three boards. How many players must wait?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "46 to 52",
         "art": "co-tu-lenh-hero",
         "frame": "Return to the hall.",
-        "voice": "How would you seat eight at once?",
-        "overlay": "How would you seat eight at once?"
+        "voice": "Two. Three boards seat six players. Two are waiting for their turn.",
+        "overlay": "Two"
       }
     ],
     "sound": "A case opens, water laps the quay and a stool scrapes the floor.",
     "carousel": [
-      "Eight coats. How many games?",
-      "A school reported eight participants from four groups at an event in April 2013.",
-      "Two people play at a table. A room full of competitors and a single match count different things.",
-      "How would you seat eight at once?"
+      "Eight Coats and Two Stools",
+      "Eight contestants came from four groups to a school contest in Việt Nam in 2013. In our telling, a caretaker heard the number eight and fetched eight stools for a single board. The door would hardly shut.",
+      "Two at this board. Two at the next. Two more by the window and two by the door. Four boards would do it. That is our seating plan. The school report gives us the eight contestants, and a crowd who came to cheer.",
+      "You have eight players and three boards. How many players must wait?",
+      "Three boards seat six players. Two are waiting for their turn."
     ],
-    "caption": "Cờ Tư Lệnh · 30 April 2013 event · Documented history. A school reported eight participants from four groups at an event in April 2013. Two people play at a table. A room full of competitors and a single match count different things. How would you seat eight at once?",
-    "duration": 26
+    "caption": "Cờ Tư Lệnh · Eight Coats and Two Stools\n\nEight contestants came from four groups to a school contest in Việt Nam in 2013. In our telling, a caretaker heard the number eight and fetched eight stools for a single board. The door would hardly shut.\n\nTwo at this board. Two at the next. Two more by the window and two by the door. Four boards would do it. That is our seating plan. The school report gives us the eight contestants, and a crowd who came to cheer.\n\nYou have eight players and three boards. How many players must wait?\n\nA school contest · 30 April 2013. Lantern Harbor scenes are fiction.",
+    "duration": 52
   },
   {
     "tale": "co-tu-lenh-t04",
-    "opening": "Four tables by the lake.",
+    "opening": "Only a minute",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "co-tu-lenh-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "Four tables by the lake.",
-        "overlay": "Four tables by the lake."
+        "frame": "Open with the book cover.",
+        "voice": "The Bicycle That Missed Lunch",
+        "overlay": "Only a minute"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 21",
         "art": "co-tu-lenh-t04",
-        "frame": "Blue raises a striped awning beside a waterside bicycle and small stools.",
-        "voice": "A 2018 programme announced friendly play near Hồ Gươm. Imagine stopping on an evening walk.",
-        "overlay": "A game on the walking street"
+        "frame": "A penguin raises a striped awning beside a waterside bicycle and small stools.",
+        "voice": "On a Sunday by Hồ Gươm in Hà Nội, Nguyễn Quý Hải introduced his game to the people strolling past. Visitors played friendly games at four tables. Now imagine a cyclist who stopped to watch for just one minute.",
+        "overlay": "Raise the awning"
       },
       {
-        "seconds": "10–15",
+        "seconds": "21 to 40",
         "art": "co-tu-lenh-t04b",
-        "frame": "Green pauses with a bicycle by a warmly lit game table.",
-        "voice": "Green says “Who won the last game?”",
-        "overlay": "Who won the last game?"
+        "frame": "A penguin pauses with a bicycle by a warmly lit game table.",
+        "voice": "In the first minute the cyclist saw a piece board a boat. In the second he saw the boat move away, passenger and all. He leant his bicycle against the rail. At lunchtime the bicycle was still waiting. The cyclist had found a chair.",
+        "overlay": "The second minute"
       },
       {
-        "seconds": "15–22",
+        "seconds": "40 to 47",
         "art": "co-tu-lenh-t04b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "The programme tells us what organisers planned. To learn what happened, we’d need another record.",
-        "overlay": "Read the programme carefully"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "When the boat moved, what happened to the passenger?",
+        "overlay": "When the boat moved, what happened to the passenger?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "47 to 56",
         "art": "co-tu-lenh-hero",
         "frame": "Return to the hall.",
-        "voice": "Would you stop to watch or join in?",
-        "overlay": "Would you stop to watch or join in?"
+        "voice": "The passenger travelled too. The carrier brings its passenger along. You can try this in the last tale.",
+        "overlay": "The passenger travelled too"
       }
     ],
     "sound": "A case opens, water laps the quay and a stool scrapes the floor.",
     "carousel": [
-      "Four tables by the lake.",
-      "A 2018 programme announced friendly play near Hồ Gươm. Imagine stopping on an evening walk.",
-      "The programme tells us what organisers planned. To learn what happened, we’d need another record.",
-      "Would you stop to watch or join in?"
+      "The Bicycle That Missed Lunch",
+      "On a Sunday by Hồ Gươm in Hà Nội, Nguyễn Quý Hải introduced his game to the people strolling past. Visitors played friendly games at four tables. Now imagine a cyclist who stopped to watch for just one minute.",
+      "In the first minute the cyclist saw a piece board a boat. In the second he saw the boat move away, passenger and all. He leant his bicycle against the rail. At lunchtime the bicycle was still waiting. The cyclist had found a chair.",
+      "When the boat moved, what happened to the passenger?",
+      "The carrier brings its passenger along. You can try this in the last tale."
     ],
-    "caption": "Cờ Tư Lệnh · 30 September 2018 programme · Written record. A 2018 programme announced friendly play near Hồ Gươm. Imagine stopping on an evening walk. The programme tells us what organisers planned. To learn what happened, we’d need another record. Would you stop to watch or join in?",
-    "duration": 26
+    "caption": "Cờ Tư Lệnh · The Bicycle That Missed Lunch\n\nOn a Sunday by Hồ Gươm in Hà Nội, Nguyễn Quý Hải introduced his game to the people strolling past. Visitors played friendly games at four tables. Now imagine a cyclist who stopped to watch for just one minute.\n\nIn the first minute the cyclist saw a piece board a boat. In the second he saw the boat move away, passenger and all. He leant his bicycle against the rail. At lunchtime the bicycle was still waiting. The cyclist had found a chair.\n\nWhen the boat moved, what happened to the passenger?\n\nA public event · 30 September 2018. Lantern Harbor scenes are fiction.",
+    "duration": 56
   },
   {
     "tale": "co-tu-lenh-t05",
-    "opening": "The table has a coastline.",
+    "opening": "The shore is part of the game",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "co-tu-lenh-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "The table has a coastline.",
-        "overlay": "The table has a coastline."
+        "frame": "Open with the book cover.",
+        "voice": "The Map on the Table",
+        "overlay": "The shore is part of the game"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 20",
         "art": "co-tu-lenh-t05",
-        "frame": "Blue traces a cloth coastline with a small boat and bridge.",
-        "voice": "A curved shore runs through our model. Look at the places where the land meets the water.",
-        "overlay": "Look at the water"
+        "frame": "A penguin traces a cloth coastline with a small boat and bridge.",
+        "voice": "The mapmaker cut a winding coast out of cloth. “Pretty,” said the captain. “Now take it away so we can play.” The mapmaker laughed. “Take it away and how will you know where the boat can go?”",
+        "overlay": "Trace the coast"
       },
       {
-        "seconds": "10–15",
+        "seconds": "20 to 38",
         "art": "co-tu-lenh-t05b",
-        "frame": "Red studies picture cards showing a boat and aircraft beside a cloth coastline.",
-        "voice": "Red says “Is that the edge of the game?”",
-        "overlay": "Is that the edge of the game?"
+        "frame": "A penguin studies picture cards showing a boat and aircraft beside a cloth coastline.",
+        "voice": "The captain chose his Commander and pointed to an empty spot on the slant. No move. He tried the clear point directly beside it. There! An empty place is an invitation. The piece still has to know how to get there.",
+        "overlay": "An empty place"
       },
       {
-        "seconds": "15–22",
+        "seconds": "38 to 45",
         "art": "co-tu-lenh-t05b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "The landscape introduces a practice reconstruction. We’re still checking its exact rules.",
-        "overlay": "Keep your place"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "Which point should you try with the Commander here?",
+        "overlay": "Which point should you try with the Commander here?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "45 to 55",
         "art": "co-tu-lenh-hero",
         "frame": "Return to the hall.",
-        "voice": "What would you mark on the map first?",
-        "overlay": "What would you mark on the map first?"
+        "voice": "The clear point beside it. In this position the Commander can step straight to the side. Try it on the board.",
+        "overlay": "The clear point beside it"
       }
     ],
     "sound": "A case opens, water laps the quay and a stool scrapes the floor.",
     "carousel": [
-      "The table has a coastline.",
-      "A curved shore runs through our model. Look at the places where the land meets the water.",
-      "The landscape introduces a practice reconstruction. We’re still checking its exact rules.",
-      "What would you mark on the map first?"
+      "The Map on the Table",
+      "The mapmaker cut a winding coast out of cloth. “Pretty,” said the captain. “Now take it away so we can play.” The mapmaker laughed. “Take it away and how will you know where the boat can go?”",
+      "The captain chose his Commander and pointed to an empty spot on the slant. No move. He tried the clear point directly beside it. There! An empty place is an invitation. The piece still has to know how to get there.",
+      "Which point should you try with the Commander here?",
+      "In this position the Commander can step straight to the side. Try it on the board."
     ],
-    "caption": "Cờ Tư Lệnh · FONSO practice reconstruction · Reconstruction. A curved shore runs through our model. Look at the places where the land meets the water. The landscape introduces a practice reconstruction. We’re still checking its exact rules. What would you mark on the map first?",
-    "duration": 26
+    "caption": "Cờ Tư Lệnh · The Map on the Table\n\nThe mapmaker cut a winding coast out of cloth. “Pretty,” said the captain. “Now take it away so we can play.” The mapmaker laughed. “Take it away and how will you know where the boat can go?”\n\nThe captain chose his Commander and pointed to an empty spot on the slant. No move. He tried the clear point directly beside it. There! An empty place is an invitation. The piece still has to know how to get there.\n\nWhich point should you try with the Commander here?\n\nHow to play · Practice rules. Lantern Harbor scenes are fiction.",
+    "duration": 55
   },
   {
     "tale": "co-tu-lenh-t06",
-    "opening": "Listen to the case.",
+    "opening": "One fare or two?",
     "shots": [
       {
-        "seconds": "0–3",
+        "seconds": "0 to 4",
         "art": "co-tu-lenh-cover",
-        "frame": "Open on the cover portrait.",
-        "voice": "Listen to the case.",
-        "overlay": "Listen to the case."
+        "frame": "Open with the book cover.",
+        "voice": "The Fare Home",
+        "overlay": "One fare or two?"
       },
       {
-        "seconds": "3–10",
+        "seconds": "4 to 20",
         "art": "co-tu-lenh-t06",
-        "frame": "Green wraps a small boat inside a lined case, stools behind.",
-        "voice": "The last guest leaves. Something rattles inside Green’s carrying case on the way home.",
-        "overlay": "The missing sound"
+        "frame": "A penguin wraps a small boat inside a lined case, stools behind.",
+        "voice": "At dusk a passenger stepped aboard the little boat. The ferryman asked for two fares. “One for you and one for the little fellow you left on the bank.” The passenger looked back. There was nobody there.",
+        "overlay": "Unwrap the boat"
       },
       {
-        "seconds": "10–15",
+        "seconds": "20 to 38",
         "art": "co-tu-lenh-t06b",
-        "frame": "Blue pauses near two stools by a closed waterside shop as a bicycle casts its shadow.",
-        "voice": "Blue says “There’s a boat on its side!”",
-        "overlay": "There’s a boat on its side!"
+        "frame": "A penguin pauses near two stools by a closed waterside shop as a bicycle casts its shadow.",
+        "voice": "“You counted me where I was and where I am,” said the passenger. The ferryman refunded one fare. Now try the journey. Put the passenger aboard, wait for the other player to reply, then move the boat. Look back at the empty bank.",
+        "overlay": "The empty landing"
       },
       {
-        "seconds": "15–22",
+        "seconds": "38 to 46",
         "art": "co-tu-lenh-t06b",
-        "frame": "Hold the detail. Bring up the evidence label.",
-        "voice": "A folded cloth quiets the boat. Two stools at the door tell tomorrow’s visitors where to sit.",
-        "overlay": "An invitation for tomorrow"
+        "frame": "Hold the scene while the question settles.",
+        "voice": "How many places does this passenger occupy after the boat moves?",
+        "overlay": "How many places does this passenger occupy after the boat moves?"
       },
       {
-        "seconds": "22–26",
+        "seconds": "46 to 53",
         "art": "co-tu-lenh-hero",
         "frame": "Return to the hall.",
-        "voice": "What sound means game night to you?",
-        "overlay": "What sound means game night to you?"
+        "voice": "One, aboard the boat. The passenger has travelled. The starting point keeps no extra copy.",
+        "overlay": "One, aboard the boat"
       }
     ],
     "sound": "A case opens, water laps the quay and a stool scrapes the floor.",
     "carousel": [
-      "Listen to the case.",
-      "The last guest leaves. Something rattles inside Green’s carrying case on the way home.",
-      "A folded cloth quiets the boat. Two stools at the door tell tomorrow’s visitors where to sit.",
-      "What sound means game night to you?"
+      "The Fare Home",
+      "At dusk a passenger stepped aboard the little boat. The ferryman asked for two fares. “One for you and one for the little fellow you left on the bank.” The passenger looked back. There was nobody there.",
+      "“You counted me where I was and where I am,” said the passenger. The ferryman refunded one fare. Now try the journey. Put the passenger aboard, wait for the other player to reply, then move the boat. Look back at the empty bank.",
+      "How many places does this passenger occupy after the boat moves?",
+      "The passenger has travelled. The starting point keeps no extra copy."
     ],
-    "caption": "Cờ Tư Lệnh · Tonight in Lantern Harbor · Mascot fiction. The last guest leaves. Something rattles inside Green’s carrying case on the way home. A folded cloth quiets the boat. Two stools at the door tell tomorrow’s visitors where to sit. What sound means game night to you?",
-    "duration": 26
+    "caption": "Cờ Tư Lệnh · The Fare Home\n\nAt dusk a passenger stepped aboard the little boat. The ferryman asked for two fares. “One for you and one for the little fellow you left on the bank.” The passenger looked back. There was nobody there.\n\n“You counted me where I was and where I am,” said the passenger. The ferryman refunded one fare. Now try the journey. Put the passenger aboard, wait for the other player to reply, then move the boat. Look back at the empty bank.\n\nHow many places does this passenger occupy after the boat moves?\n\nFiction · A waterside tale. Lantern Harbor scenes are fiction.",
+    "duration": 53
   }
 ]

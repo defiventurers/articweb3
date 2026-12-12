@@ -79,5 +79,12 @@ dialog.addEventListener('click',event=>{
   }
   dialog.querySelector('.practice-status').textContent = selected?'Try a numbered point for this task.':step.from?'Start with the piece in the gold ring.':'Select the silver in hand below.';
 });
-dialog.addEventListener('cancel',event=>{ if(leavePractice())event.preventDefault(); });
+dialog.addEventListener('cancel',event=>{ if(leavePractice() || closeReadingLayer())event.preventDefault(); });
 dialog.addEventListener('close',()=>{practice=null;});
+
+// Handle a nested page before the browser consumes Escape as a modal dismissal.
+// Native Android Back and the dialog cancel event use the same layer order.
+dialog.addEventListener('keydown',event=>{
+  if(event.key!=='Escape'||event.defaultPrevented||event.isComposing)return;
+  if(leavePractice()||closeReadingLayer())event.preventDefault();
+});

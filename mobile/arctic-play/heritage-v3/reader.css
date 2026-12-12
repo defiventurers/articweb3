@@ -65,3 +65,70 @@
 
 .hall-art{margin-block:6px}
 .hall-art img{display:block;max-width:100%;width:100%;height:auto;max-height:60dvh;object-fit:contain;margin:8px auto;border-radius:8px}
+
+/* The reading panel keeps its actions in reach even with large text. */
+.story-dialog .hall-story{grid-template-rows:auto auto 44px minmax(100px,1.03fr) minmax(205px,1fr) 40px 58px}
+.story-dialog .hall-story .chronology-center strong{font-size:clamp(16px,4.8vw,20px);line-height:1.08}
+.story-dialog .hall-story .chronology-center>span:last-child{font-size:11px;margin-top:3px}
+.story-dialog .hall-story .story-copy{position:relative;display:grid;grid-template-rows:minmax(0,1fr) auto;overflow:hidden;padding:0 16px}
+.hall-story [hidden]{display:none!important}
+.hall-story .tale-prose,.hall-story .tale-note{grid-row:1;overflow-y:auto;overscroll-behavior:contain;padding:12px 0 5px;scrollbar-width:thin}
+.hall-story .tale-prose p:not(.chapter-kicker),.hall-story .tale-note>p{font-size:16px;line-height:1.41;margin:0;color:var(--text)}
+.hall-story .tale-prose h3,.hall-story .tale-note h3{font-size:clamp(20px,5.8vw,25px);margin-bottom:6px;letter-spacing:0}
+.hall-story .tale-note h3{color:var(--gold)}
+.hall-story .tale-actions{grid-row:2;display:flex;align-items:stretch;gap:7px;margin:5px 0 0;min-height:46px}
+.hall-story .tale-actions :is(.clue-toggle,.practice-start,details){color:var(--gold);border:1px solid var(--line);background:var(--panel-2);border-radius:13px;min-width:0;flex:1;padding:0;text-align:center;font-size:14px;font-weight:700}
+.hall-story .tale-actions .practice-start{background:#ffdb8a;color:#12253a;flex:1.6}
+.hall-story .tale-actions .clue-toggle{color:#172736;background:linear-gradient(100deg,#ffdf9e,#f8c974);font-size:15px;padding:0 8px}
+.hall-story .clue-toggle::before{content:"✦";margin-right:9px}
+.hall-story.looking .clue-toggle{color:var(--gold);background:var(--panel-2)}
+.hall-story .tale-actions summary{display:grid;list-style:none;place-items:center;min-height:44px;line-height:1.2;font-size:14px}
+.hall-story .tale-actions summary::-webkit-details-marker{display:none}
+.hall-story .tale-actions details[open]{background:var(--gold)}
+.hall-story .tale-actions details[open] summary{color:#10263b}
+.hall-story .tale-actions details[open] summary:before{content:"‹ Story"}
+.hall-story .tale-actions details[open] summary{font-size:0}
+.hall-story .tale-actions details[open] summary::before{font-size:14px}
+.hall-story .tale-actions [role=group]{position:absolute;inset:0 16px 50px;z-index:3;overflow-y:auto;text-align:left;font-size:14px;font-weight:500;color:var(--text);background:var(--bg);padding-bottom:8px;scrollbar-width:thin;overscroll-behavior:contain}
+.hall-story .tale-actions [role=group] p{font-size:15px;line-height:1.32}
+.hall-story .tale-actions [role=status]{color:var(--gold)}
+.hall-story .tale-actions [role=status]:empty,.hall-story .tale-actions [role=status]:empty+.hall-reset{display:none}
+.hall-story .tale-actions [role=group] button{font-size:14px;line-height:1.25}
+.hall-story .tale-actions [role=group] button[aria-pressed=false]{background:var(--panel-2);color:var(--text)}
+.hall-story .story-stage .art-main{transition:transform .36s ease}
+.hall-story.looking .story-stage .art-main{transform:scale(1.65)}
+.hall-story .story-stage .picture-pin{position:absolute;z-index:2;width:48px;height:48px;transform:translate(-50%,-50%);background:transparent;display:grid;place-items:center;padding:0;border:none;border-radius:50%;visibility:hidden}
+.hall-story .picture-pin.placed{visibility:visible}
+.hall-story .picture-pin:after{content:"";width:27px;height:27px;border:2px solid #fff4ce;box-shadow:0 0 0 2px #74420d,0 0 0 7px #ffc24d77,0 0 14px 4px #f6b73566;border-radius:50%}
+.hall-story .picture-pin:before{content:"+";position:absolute;top:-1px;right:-1px;display:grid;place-items:center;width:19px;height:19px;color:#12243a;background:#ffdd87;border-radius:50%;font:bold 15px/1 system-ui}
+.hall-story.looking .picture-pin:after{opacity:0}
+.hall-story.looking .picture-pin.placed{left:auto!important;right:0;top:0!important;transform:none}
+.hall-story.looking .picture-pin:before{content:"×";width:28px;height:28px;right:10px;top:10px;font-size:19px}
+.little-example{display:grid;grid-template-columns:1.2fr 1fr;gap:7px;align-items:center;padding:7px;margin:9px 0 3px;background:var(--panel-2);border:1px solid var(--line);border-radius:14px}
+.little-example button{background:#ffda91;color:#10263b;font-weight:700;border-radius:10px;min-height:44px;font-size:14px}
+.little-figure{display:flex;align-items:center;justify-content:center;gap:4px;color:var(--gold);font-weight:700;font-size:15px}
+.little-figure img{width:42px;height:42px;object-fit:contain}
+.little-figure i{display:grid;place-items:center;width:39px;height:39px;position:relative;border:1px solid var(--line);border-radius:9px;font-size:26px}
+.little-figure i img{width:34px;height:34px}
+.little-figure i b{width:9px;height:9px;border-radius:50%;background:#ffcd35;box-shadow:0 0 0 1px #08182b;position:absolute;top:4px;right:5px}
+.little-example p{grid-column:1/-1;font-size:14px;line-height:1.32;text-align:center;margin:0}
+[data-kind="shogi-t01"][data-changed=true] img{transform:rotate(180deg)}
+[data-kind="sanguo-t04"][data-changed=true] img{outline:3px solid #f15a50;border-radius:50%}
+[data-kind="yanyi-t02"] img{width:17%;height:auto}
+.tea-table{display:grid;grid-template-columns:repeat(2,26px);gap:4px 12px}
+.little-figure .tea-table i{width:26px;height:21px;background:#8394ac44}
+.tea-table i:nth-child(2),[data-changed=true] .tea-table i:nth-child(3){background:#ffdb8a;box-shadow:0 0 4px #ffc351}
+.hall-story :is(button,summary):focus-visible{outline:2px solid #28c2ea;outline-offset:-3px}
+@media(max-height:735px) and (orientation:portrait){
+ .story-dialog .hall-story{grid-template-rows:auto auto 44px minmax(112px,.94fr) minmax(202px,1.18fr) 36px 52px}
+ .story-dialog .hall-story .story-copy{padding:0 12px}
+ .hall-story .tale-actions [role=group]{inset:0 12px 50px}
+ .hall-story .tale-prose,.hall-story .tale-note{padding-top:6px}
+ .hall-story .tale-prose h3,.hall-story .tale-note h3{font-size:19px;margin-bottom:3px}
+ .hall-story .tale-prose p:not(.chapter-kicker),.hall-story .tale-note>p{font-size:14px;line-height:1.32}
+ .hall-story .chapter-kicker{display:none}
+}
+@media(max-height:579px){
+ .story-dialog .hall-story{grid-template-rows:auto auto 44px 155px 246px 44px 58px;overflow:auto}
+}
+@media(prefers-reduced-motion:reduce){.hall-story .story-stage .art-main{transition:none}}

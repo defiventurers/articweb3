@@ -8,7 +8,7 @@ const check=(id,answer,fn)=>{
   console.log('PASS',id)
 }
 const act=(k,s,fn)=>{const a=e.actions(k,s).find(fn);assert(a,'Missing action for '+k);return e.apply(k,s,a.id)}
-check('shogi-t05','Drop it from your hand on a legal empty square.',()=>{
+check('shogi-t05','On a legal empty square',()=>{
   let s=shogi([[58,'red','silver'],[49,'blue','silver']])
   s=act('shogi',s,a=>a.raw.from===58 && a.raw.to===49)
   assert.equal(s.hands.red.silver,1)
@@ -29,7 +29,7 @@ check('shogi-t09','The pawn',()=>{
   }
 })
 const transferred=[]
-check('sanguo-t04','Red',()=>{
+check('sanguo-t04','You',()=>{
   // Exercise all three mandatory transfer states at claim time.
   const seats=['red','green','blue']
   for(let i=0;i<3;i++){
@@ -41,7 +41,7 @@ check('sanguo-t04','Red',()=>{
     transferred.push({victor,defeated,after})
   }
 })
-check('sanguo-t05','On Red’s turn, to a legal target',()=>{
+check('sanguo-t05','On your next turn',()=>{
   for(const {victor,defeated,after} of transferred){
     const owns=a=>a.source.startsWith('piece:'+defeated+'-')
     assert(!e.actions('sanguo',after).some(owns))
@@ -67,7 +67,7 @@ check('sanyou-t05','Only the other clear diagonal',()=>{
   assert.equal(fire().length,1);assert.equal(fire()[0].target,before[1].target)
   assert.throws(()=>e.apply('sanyou',s,before[0].id))
 })
-check('sannin-t03','Use Green’s forward directions.',()=>{
+check('sannin-t03','Look in from that seat',()=>{
   const s=e.create('sannin')
   let axes=[]
   for(const seat of ['red','green','blue']){
@@ -87,12 +87,12 @@ check('sannin-t04','No',()=>{
   }
 })
 let activated
-check('yanyi-t04','Red',()=>{
+check('yanyi-t04','You',()=>{
   const r=lesson('yanyi','special')
   assert(!r.state.hanOwner);activated=e.apply('yanyi',r.state,r.legal[0].id)
   assert.equal(activated.hanOwner,'red');assert.equal(activated.alliance.length,2)
 })
-check('yanyi-t05','Red on its turn',()=>{
+check('yanyi-t05','On your turn',()=>{
   const onTurn={...activated,turn:'red'}
   const pieces=onTurn.pieces.filter(p=>p.origin==='han')
   assert.equal(pieces.length,4)
@@ -109,7 +109,7 @@ check('co-tu-lenh-t05','No',()=>{
   assert(opts.some(a=>a.kind==='move'&&a.x===7&&a.y===0))
   assert(!opts.some(a=>a.kind==='move'&&a.x===5&&a.y===1))
 })
-check('co-tu-lenh-t06','Aboard the carrier at its new square',()=>{
+check('co-tu-lenh-t06','Aboard the carrier at its new point',()=>{
   let s=ct.createInitialState()
   const step=fn=>{const a=c.moves(s).find(fn);assert(a);s=c.apply(s,a)}
   step(a=>a.id==='red-15'&&a.kind==='embark'&&a.x===2&&a.y===3)
@@ -131,7 +131,7 @@ check('shanshui-t03','Along its row towards the mountain',()=>{
     }
   }
 })
-check('shanshui-t05','Purple',()=>{
+check('shanshui-t05','Lower left',()=>{
   const games=['two','four'].map(controlMode=>sh.createInitialState({controlMode}))
   for(const army of ['red','blue','purple','green']){
     const action=z.moves(games[0])[0]

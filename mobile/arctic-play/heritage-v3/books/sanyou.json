@@ -5,18 +5,18 @@
   "tales": [
     {
       "id": "sanyou-t01",
-      "title": "A table for the third friend",
-      "navTitle": "A table for the third friend",
-      "date": "Qing attribution",
-      "dateKind": "approximate",
-      "dateContext": "Qing attribution to Zheng Jinde appears in secondary sources; exact year remains open.",
-      "label": "Regional variant",
+      "title": "A Stool for the Third Friend",
+      "navTitle": "China",
+      "date": "Qing dynasty",
+      "dateKind": "An attribution",
+      "dateContext": "Later accounts attribute the game to Zheng Jinde. The exact year is uncertain.",
+      "label": "An attribution",
       "chapters": [
         {
           "id": "sanyou-t01-p01",
-          "title": "Make room at the edge",
-          "text": "Three friends pull their chairs toward a table. Two can face each other easily. The third keeps catching an elbow. Three Friends Chess belongs to a family of Chinese games that took this very practical problem seriously enough to give it a new board.",
-          "alt": "Green carries a third padded stool towards a study table.",
+          "title": "The knock at the door",
+          "text": "Two friends had set out their chessmen when a third came knocking. You know the usual fate of a third friend. He gets a splendid view of the game and never a move. This time somebody fetched a stool.",
+          "alt": "A penguin carries a third padded stool towards a study table.",
           "image": "assets/heritage/sanyou/sanyou-t01.webp",
           "assetId": "sanyou-t01",
           "claimIds": [
@@ -28,13 +28,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "abster"
-          ]
+          ],
+          "clue": {
+            "name": "Pull up the stool",
+            "x": 54,
+            "y": 46,
+            "note": "San You Qi means the Game of the Three Friends. Each friend has an army and a general to look after."
+          }
         },
         {
           "id": "sanyou-t01-p02",
-          "title": "A name beside the game",
-          "text": "Accounts associate Three Friends Chess with Zheng Jinde in Qing China. Green pins the name inside the observatory's reading cabinet. There is room underneath for a year, but a reign or a dynasty covers many evenings. Which one held the first game remains an open question.",
-          "alt": "Blue studies a reading cabinet with a rolled paper in its upper slot.",
+          "title": "A name in the cabinet",
+          "text": "Later accounts give the credit for this Chinese game to Zheng Jinde in the Qing dynasty. The year is uncertain. Our three friends have no time to argue about it. They have found mountains, water and two pieces they have never met.",
+          "alt": "A penguin studies a reading cabinet with a rolled paper in its upper slot.",
           "image": "assets/heritage/sanyou/sanyou-t01b.webp",
           "assetId": "sanyou-t01b",
           "claimIds": [
@@ -48,19 +54,19 @@
             "pengu"
           ],
           "question": {
-            "question": "Which name appears in the Qing attribution?",
+            "question": "What can the third friend do in San You Qi?",
             "answers": [
-              "Nguyễn Quý Hải",
-              "Zheng Jinde"
+              "Command an army",
+              "Only keep score"
             ],
-            "correctIndex": 1,
-            "success": "The attribution links Zheng Jinde to this tradition. Its precise year is still open.",
-            "retry": "Look again. The attribution links Zheng Jinde to this tradition. Its precise year is still open."
+            "correctIndex": 0,
+            "success": "All three take part at the same board.",
+            "retry": "Why bother bringing a third stool to the table?"
           }
         }
       ],
       "evidence": {
-        "summary": "Qing attribution to Zheng Jinde appears in secondary sources; exact year remains open.",
+        "summary": "All three take part at the same board.",
         "sources": [
           {
             "sourceId": "QING",
@@ -75,23 +81,23 @@
             "locator": "San You Qi"
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "sanyou-t02",
-      "title": "A flag small enough to carry",
-      "navTitle": "A flag small enough to carry",
-      "date": "In the recorded variant tradition",
-      "dateKind": "approximate",
+      "title": "The Flag and the Fire",
+      "navTitle": "China",
+      "date": "A chess variant",
+      "dateKind": "Game tradition",
       "dateContext": "Flag and Fire are names in the variant tradition.",
-      "label": "Regional variant",
+      "label": "Game tradition",
       "chapters": [
         {
           "id": "sanyou-t02-p01",
-          "title": "Something among the familiar pieces",
-          "text": "Blue is looking for the familiar figures of Chinese chess when he comes upon a Flag. What could a little flag do on a board? He puts a ribbon beside the word in his notes. It will remind him to ask about the piece before moving it.",
-          "alt": "Blue raises a case lid to reveal a pennant and a glowing lamp.",
+          "title": "A surprising pair",
+          "text": "The first friend knew the chariot. The second knew the horse. The third opened a small case. “Well,” he said, “I have found a Flag and I have found Fire. Do we wave the Flag or put out the Fire?”",
+          "alt": "A penguin raises a case lid to reveal a pennant and a glowing lamp.",
           "image": "assets/heritage/sanyou/sanyou-t02.webp",
           "assetId": "sanyou-t02",
           "claimIds": [
@@ -103,13 +109,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "pengu"
-          ]
+          ],
+          "clue": {
+            "name": "Lift the case lid",
+            "x": 71,
+            "y": 58,
+            "note": "A pennant and a lamp stand for two special pieces. Their names are part of the recorded game tradition."
+          }
         },
         {
           "id": "sanyou-t02-p02",
-          "title": "Another name in the box",
-          "text": "Then Green finds Fire. Together, Fire and Flag give this game a vocabulary of its own. The flaring lantern in our observatory is a storyteller's prop. For the two pieces themselves, keep the names distinct and look up the movement in the chosen edition.",
-          "alt": "Green holds up a lit lantern beside a dark folded pennant.",
+          "title": "The shadow on the wall",
+          "text": "The friends held up a lantern. A shadow sprang halfway up the wall. On our board Fire is much better behaved. At the start it steps one point diagonally forward. The Flag goes straight ahead in a splendid hurry.",
+          "alt": "A penguin holds up a lit lantern beside a dark folded pennant.",
           "image": "assets/heritage/sanyou/sanyou-t02b.webp",
           "assetId": "sanyou-t02b",
           "claimIds": [
@@ -123,19 +135,19 @@
             "abster"
           ],
           "question": {
-            "question": "Which pair names pieces in Three Friends Chess?",
+            "question": "Which piece takes a diagonal step at the start?",
             "answers": [
-              "Flag and Fire.",
-              "Lantern and Telescope."
+              "Fire",
+              "The Flag"
             ],
             "correctIndex": 0,
-            "success": "The observatory’s lantern and telescope are storytelling props. Flag and Fire belong to the game.",
-            "retry": "Look again. Flag and Fire are names in the variant tradition."
+            "success": "Fire starts on a slant. Watch the Flag take a very different path next.",
+            "retry": "Think of the lamp and its jumping shadow."
           }
         }
       ],
       "evidence": {
-        "summary": "Flag and Fire are names in the variant tradition.",
+        "summary": "Fire starts on a slant. Watch the Flag take a very different path next.",
         "sources": [
           {
             "sourceId": "QING2",
@@ -150,23 +162,23 @@
             "locator": "San You Qi"
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "sanyou-t03",
-      "title": "Build the land twice",
-      "navTitle": "Build the land twice",
-      "date": "FONSO reconstruction",
-      "dateKind": "modern edition",
+      "title": "A Flag in a Hurry",
+      "navTitle": "Lantern Harbor",
+      "date": "Our edition",
+      "dateKind": "How to play",
       "dateContext": "156 is the intersection count of the selected digital reconstruction.",
-      "label": "Reconstruction",
+      "label": "How to play",
       "chapters": [
         {
           "id": "sanyou-t03-p01",
-          "title": "A mountain the light can climb",
-          "text": "In the observatory model shop, Green makes one ridge out of folded paper and another out of grey clay. At sunset the clay mountain throws the better shadow. On the digital board, mountains, water and city walls also matter. A convincing shadow alone cannot specify a crossing.",
-          "alt": "Green holds a tiny ridge near sunset while a folded ridge casts a shadow below.",
+          "title": "The short cut",
+          "text": "“I shall be there in two steps,” called the Flag. “Then I shall wait for your second turn,” said the watchman. He sat down, took off his boots and found the Flag already beside him.",
+          "alt": "A penguin holds a tiny ridge near sunset while a folded ridge casts a shadow below.",
           "image": "assets/heritage/sanyou/sanyou-t03.webp",
           "assetId": "sanyou-t03",
           "claimIds": [
@@ -178,13 +190,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "abster"
-          ]
+          ],
+          "clue": {
+            "name": "Measure two steps",
+            "x": 67,
+            "y": 33,
+            "note": "On its home ground the Flag travels exactly two points straight ahead in a single move when the route is clear."
+          }
         },
         {
           "id": "sanyou-t03-p02",
-          "title": "Count the meeting places",
-          "text": "The selected digital board has 156 intersections. Blue calls them meeting places because a piece sits where lines meet. In the story model the mountain can be as tall as Green likes. In play, the board's recorded points and connections are what a move must follow.",
-          "alt": "Blue looks across a miniature relief of a wall, ridge and lit crossings.",
+          "title": "Count the spaces between",
+          "text": "Here are 156 places to stand in our version of the game. For this little race you need only three. The point where you start, the point you pass and the point where you stop. Put your boots on, watchman.",
+          "alt": "A penguin looks across a miniature relief of a wall, ridge and lit crossings.",
           "image": "assets/heritage/sanyou/sanyou-t03b.webp",
           "assetId": "sanyou-t03b",
           "claimIds": [
@@ -198,19 +216,19 @@
             "pengu"
           ],
           "question": {
-            "question": "What does 156 count in the FONSO edition?",
+            "question": "From home, how far does the Flag go on a clear path?",
             "answers": [
-              "The year the game was invented.",
-              "Playable intersections in the digital board geometry."
+              "Two steps in one turn",
+              "One step in each of two turns"
             ],
-            "correctIndex": 1,
-            "success": "156 counts points in the digital reconstruction. It gives no date for an original board.",
-            "retry": "Look again. 156 is the intersection count of the selected digital reconstruction."
+            "correctIndex": 0,
+            "success": "The watchman counted steps when he should have counted turns.",
+            "retry": "How many turns went by before the watchman could put his boots back on?"
           }
         }
       ],
       "evidence": {
-        "summary": "156 is the intersection count of the selected digital reconstruction.",
+        "summary": "The watchman counted steps when he should have counted turns.",
         "sources": [
           {
             "sourceId": "CTX",
@@ -225,23 +243,23 @@
             "locator": "San You Qi"
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "sanyou-t04",
-      "title": "A window for the sea",
-      "navTitle": "A window for the sea",
-      "date": "FONSO reconstruction",
-      "dateKind": "modern edition",
+      "title": "A Road That Ends in Water",
+      "navTitle": "Lantern Harbor",
+      "date": "Our edition",
+      "dateKind": "How to play",
       "dateContext": "The selected board features water, walls and mountains.",
-      "label": "Reconstruction",
+      "label": "How to play",
       "chapters": [
         {
           "id": "sanyou-t04-p01",
-          "title": "Water from one window",
-          "text": "Blue opens the lowest shutter. From here the model sea looks broad enough to swallow the whole board. Green opens a higher shutter. From there the walls stand out instead. The sea, the ridges and the walls all belong to this edition's landscape.",
-          "alt": "Blue points along a painted landscape map beside a hanging lantern.",
+          "title": "The mapmaker’s string",
+          "text": "The mapmaker laid a string from one country to the next. “A fine straight road for a chariot,” he said. The youngest friend put a flipper on the map. “What about that bit of sea?”",
+          "alt": "A penguin points along a painted landscape map beside a hanging lantern.",
           "image": "assets/heritage/sanyou/sanyou-t04.webp",
           "assetId": "sanyou-t04",
           "claimIds": [
@@ -253,13 +271,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "pengu"
-          ]
+          ],
+          "clue": {
+            "name": "Find the water",
+            "x": 71,
+            "y": 63,
+            "note": "The line on the paper continues. In our game a chariot cannot cross the sea along that link."
+          }
         },
         {
           "id": "sanyou-t04-p02",
-          "title": "Read the edge first",
-          "text": "Green takes a string and lays it across the model. It sails beautifully over every obstacle. “A lovely piece of string,” says Blue. When you meet the playable board, choose the piece first and consult its legal targets. A pretty straight line can be a very misleading invitation.",
-          "alt": "Green stretches a cord over a miniature ridge, wall and water basin.",
+          "title": "The long way round",
+          "text": "The mapmaker stretched his string over the water. The chariot stayed where it was. So he took up the string and found a longer route by land. A short road is of very little use to a traveller who cannot take it.",
+          "alt": "A penguin stretches a cord over a miniature ridge, wall and water basin.",
           "image": "assets/heritage/sanyou/sanyou-t04b.webp",
           "assetId": "sanyou-t04b",
           "claimIds": [
@@ -273,19 +297,19 @@
             "abster"
           ],
           "question": {
-            "question": "What should you consult after choosing a piece?",
+            "question": "The line continues across a sea crossing. Can the chariot follow it?",
             "answers": [
-              "Its legal destinations",
-              "The line made by a string"
+              "Yes, if the far point is empty",
+              "No, find a land route"
             ],
-            "correctIndex": 0,
-            "success": "The cord can pass over a wall in the model. An actual move depends on the piece and board.",
-            "retry": "Look again. The cord can pass over a wall in the model. An actual move depends on the piece and board."
+            "correctIndex": 1,
+            "success": "Terrain changes which lines a piece can follow.",
+            "retry": "Look between the two ends of the string."
           }
         }
       ],
       "evidence": {
-        "summary": "The selected board features water, walls and mountains.",
+        "summary": "Terrain changes which lines a piece can follow.",
         "sources": [
           {
             "sourceId": "CAT",
@@ -300,23 +324,23 @@
             "locator": "Three Friends Observatory"
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "sanyou-t05",
-      "title": "Two signals at dusk",
-      "navTitle": "Two signals at dusk",
-      "date": "FONSO discovery",
-      "dateKind": "modern edition",
-      "dateContext": "The two names are attested. The lamp exercise is invented.",
-      "label": "Reconstruction",
+      "title": "The Lantern at the Fork",
+      "navTitle": "Lantern Harbor",
+      "date": "Our edition",
+      "dateKind": "How to play",
+      "dateContext": "The scene at the fork is imagined. The movement follows the digital edition.",
+      "label": "How to play",
       "chapters": [
         {
           "id": "sanyou-t05-p01",
-          "title": "Which light did you see?",
-          "text": "The first guest remembers a flash of gold. The second remembers something red moving in the wind. Green opens two drawers. Inside one lies a folded pennant. The other holds a lamp. In the story they recall the two unusual pieces you met earlier.",
-          "alt": "Green opens a pair of drawers in a twilight study.",
+          "title": "Two ways out",
+          "text": "The watchman kept a lamp in one drawer and a scrap of flag cloth in another. Tonight he wanted Fire. Two slanting paths ran forward from its point. On one of them sat a friend eating his supper.",
+          "alt": "A penguin opens a pair of drawers in a twilight study.",
           "image": "assets/heritage/sanyou/sanyou-t05.webp",
           "assetId": "sanyou-t05",
           "claimIds": [
@@ -328,13 +352,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "abster"
-          ]
+          ],
+          "clue": {
+            "name": "Choose the lantern",
+            "x": 62,
+            "y": 60,
+            "note": "Fire can take a forward diagonal in this position. It cannot finish on a point held by a friendly piece."
+          }
         },
         {
           "id": "sanyou-t05-p02",
-          "title": "Give the lights their names",
-          "text": "Pick out Flag and Fire by name before trying either piece in practice. Colour can disappear on a dim screen and a symbol can look unfamiliar upside down. The name still gives the three friends something exact to ask each other about.",
-          "alt": "Blue folds a plain red pennant on a table beside a lamp.",
+          "title": "Somewhere to sit",
+          "text": "“Must I move my supper?” asked the friend. The watchman folded the Flag and put it back. “Stay where you are. There is still a path on the other side.” Find that path before the lantern goes out.",
+          "alt": "A penguin folds a plain red pennant on a table beside a lamp.",
           "image": "assets/heritage/sanyou/sanyou-t05b.webp",
           "assetId": "sanyou-t05b",
           "claimIds": [
@@ -348,19 +378,19 @@
             "pengu"
           ],
           "question": {
-            "question": "A flutter in the wind is a clue for which piece?",
+            "question": "Whose place must Fire leave alone?",
             "answers": [
-              "Fire",
-              "Flag"
+              "An empty legal point",
+              "A friend’s occupied point"
             ],
             "correctIndex": 1,
-            "success": "The folding cloth recalls Flag. Our lantern recalls Fire.",
-            "retry": "Look again. The folding cloth recalls Flag. Our lantern recalls Fire."
+            "success": "One occupied landing closes just that path. Try the other diagonal.",
+            "retry": "There is no need to disturb supper."
           }
         }
       ],
       "evidence": {
-        "summary": "The two names are attested. The lamp exercise is invented.",
+        "summary": "One occupied landing closes just that path. Try the other diagonal.",
         "sources": [
           {
             "sourceId": "CAT",
@@ -375,23 +405,23 @@
             "locator": "Three Friends Observatory"
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "sanyou-t06",
-      "title": "The astronomer's supper",
-      "navTitle": "The astronomer's supper",
-      "date": "Tonight in Lantern Harbor",
-      "dateKind": "modern edition",
+      "title": "The Third Bowl",
+      "navTitle": "Lantern Harbor",
+      "date": "A fireside tale",
+      "dateKind": "Fiction",
       "dateContext": "Original Lantern Harbor fiction.",
-      "label": "Mascot fiction",
+      "label": "Fiction",
       "chapters": [
         {
           "id": "sanyou-t06-p01",
-          "title": "One place too few",
-          "text": "Two observatory windows are open and supper is getting cold. Green has set out bowls at two windows and spent all afternoon looking for a third side of the room. Then Blue reaches up and releases a latch below the little star chart.",
-          "alt": "Green appears in an observatory window over a steaming bowl with reflections on either side.",
+          "title": "Soup at the observatory",
+          "text": "The cook set out three bowls and went up to watch the game. One friend had just lost his general. “Two bowls will do,” said the cook. “Wait,” said the player who had won the army. “I need his advice.”",
+          "alt": "A penguin appears in an observatory window over a steaming bowl with reflections on either side.",
           "image": "assets/heritage/sanyou/sanyou-t06.webp",
           "assetId": "sanyou-t06",
           "claimIds": [
@@ -403,13 +433,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "abster"
-          ]
+          ],
+          "clue": {
+            "name": "Look in the window",
+            "x": 53,
+            "y": 65,
+            "note": "In this edition a player who gives checkmate takes command of the defeated army’s surviving pieces."
+          }
         },
         {
           "id": "sanyou-t06-p02",
-          "title": "The third window opens",
-          "text": "The chart swings out. Behind it is a window with a view past the other two into the same valley. Green puts the third bowl there. When all three lean forward, they can see one another reflected in the glass. Someone finally remembers to eat.",
-          "alt": "Green holds a third steaming bowl outside a row of warm windows.",
+          "title": "A most useful neighbour",
+          "text": "“Why should I help you?” asked the third friend. “Because I have inherited a whole army of troubles and you know the way round that mountain.” The cook fetched the third bowl. It came back empty.",
+          "alt": "A penguin holds a third steaming bowl outside a row of warm windows.",
           "image": "assets/heritage/sanyou/sanyou-t06b.webp",
           "assetId": "sanyou-t06b",
           "claimIds": [
@@ -423,30 +459,36 @@
             "abster"
           ],
           "question": {
-            "question": "Where is the hidden window?",
+            "question": "What may stay on the board after a general is defeated?",
             "answers": [
-              "Under the supper table",
-              "Behind the star chart"
+              "The defeated general itself",
+              "Its surviving pieces under new command"
             ],
             "correctIndex": 1,
-            "success": "The chart swings aside to reveal a third view of the valley.",
-            "retry": "Look again. The chart swings aside to reveal a third view of the valley."
+            "success": "Pieces can change hands, and knowing the terrain still matters.",
+            "retry": "Which part of the army did the winner inherit?"
           }
         }
       ],
       "evidence": {
-        "summary": "Original Lantern Harbor fiction.",
+        "summary": "Pieces can change hands, and knowing the terrain still matters.",
         "sources": [
           {
             "sourceId": "FIC",
             "label": "Original Lantern Harbor fiction",
             "url": "",
-            "locator": "The astronomer's supper"
+            "locator": "The Third Bowl"
+          },
+          {
+            "sourceId": "PLAY",
+            "label": "FONSO practice rules",
+            "locator": "San You Qi · How to Play",
+            "url": ""
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     }
   ],
-  "heroAlt": "The green guide lifts a folded pennant in a three-window observatory looking across ice."
+  "heroAlt": "The penguin lifts a folded pennant in a three window observatory looking across ice."
 }

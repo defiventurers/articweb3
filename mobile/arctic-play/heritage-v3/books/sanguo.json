@@ -5,18 +5,18 @@
   "tales": [
     {
       "id": "sanguo-t01",
-      "title": "Three names in the wind",
-      "navTitle": "Three names in the wind",
-      "date": "Third-century setting",
-      "dateKind": "approximate",
+      "title": "Three Ends to a Ribbon",
+      "navTitle": "China",
+      "date": "Three Kingdoms setting",
+      "dateKind": "Story setting",
       "dateContext": "The story setting and the origin date of the game are separate.",
-      "label": "Historical backdrop",
+      "label": "Story setting",
       "chapters": [
         {
           "id": "sanguo-t01-p01",
-          "title": "A banner at the window",
-          "text": "A gust gets into the hall before the guests do. Three lengths of silk snap overhead. Wei, Shu and Wu are the kingdoms remembered in this game's name. Red has a practical problem. Which way should the third banner face when every balcony overlooks the other two?",
-          "alt": "Red holds three ribbons at a window above Lantern Harbor.",
+          "title": "A quarrel in the wind",
+          "text": "Three kingdoms, Wei, Shu and Wu. Three players, each guarding a general. The first player asks, “Who is my opponent?” The wind catches the ribbons of the other two and flicks them both against his beak.",
+          "alt": "A penguin holds three ribbons at a window above Lantern Harbor.",
           "image": "assets/heritage/sanguo/sanguo-t01.webp",
           "assetId": "sanguo-t01",
           "claimIds": [
@@ -28,13 +28,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "retsba"
-          ]
+          ],
+          "clue": {
+            "name": "Gather the ribbons",
+            "x": 71,
+            "y": 41,
+            "note": "In Sanguo Qi you may be looking straight at one rival while another is coming round the corner."
+          }
         },
         {
           "id": "sanguo-t01-p02",
-          "title": "Two different clocks",
-          "text": "Green has brought a date for the kingdoms and one empty luggage tag. “What goes on this one?” The second tag belongs to the game. Its setting takes us back to divided China. A board can tell a much older story than the person who made it.",
-          "alt": "Green points to blank tags hanging beneath coloured ribbons.",
+          "title": "A name on each tag",
+          "text": "Write a kingdom on each tag. The names come from a time when China was divided in three. The game borrows that splendid quarrel. To find a written description of the board itself, we must turn the calendar many centuries forward.",
+          "alt": "A penguin points to blank tags hanging beneath coloured ribbons.",
           "image": "assets/heritage/sanguo/sanguo-t01b.webp",
           "assetId": "sanguo-t01b",
           "claimIds": [
@@ -48,25 +54,25 @@
             "abster"
           ],
           "question": {
-            "question": "Which part belongs to the third century?",
+            "question": "How many other players can threaten your general?",
             "answers": [
-              "The kingdoms that inspire the setting",
-              "A securely dated first match"
+              "Only the one opposite",
+              "Both of them"
             ],
-            "correctIndex": 0,
-            "success": "Wei, Shu and Wu give the story its setting. The first match remains undated.",
-            "retry": "Look again. Wei, Shu and Wu give the story its setting. The first match remains undated."
+            "correctIndex": 1,
+            "success": "Each of the three players has two rivals to watch.",
+            "retry": "Hold one ribbon and count the loose ends."
           }
         }
       ],
       "evidence": {
-        "summary": "The story setting and the origin date of the game are separate.",
+        "summary": "Each of the three players has two rivals to watch.",
         "sources": [
           {
             "sourceId": "MUR",
             "label": "H. J. R. Murray, A History of Chess (1913)",
             "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/A_History_of_Chess_HJR_Murray.pdf#page=151",
-            "locator": "Chapter VII, printed pp. 133–134, Game of the Three Kingdoms diagram and commentary"
+            "locator": "Chapter VII, printed pp. 133 and 134, Game of the Three Kingdoms diagram and commentary"
           },
           {
             "sourceId": "CAT",
@@ -75,23 +81,23 @@
             "locator": "Sanguo Qi"
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "sanguo-t02",
-      "title": "A game in a journal",
-      "navTitle": "A game in a journal",
-      "date": "1876 account",
-      "dateKind": "recording era",
-      "dateContext": "An account dated 1876 supplies a documentary anchor.",
-      "label": "Written record",
+      "title": "A Board Inside a Book",
+      "navTitle": "China",
+      "date": "1876",
+      "dateKind": "A published account",
+      "dateContext": "The scholarly account identifies a description from 1876. That date belongs to an account of play.",
+      "label": "A published account",
       "chapters": [
         {
           "id": "sanguo-t02-p01",
-          "title": "Where the trail picks up",
-          "text": "Imagine searching a shelf for a three-person chessboard and finding a journal instead. In 1876, O. von Möllendorff described a Chinese game of three kingdoms. For a reader far away, an account on paper could do what a travelling board could not.",
-          "alt": "Blue holds open a blank journal under a lamp.",
+          "title": "A very flat parcel",
+          "text": "Suppose you had to post a chessboard with three sides to a friend across the sea. What size box would you need? Here is a trick. Put the players, their pieces and the shape of the board into words.",
+          "alt": "A penguin holds open a blank journal under a lamp.",
           "image": "assets/heritage/sanguo/sanguo-t02.webp",
           "assetId": "sanguo-t02",
           "claimIds": [
@@ -103,13 +109,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "pengu"
-          ]
+          ],
+          "clue": {
+            "name": "Open the journal",
+            "x": 46,
+            "y": 72,
+            "note": "In 1876 a journal described a Chinese game of three kingdoms. A description can travel in a pocket."
+          }
         },
         {
           "id": "sanguo-t02-p02",
-          "title": "The blank in the calendar",
-          "text": "Blue slips a bookmark into the account. Green wants to wind the calendar all the way back to the first match. Here the paper trail runs thin. We can put this description on a timeline and still leave the first game's date open.",
-          "alt": "Green reaches toward a gap in a bookshelf behind an open book.",
+          "title": "The reader’s missing edge",
+          "text": "Our reader finds the account and sets two friends opposite one another. Where shall the third sit? She takes three slips of paper and brings their short ends together. Now every friend has a home edge and a choice of neighbours.",
+          "alt": "A penguin reaches toward a gap in a bookshelf behind an open book.",
           "image": "assets/heritage/sanguo/sanguo-t02b.webp",
           "assetId": "sanguo-t02b",
           "claimIds": [
@@ -123,44 +135,50 @@
             "abster"
           ],
           "question": {
-            "question": "What can we put beside 1876 on the timeline?",
+            "question": "What travelled to readers in 1876?",
             "answers": [
-              "A written description of the game",
-              "The printing of Murray’s diagram"
+              "A record of the very first match",
+              "An account of the game"
             ],
-            "correctIndex": 0,
-            "success": "The account is associated with Möllendorff. Murray’s illustration came later.",
-            "retry": "Look again. The account is associated with Möllendorff. Murray’s illustration came later."
+            "correctIndex": 1,
+            "success": "That year belongs to a description. The first players left us no such calling card.",
+            "retry": "What could fit between the covers of the journal?"
           }
         }
       ],
       "evidence": {
-        "summary": "An account dated 1876 supplies a documentary anchor.",
+        "summary": "That year belongs to a description. The first players left us no such calling card.",
         "sources": [
           {
             "sourceId": "MOL",
-            "label": "University of Jyväskylä dissertation, The N-dimensional N-person Chesslike Game Strategy Analysis Model",
+            "label": "University of Jyväskylä dissertation, The N dimensional N person Chesslike Game Strategy Analysis Model",
             "url": "https://jyx.jyu.fi/bitstream/handle/123456789/52149/978-951-39-6878-6_vaitos14122016.pdf#page=103",
             "locator": "Passage identifying O. von Möllendorff, Schachspiel der Chinesen (1876)"
+          },
+          {
+            "sourceId": "PLAY",
+            "label": "FONSO practice rules",
+            "locator": "Sanguo Qi · How to Play",
+            "url": ""
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "sanguo-t03",
-      "title": "The line with an elbow",
-      "navTitle": "The line with an elbow",
-      "date": "1913 publication",
-      "dateKind": "publication",
-      "dateContext": "Murray’s 1913 book reproduces a version of the three-sector diagram.",
-      "label": "Written record",
+      "title": "The Crooked Straight Line",
+      "navTitle": "China",
+      "date": "1913",
+      "dateKind": "A printed diagram",
+      "dateContext": "Murray’s 1913 book reproduces a version of the three sector diagram.",
+      "label": "A printed diagram",
       "chapters": [
         {
           "id": "sanguo-t03-p01",
-          "title": "A diagram travels again",
-          "text": "In his 1913 history of chess, H. J. R. Murray printed a diagram of the game. Each kingdom faces the other two. On the page, a line which starts out straight can change direction. Green tries to trace one with the edge of a ribbon.",
-          "alt": "Green bends a yellow ribbon at the centre of a folded paper shape.",
+          "title": "Take a ribbon for a walk",
+          "text": "Lay your ribbon along a line on the board. Keep going straight. Straight, mind you! Why, then, is the end of the ribbon pointing towards somebody else’s chair?",
+          "alt": "A penguin bends a yellow ribbon at the centre of a folded paper shape.",
           "image": "assets/heritage/sanguo/sanguo-t03.webp",
           "assetId": "sanguo-t03",
           "claimIds": [
@@ -172,13 +190,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "abster"
-          ]
+          ],
+          "clue": {
+            "name": "Trace the fold",
+            "x": 58,
+            "y": 71,
+            "note": "A square sheet has four corners. Fit three kingdoms together and the lines have to meet at unfamiliar angles."
+          }
         },
         {
           "id": "sanguo-t03-p02",
-          "title": "Fold a third side in",
-          "text": "Two friends can sit at opposite edges of a square and point straight across. Add a third friend. Where should their “across” land? The kink in Green's ribbon gives the question a shape. Murray's diagram gives us a particular answer to look at.",
-          "alt": "Blue follows a curved blue line across a map towards a folding screen.",
+          "title": "The bend in the road",
+          "text": "In 1913 H. J. R. Murray printed a diagram of this curious board. At a join, a route can bend on the page. When you play, follow the connected points. Your ruler has never played Sanguo Qi. It will lead you astray.",
+          "alt": "A penguin follows a curved blue line across a map towards a folding screen.",
           "image": "assets/heritage/sanguo/sanguo-t03b.webp",
           "assetId": "sanguo-t03b",
           "claimIds": [
@@ -192,44 +216,50 @@
             "pengu"
           ],
           "question": {
-            "question": "Which date belongs to Murray’s printed diagram?",
+            "question": "How do you follow a route through a join?",
             "answers": [
-              "1913, the book’s publication.",
-              "The third century, the story setting."
+              "Extend a ruler across the gap",
+              "Trace the connected points"
             ],
-            "correctIndex": 0,
-            "success": "Murray printed a diagram in 1913. The kingdoms give the game its setting.",
-            "retry": "Look again. Murray’s 1913 book reproduces a version of the three-sector diagram."
+            "correctIndex": 1,
+            "success": "A line may change its angle where two parts of the board meet.",
+            "retry": "Look where the ribbon bends. Does the road itself end?"
           }
         }
       ],
       "evidence": {
-        "summary": "Murray’s 1913 book reproduces a version of the three-sector diagram.",
+        "summary": "A line may change its angle where two parts of the board meet.",
         "sources": [
           {
             "sourceId": "MUR",
             "label": "H. J. R. Murray, A History of Chess (1913)",
             "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/A_History_of_Chess_HJR_Murray.pdf#page=151",
-            "locator": "Chapter VII, printed pp. 133–134, Game of the Three Kingdoms diagram and commentary"
+            "locator": "Chapter VII, printed pp. 133 and 134, Game of the Three Kingdoms diagram and commentary"
+          },
+          {
+            "sourceId": "PLAY",
+            "label": "FONSO practice rules",
+            "locator": "Sanguo Qi · How to Play",
+            "url": ""
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "sanguo-t04",
-      "title": "Three pieces of one table",
-      "navTitle": "Three pieces of one table",
-      "date": "FONSO edition",
-      "dateKind": "modern edition",
+      "title": "The Empty Stool",
+      "navTitle": "Lantern Harbor",
+      "date": "Our edition",
+      "dateKind": "How to play",
       "dateContext": "The 135 intersections describe the selected FONSO reconstruction.",
-      "label": "Reconstruction",
+      "label": "How to play",
       "chapters": [
         {
           "id": "sanguo-t04-p01",
-          "title": "Meet at the seam",
-          "text": "In the Harbor reconstruction, three sectors share a playing surface with 135 intersections. Blue walks the edge of the hall as if walking around a table. At each doorway another view opens up. Where you sit changes which two kingdoms you see across the middle.",
-          "alt": "Blue leans over a miniature three-wing illuminated table surrounded by stools.",
+          "title": "A stool begins to rock",
+          "text": "Three stools. Three generals. 135 places where lines meet. In our game, your pieces stand on those meeting points. Now you have left one rival with no legal reply. A stool stands empty. What becomes of that army?",
+          "alt": "A penguin leans over a miniature three wing illuminated table surrounded by stools.",
           "image": "assets/heritage/sanguo/sanguo-t04.webp",
           "assetId": "sanguo-t04",
           "claimIds": [
@@ -241,13 +271,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "pengu"
-          ]
+          ],
+          "clue": {
+            "name": "Count the seats",
+            "x": 57,
+            "y": 61,
+            "note": "Each player begins with sixteen pieces. Even when a general leaves, many of those pieces may still be standing."
+          }
         },
         {
           "id": "sanguo-t04-p02",
-          "title": "A seat for the last arrival",
-          "text": "The third stool wobbles. Green slides a folded program under one leg and sits down. Now the table feels finished. A third player has decisions of their own. Watching only the guest across from you leaves a whole flank of the conversation unheard.",
-          "alt": "Green slides a folded card beneath a wooden stool.",
+          "title": "Unexpected guests",
+          "text": "In this position you claim the defeated army. Its general leaves the board. The other pieces stay exactly where they are, under your command. Have a look at the far side of the table. You have friends in some very surprising places.",
+          "alt": "A penguin slides a folded card beneath a wooden stool.",
           "image": "assets/heritage/sanguo/sanguo-t04b.webp",
           "assetId": "sanguo-t04b",
           "claimIds": [
@@ -261,19 +297,19 @@
             "abster"
           ],
           "question": {
-            "question": "What does 135 count in this reconstruction?",
+            "question": "Which piece leaves when you claim the army?",
             "answers": [
-              "Intersections on each sector",
-              "Intersections across the shared board"
+              "The defeated general",
+              "Every surviving chariot"
             ],
-            "correctIndex": 1,
-            "success": "The count covers the whole three-sector playing surface.",
-            "retry": "Look again. The count covers the whole three-sector playing surface."
+            "correctIndex": 0,
+            "success": "The general goes. Surviving pieces can change hands on the board.",
+            "retry": "Look for the single empty seat."
           }
         }
       ],
       "evidence": {
-        "summary": "The 135 intersections describe the selected FONSO reconstruction.",
+        "summary": "The general goes. Surviving pieces can change hands on the board.",
         "sources": [
           {
             "sourceId": "CAT",
@@ -288,23 +324,23 @@
             "locator": "Hall of Changing Banners"
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "sanguo-t05",
-      "title": "Whose piece is it now?",
-      "navTitle": "Whose piece is it now?",
-      "date": "FONSO edition",
-      "dateKind": "modern edition",
+      "title": "The Tailor and the Ring",
+      "navTitle": "Lantern Harbor",
+      "date": "Our edition",
+      "dateKind": "How to play",
       "dateContext": "The owner ring belongs to this digital presentation.",
-      "label": "Reconstruction",
+      "label": "How to play",
       "chapters": [
         {
           "id": "sanguo-t05-p01",
-          "title": "The paint stays put",
-          "text": "Red reaches for the paint pot when control of a defeated kingdom's pieces passes to another player in this edition. Green nudges the pot shut. The piece keeps its original appearance. A separate owner ring tells the player who can command it now.",
-          "alt": "Red lowers a brass ring beside a wooden disc on a cloth.",
+          "title": "A very busy tailor",
+          "text": "“New coats for the whole army? By tomorrow?” cried the tailor. “Give me a little brass ring and I shall have the work done before tea.” He slipped it round the foot of a chariot.",
+          "alt": "A penguin lowers a brass ring beside a wooden disc on a cloth.",
           "image": "assets/heritage/sanguo/sanguo-t05.webp",
           "assetId": "sanguo-t05",
           "claimIds": [
@@ -316,13 +352,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "retsba"
-          ]
+          ],
+          "clue": {
+            "name": "Pick up the ring",
+            "x": 60,
+            "y": 70,
+            "note": "In our game the rim shows who gives the orders now. The picture inside still tells you which piece you are looking at."
+          }
         },
         {
           "id": "sanguo-t05-p02",
-          "title": "Read both signs",
-          "text": "Think of a borrowed coat with a name tag pinned to it. The cloth tells one story, the tag another. In this hall, look at the piece and its controller marker separately. Can you pick the label that would still make sense in a black-and-white picture?",
-          "alt": "Green holds a blank tag beside a coat with a disc and ring on the bench.",
+          "title": "A coat remembers",
+          "text": "The chariot kept its old coat. It kept its chariot moves too. But when the third player had finished and your turn came round, the chariot answered to you. Changing command had cost the tailor exactly one ring.",
+          "alt": "A penguin holds a blank tag beside a coat with a disc and ring on the bench.",
           "image": "assets/heritage/sanguo/sanguo-t05b.webp",
           "assetId": "sanguo-t05b",
           "claimIds": [
@@ -336,44 +378,50 @@
             "abster"
           ],
           "question": {
-            "question": "What identifies the new controller in the FONSO edition?",
+            "question": "Does a change of command buy an extra turn?",
             "answers": [
-              "New paint on the original piece.",
-              "The owner ring."
+              "No, wait for your turn",
+              "Yes, immediately"
             ],
-            "correctIndex": 1,
-            "success": "The original artwork stays in place. The controller indicator changes.",
-            "retry": "Look again. The owner ring belongs to this digital presentation."
+            "correctIndex": 0,
+            "success": "You can use the inherited piece when your own turn comes round.",
+            "retry": "Even the quickest tailor cannot move the hands of the clock."
           }
         }
       ],
       "evidence": {
-        "summary": "The owner ring belongs to this digital presentation.",
+        "summary": "You can use the inherited piece when your own turn comes round.",
         "sources": [
           {
             "sourceId": "CTX",
             "label": "Lantern Harbor · hall notes",
             "url": "",
             "locator": "Hall of Changing Banners"
+          },
+          {
+            "sourceId": "PLAY",
+            "label": "FONSO practice rules",
+            "locator": "Sanguo Qi · How to Play",
+            "url": ""
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     },
     {
       "id": "sanguo-t06",
-      "title": "The banner mender",
-      "navTitle": "The banner mender",
-      "date": "Tonight in Lantern Harbor",
-      "dateKind": "modern edition",
+      "title": "A Stitch for the Morning",
+      "navTitle": "Lantern Harbor",
+      "date": "A fireside tale",
+      "dateKind": "Fiction",
       "dateContext": "Original Lantern Harbor fiction.",
-      "label": "Mascot fiction",
+      "label": "Fiction",
       "chapters": [
         {
           "id": "sanguo-t06-p01",
-          "title": "A knot that comes loose",
-          "text": "After the last guest leaves, Green discovers the trouble with the banners. Someone has sewn each one to its own balcony. By morning she has found a better way. She threads a loop on the back of each so a banner can travel.",
-          "alt": "Green sews a loop onto a blue banner beside a large spool.",
+          "title": "The mender’s bargain",
+          "text": "Every evening the banner mender sewed three flags to three poles. Every morning a player came running. “Wrong pole! That kingdom changed hands last night.” By Thursday the mender had run out of patience and nearly out of thread.",
+          "alt": "A penguin sews a loop onto a blue banner beside a large spool.",
           "image": "assets/heritage/sanguo/sanguo-t06.webp",
           "assetId": "sanguo-t06",
           "claimIds": [
@@ -385,13 +433,19 @@
           "interaction": null,
           "illustratorHostIds": [
             "abster"
-          ]
+          ],
+          "clue": {
+            "name": "Find the golden loop",
+            "x": 60,
+            "y": 69,
+            "note": "A loop will slip over any pole. The mender has been watching the way a captured army changes hands."
+          }
         },
         {
           "id": "sanguo-t06-p02",
-          "title": "Leave the dye alone",
-          "text": "At dawn Red finds the three lengths of silk hanging over different doors. The colours are just as bright as yesterday. At the foot of the stairs a spool of gold thread waits beside an empty chair. Green has left the last loop for you.",
-          "alt": "Red finds three banners over adjacent archways with an unfinished loop beside a chair.",
+          "title": "The third door",
+          "text": "On Friday he made loops. On Saturday he sat down to play. While his two neighbours quarrelled over one banner, he marched a chariot through a door they had both left open. That night he hung up his own flag and went to bed early.",
+          "alt": "A penguin finds three banners over adjacent archways with an unfinished loop beside a chair.",
           "image": "assets/heritage/sanguo/sanguo-t06b.webp",
           "assetId": "sanguo-t06b",
           "claimIds": [
@@ -405,30 +459,36 @@
             "retsba"
           ],
           "question": {
-            "question": "How does the mender let a banner change balconies?",
+            "question": "Before you make a tempting move against one rival, what else should you check?",
             "answers": [
-              "Sew a loop on the back.",
-              "Dye the cloth another colour."
+              "The other rival’s next move",
+              "The age of the banner"
             ],
             "correctIndex": 0,
-            "success": "A loop lets each banner travel while keeping its colour.",
-            "retry": "Look again. A loop lets each banner travel while keeping its colour."
+            "success": "A third player may profit from the opening you leave behind.",
+            "retry": "Remember who slipped through the unguarded door."
           }
         }
       ],
       "evidence": {
-        "summary": "Original Lantern Harbor fiction.",
+        "summary": "A third player may profit from the opening you leave behind.",
         "sources": [
           {
             "sourceId": "FIC",
             "label": "Original Lantern Harbor fiction",
             "url": "",
-            "locator": "The banner mender"
+            "locator": "A Stitch for the Morning"
+          },
+          {
+            "sourceId": "PLAY",
+            "label": "FONSO practice rules",
+            "locator": "Sanguo Qi · How to Play",
+            "url": ""
           }
         ],
-        "artNote": "Original fictional illustration. All host dialogue, garments and settings are imagined. Read the source panel for the historical or edition claim."
+        "artNote": "The penguins and their conversations belong to Lantern Harbor. The illustrations imagine the scene."
       }
     }
   ],
-  "heroAlt": "The red guide watches long ribbons converge above three illuminated pavilions."
+  "heroAlt": "The penguin watches long ribbons converge above three illuminated pavilions."
 }
