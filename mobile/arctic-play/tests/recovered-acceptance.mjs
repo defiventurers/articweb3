@@ -24,6 +24,8 @@ const versions={
  '7e2e25a06577262bd2cfba8ff753a0e1608f3df6037aa6bcda2afbb74bd0081f':'5.11.2',
 };
 const migration=true;
+versions['79725d99c2a876b6823f374b74197c6bd668210892faaa680f867f5e2431faf3']='5.12.1';
+versions['4c43de24fb9d7582e59ec076154ccab358bc72f9855a020d285a8a5167bd8f36']='5.12.3';
 versions['b89fa19ed1154d750ac099b541b44863bc8704ea69fa93bdbf26a80d406ffd35']='5.12.2';
 versions['af6ba7f56c95ae89ab421ea4ca15450107f0d78ddd2ad7cf0041e0c4194c448e']='5.12.0';
 assert.ok(versions[appHash],'This harness requires an exact pinned app.js; unknown inputs are rejected.');
@@ -58,7 +60,19 @@ function workerContext(name,reply){
  return context;
 }
 
-function open({stored={},signedIn=true,unavailable=false}={}){
+const previous=process.env.FONSO_UPGRADE_FROM;
+const initialSource=previous?fs.readFileSync(path.join(previous,'app.js'),'utf8'):source;
+const initialVersion=versions[sha(initialSource)];
+if(previous){
+ assert.equal(versions[appHash],'5.12.3');
+ assert.ok(['5.12.1','5.12.2'].includes(initialVersion));
+ for(const name of ['local-transfer.js',...Object.keys(expectedWorkers)]){
+   assert.equal(sha(fs.readFileSync(path.join(previous,name))),sha(fs.readFileSync(path.join(assets,name))),name);
+ }
+}
+function open({stored={},signedIn=true,unavailable=false,script=source}={}){
+ const nativeVersion=versions[sha(script)];
+ const nativeCode={'5.12.1':121,'5.12.2':122,'5.12.3':123}[nativeVersion];
  const errors=[],requests=[],workerRequests=[],authOpens=[];
  const virtualConsole=new VirtualConsole();
  virtualConsole.on('jsdomError',error=>errors.push(error.message));
@@ -74,7 +88,7 @@ function open({stored={},signedIn=true,unavailable=false}={}){
    w.XMLHttpRequest=class{open(){throw Error('External XHR is prohibited in retained APK fixtures.');}};
    w.HTMLElement.prototype.scrollIntoView=function(){};
    w.HTMLElement.prototype.scrollTo=function(){};
-   w.Android={appReady(){},setDarkTheme(){},...(migration?{getAppInfo:()=>JSON.stringify({packageName:'antarcticgaming.co.fonso',versionName:'5.12.0',versionCode:120})}:{}),openAuth(url){if(migration){const u=new URL(url);assert.equal(u.searchParams.get('client'),'fonso');assert.equal(u.searchParams.get('provider'),'para');}authOpens.push(url);return true;}};
+   w.Android={appReady(){},setDarkTheme(){},...(migration?{getAppInfo:()=>JSON.stringify({packageName:'antarcticgaming.co.fonso',versionName:nativeCode?nativeVersion:'5.12.0',versionCode:nativeCode||120})}:{}),openAuth(url){if(migration){const u=new URL(url);assert.equal(u.searchParams.get('client'),'fonso');assert.equal(u.searchParams.get('provider'),'para');}authOpens.push(url);return true;}};
    w.Image=class{
     constructor(){this.complete=true;this.naturalWidth=1200;this.naturalHeight=800;}
     set src(value){this._src=value;queueMicrotask(()=>this.onload?.());}
@@ -123,7 +137,7 @@ function open({stored={},signedIn=true,unavailable=false}={}){
  const w=dom.window,d=w.document;
  w.eval(fs.readFileSync(path.join(assets,'local-transfer.js'),'utf8'));
  const register=w.FonsoLocalTransfer.setEngine; w.FonsoLocalTransfer.setEngine=engine=>{w.__testEngine=engine;register(engine);};
- w.eval(source);
+ w.eval(script);
  return{dom,w,d,errors,requests,workerRequests,authOpens,get exchanges(){return exchanges;},get nativeSession(){return nativeSession;},
   snapshot:()=>Object.fromEntries(Array.from({length:w.localStorage.length},(_,i)=>{const key=w.localStorage.key(i);return[key,w.localStorage.getItem(key)];})),
  };
@@ -134,7 +148,7 @@ const saved=h=>JSON.parse(h.w.localStorage.getItem('arctic-play.v1.practice.domi
 const checks=[];
 let first,restored,login,held;
 try{
- first=open();await waitFor(()=>first.d.querySelector('.home-chaturanga'),'retained Home');
+ first=open({script:initialSource});await waitFor(()=>first.d.querySelector('.home-chaturanga'),'retained Home');
  first.d.querySelector('.home-chaturanga').click();
  await waitFor(()=>first.d.querySelector('.cg-panel[data-game=dominion]'),'Chaturanga setup');
  button(first.d,'Learn').click();await waitFor(()=>containing(first.d,'How to play'),'retained Learn tab');
@@ -200,6 +214,7 @@ try{
  const tampered=JSON.parse(transferText);tampered.matches[0].actions[1].id='impossible-action';assert.throws(()=>api.parseTransfer(JSON.stringify(tampered),eng));
  tampered.matches[0].actions[1].id=JSON.parse(transferText).matches[0].actions[1].id;tampered.matches[0].wallet='secret';assert.throws(()=>api.parseTransfer(JSON.stringify(tampered),eng));
  checks.push('Verified local practice transfer reproduces real saved Chaturanga board; consent, no overwrite, non-competitive status and malformed action/extra-field rejection pass.');
+ if(previous)checks.push('Chaturanga save from '+initialVersion+' resumed in '+versions[appHash]+' with identical board, turn, history and match identity in JS.');
  checks.push('JS Android-Back closes the modal, returns Home, and a fresh app realm restores the same saved match.');
 
  const practiceBefore=JSON.stringify(saved(restored));

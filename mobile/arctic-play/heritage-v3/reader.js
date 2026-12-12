@@ -39,7 +39,8 @@ function discovery(chapter) {
     '<p role="status" aria-live="polite"></p><button class="hall-reset" data-discovery="' + type + '" data-choice="reset">Try again</button></div></details>';
   if (!chapter.question && !chapter.exercise) return '';
   return '<div class="hall-discoveries">' + make(chapter.question,'question','Try a discovery') +
-    make(chapter.exercise,'exercise','Try a move') + '</div>';
+    make(chapter.exercise,'exercise','Try a move') +
+    (chapter.exercise ? '<button class="practice-start" data-drill="start">Play the position</button>' : '') + '</div>';
 }
 function answerDiscovery(button) {
   const b = extendedTales.get(storyState.id);

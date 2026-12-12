@@ -1,6 +1,6 @@
 """Scope additions to the authenticated Games v3 assets."""
 from pathlib import Path
-import json, html
+import json, html, subprocess, tempfile
 from urllib.parse import urlsplit
 ROOT=Path(__file__).resolve().parent
 GAMES='assets/games-v3/'
@@ -42,6 +42,19 @@ def story_data(files):
         books[game]=b
     check(len([n for n in files if n.startswith(GAMES+'assets/heritage/')])==111,'Wrong artwork set')
     return 'const heritageBooks = '+compact(books).decode()+';\n'+(ROOT/'reader.js').read_text()+'\n'
+def drills(files):
+    with tempfile.TemporaryDirectory() as tmp:
+        for name in ('bot.js','learn.js','co-tu-lenh-bot.js','shanshui-bot.js'):
+            (Path(tmp)/name).write_bytes(files['assets/'+name])
+        data=json.loads(subprocess.check_output(['node',ROOT/'make-drills.cjs',tmp]))
+    for b in data['boards'].values():
+        for k in ('image','overlay'):
+            if b.get(k):check('assets/'+b[k] in files,'Missing board')
+    for d in data['drills'].values():
+        for step in d['steps']:
+            for state in [step['before'],*[a['after'] for a in step['choices']]]:
+                for p in state:check('assets/'+p['sprite'] in files,'Missing sprite')
+    return 'const positions = '+compact(data).decode()+';\n'+(ROOT/'drills.js').read_text()+'\n'
 def adapt(files):
     js=files[GAMES+'games.js'].decode()
     def sub(old,new):
@@ -68,14 +81,18 @@ def adapt(files):
     old="""${g.id === 'xiangqi' ? `<button class="secondary-button favorite-button" data-story="""
     sub(old,'${heritageBooks[g.id] ? `<button class="secondary-button favorite-button" data-story="${heritageBooks[g.id].tales[0].id}">${icon("book")}Read Tales of ${g.title}</button>` : '+old[2:])
     sub('function bookFor(taleId) {',story_data(files)+'function bookFor(taleId) {')
+    sub("function openDialog(html, storyMode = false) {",drills(files)+"function openDialog(html, storyMode = false) {")
+    sub("if (button.dataset.discovery)", "if (button.dataset.drill) return practiceAction(button.dataset.drill, Number(button.dataset.index));\n  if (button.dataset.discovery)")
+    sub("!dialog.classList.contains('story-dialog') ||","dialog.querySelector('.practice-board') || !dialog.classList.contains('story-dialog') ||")
+    sub("if (!dialog.open) return false;", "if (!dialog.open) return false;\n    if (leavePractice()) return true;")
     files[GAMES+'games.js']=js.encode()
-    files[GAMES+'games.css']+=b'\n'+(ROOT/'reader.css').read_bytes()
-    files['assets/app.js']=change(files['assets/app.js'],b'versionName:`5.12.1`,versionCode:121',b'versionName:`5.12.2`,versionCode:122')
-    files['assets/game-assets-sw.js']=change(files['assets/game-assets-sw.js'],b'5.12.1-fonso',b'5.12.2-fonso')
+    files[GAMES+'games.css']+=b'\n'+(ROOT/'reader.css').read_bytes()+b'\n'+(ROOT/'drills.css').read_bytes()
+    files['assets/app.js']=change(files['assets/app.js'],b'versionName:`5.12.1`,versionCode:121',b'versionName:`5.12.3`,versionCode:123')
+    files['assets/game-assets-sw.js']=change(files['assets/game-assets-sw.js'],b'5.12.1-fonso',b'5.12.3-fonso')
     for path in ('assets/app-version.json','assets/game-assets.json'):
         doc=json.loads(files[path]);check(doc['version']=='5.12.1','Unexpected embedded version')
-        doc['version']='5.12.2'
+        doc['version']='5.12.3'
         if 'assets' in doc:
             for r in doc['assets']:r['bytes']=len(files['assets/'+r['url']])
-        else:doc['versionCode']=122
+        else:doc['versionCode']=123
         files[path]=compact(doc)
