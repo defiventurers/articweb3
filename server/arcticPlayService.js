@@ -11,11 +11,14 @@ const LONG_DICE_CAPABILITY='chaturanga-long-dice-v1';
 const dominionLongReady=engine.create('dominion',{rulesProfile:LONG_DICE_CAPABILITY}).rulesProfile===LONG_DICE_CAPABILITY;
 const dominionTeamsReady=engine.create('dominion',{teamMode:'2v2'}).teamMode==='2v2';
 const ROOM_GAME_ID = 'arctic-play';
+const {familyRooms,CAPABILITY}=require('./fonsoPrivateRooms');
 const hash = token => createHash('sha256').update(String(token || '')).digest('hex');
 const nameOf = value => String(value || 'Player').replace(/[\u0000-\u001f\u007f]/g,'').trim().slice(0,24) || 'Player';
 const publicPlayer = p => ({id:p.id,name:p.name,seat:p.seat,ready:p.ready,bot:!!p.bot});
 
-function createArcticPlayService({rooms,send,ok,fail,saveRoomSafe=async()=>{},loadSavedRoom=async()=>null,companyOptions,accessOptions={},fairOptions={},requireLogin=true}) {
+function createArcticPlayService({rooms,send,ok,fail,saveRoomSafe=async()=>{},loadSavedRoom=async()=>null,companyOptions,accessOptions={},fairOptions={},requireLogin=true,guestOptions={}}) {
+  const guest=familyRooms(rooms,guestOptions);
+  const expiryTimer=setInterval(()=>{guest.sweep();for(const [ws,sub] of subscriptions)if(!rooms.has(sub.roomCode))subscriptions.delete(ws);},60000);expiryTimer.unref?.();
   const subscriptions = new Map(), bots = new Map(), writes = new Map(), rates = new WeakMap(), processing = new Set();
   const workers=createArcticPlayWorkerPool();
   const company=require('./companyService').createCompanyService({...companyOptions,launchOptions:{rooms,...companyOptions?.launchOptions}});
@@ -24,7 +27,7 @@ function createArcticPlayService({rooms,send,ok,fail,saveRoomSafe=async()=>{},lo
   const access=require('./companyAccess').createAccessService({store:company.store,withAccount:company.withAccountSession,onVerifiedProgress:company.syncPassportAchievements,...accessOptions});
   const settling=new Set();
   const proofParts=new WeakMap();
-  function settleAccess(room){if(room.status!=='finished'||settling.has(room.matchId))return;settling.add(room.matchId);access.recordRoom(room).then(()=>{for(const [ws,s]of subscriptions)if(s.roomCode===room.roomCode&&ws.readyState===1)send(ws,{type:'ap_access_refresh',payload:{}});}).catch(e=>console.error('[arctic-play] Unlock save pending:',e.message)).finally(()=>settling.delete(room.matchId));}
+  function settleAccess(room){if(room.fonsoGuest)return;if(room.status!=='finished'||settling.has(room.matchId))return;settling.add(room.matchId);access.recordRoom(room).then(()=>{for(const [ws,s]of subscriptions)if(s.roomCode===room.roomCode&&ws.readyState===1)send(ws,{type:'ap_access_refresh',payload:{}});}).catch(e=>console.error('[arctic-play] Unlock save pending:',e.message)).finally(()=>settling.delete(room.matchId));}
   function requireTeamClient(room,payload){
     if(room.gameState?.rulesProfile===LONG_DICE_CAPABILITY&&!(Array.isArray(payload.capabilities)&&payload.capabilities.includes(LONG_DICE_CAPABILITY)))throw new Error('This table uses four-sided Chaturanga dice. Update the app to join.');
     if(room.tableId?.startsWith('shanshui') && !(Array.isArray(payload.capabilities)&&payload.capabilities.includes('shanshui-antarctic-v1')))throw new Error('This Shanshui table requires the Antarctic v1 client. Update the app.');
@@ -62,6 +65,7 @@ function createArcticPlayService({rooms,send,ok,fail,saveRoomSafe=async()=>{},lo
     for(const [ws,s] of subscriptions) if(s.roomCode===room.roomCode && ws.readyState===1) send(ws,packet);
   }
   function persist(room,strict=false) {
+    if(room.fonsoGuest)return Promise.resolve();
     room.updatedAt=new Date().toISOString();
     const snapshot=JSON.parse(JSON.stringify(room));
     const previous=writes.get(room.roomCode) || Promise.resolve();
@@ -71,11 +75,13 @@ function createArcticPlayService({rooms,send,ok,fail,saveRoomSafe=async()=>{},lo
     return next;
   }
   function advance(room) {
+    if(room.fonsoGuest&&!rooms.has(room.roomCode))return;
     room.revision++;
     if(engine.result(room.gameState)) room.status='finished';
     broadcast(room); persist(room); schedule(room);settleAccess(room);
   }
   function schedule(room) {
+    if(room.fonsoGuest&&!rooms.has(room.roomCode))return;
     if(bots.has(room.roomCode) || processing.has(room.roomCode)) return;
     if(room.status!=='playing') return;
     if(fair.continuationBlockReason(room))return;
@@ -113,7 +119,14 @@ function createArcticPlayService({rooms,send,ok,fail,saveRoomSafe=async()=>{},lo
     try {
       if(!payload || typeof payload!=='object' || Array.isArray(payload)) throw new Error('Invalid app request.');
       rate(ws,'requests',180);
-      const actor=requireLogin?await company.withAccountSession(payload.cloudSession,a=>({id:a.id})):null;
+      const isGuest=guest.permit(payload);
+      if(isGuest){
+        if(!['ap_room_preview','ap_room_create','ap_room_join','ap_room_get','ap_room_seat','ap_room_ready','ap_room_start','ap_game_action','ap_room_leave','ap_room_detach'].includes(type))throw Error('Only private game controls are available.');
+        if(payload.cloudSession||payload.fairKey||payload.fairIntent)throw Error('Guest rooms do not use accounts or proof keys.');
+        if(type==='ap_room_preview'||type==='ap_room_join')guest.lookup(ws,payload.roomCode);
+        else if(type!=='ap_room_create')guest.sweep();
+      }
+      const actor=requireLogin&&!isGuest?await company.withAccountSession(payload.cloudSession,a=>({id:a.id})):null;
       if(type==='ap_access_open')return ok(ws,requestId,type+'_ok',await access.open(payload));
       if(type==='ap_access_status')return ok(ws,requestId,type+'_ok',await access.snapshot(payload));
       if(type==='ap_access_complete')return ok(ws,requestId,type+'_ok',await access.action(payload,'complete'));
@@ -131,15 +144,15 @@ function createArcticPlayService({rooms,send,ok,fail,saveRoomSafe=async()=>{},lo
         }else rate(ws,'proof',6);
         const proof=await workers.run({accessProof:input});return ok(ws,requestId,type+'_ok',await access.action(payload,'win',proof));
       }
-      if(type==='ap_room_preview'){rate(ws,'preview',15);const r=getRoom(payload.roomCode);return ok(ws,requestId,type+'_ok',{roomCode:r.roomCode,tableId:r.tableId,status:r.status});}
+      if(type==='ap_room_preview'){rate(ws,'preview',15);const r=isGuest?rooms.get(codeOf(payload.roomCode)):getRoom(payload.roomCode);guest.match(r,isGuest);if(r.gameId==='co-tu-lenh'&&isGuest)return ok(ws,requestId,type+'_ok',{roomCode:r.roomCode,tableId:'co-tu-lenh',status:r.status});if(r.gameId!==ROOM_GAME_ID)throw Error('Room not found.');return ok(ws,requestId,type+'_ok',{roomCode:r.roomCode,tableId:r.tableId,status:r.status});}
       let room, me, token, storedRevision=null;
       if(type==='ap_room_create') {
         rate(ws,'create',6);
         const definition=engine.game(payload.tableId); if(!definition) throw new Error('Choose a game from Arctic Play.');
         const id=playerId(payload.playerId);
-        const grant=await access.authorize(payload,definition.id);
+        const grant=isGuest?{owner:null}:await access.authorize(payload,definition.id);
         if([...rooms.values()].filter(r=>r.gameId===ROOM_GAME_ID&&r.status==='waiting'&&r.hostId===id).length>=5) throw new Error('You already have five waiting rooms. Reuse one of them.');
-        let code; do {code=Array.from(randomBytes(6),x=>'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[x%32]).join('');} while(rooms.has(code));
+        let code;if(isGuest)code=guest.fresh(ws);else do {code=Array.from(randomBytes(6),x=>'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[x%32]).join('');} while(rooms.has(code));
         if(payload.teamMode!=null&&(!['2v2','free-for-all'].includes(payload.teamMode)||definition.id!=='dominion'))throw new Error('Choose a supported Arctic Dominion mode.');
         if(payload.rulesProfile!=null&&(definition.id!=='dominion'||payload.rulesProfile!==LONG_DICE_CAPABILITY))throw new Error('Choose a supported rules edition.');
         if(payload.rulesProfile===LONG_DICE_CAPABILITY&&(!dominionLongReady||!payload.capabilities?.includes(LONG_DICE_CAPABILITY)))throw new Error('Update the app and game service for four-sided Chaturanga dice.');
@@ -148,34 +161,35 @@ function createArcticPlayService({rooms,send,ok,fail,saveRoomSafe=async()=>{},lo
         requireTeamClient({gameState,tableId:definition.id},payload);
         if(payload.seat!=null&&!definition.seats.includes(payload.seat))throw new Error('Choose a kingdom at this table.');
         const seat=payload.seat||definition.seats[0];
-        const created=newPlayer(id,payload.name,seat);token=created.token;created.player.accessOwner=grant.owner;
+        const created=newPlayer(id,isGuest?engine.seatName(definition.id,seat)+' player':payload.name,seat);token=created.token;created.player.accessOwner=grant.owner;
         room={gameId:ROOM_GAME_ID,tableId:definition.id,rulesetVersion:engine.VERSION,roomCode:code,roomMode:'free',visibility:'private',status:'waiting',matchId:randomUUID(),hostId:id,players:{[id]:created.player},gameState,chat:[],revision:0,createdAt:Date.now()};
-        room.fairEnabled=fair.enabled()&&Array.isArray(payload.capabilities)&&payload.capabilities.includes('fair-play-v1');if(room.fairEnabled)created.player.fairKey=await fair.validateKey(payload.fairKey);
+        if(isGuest)guest.mark(room);room.fairEnabled=!isGuest&&fair.enabled()&&Array.isArray(payload.capabilities)&&payload.capabilities.includes('fair-play-v1');if(room.fairEnabled)created.player.fairKey=await fair.validateKey(payload.fairKey);
         room.accessVersion=1;room.actionCount=0;rooms.set(code,room);attach(ws,room,created.player);await persist(room);
       } else if(type==='ap_room_join') {
         rate(ws,'join',30);
-        room=getRoom(payload.roomCode);requireTeamClient(room,payload);const id=playerId(payload.playerId);
+        room=getRoom(payload.roomCode);guest.match(room,isGuest);requireTeamClient(room,payload);const id=playerId(payload.playerId);
         if(room.players[id]) {
-          me=authenticate(room,payload);requireRoomAccount(me,actor);if(room.status==='waiting'){const grant=await access.authorize(payload,room.tableId);me.accessOwner=grant.owner;}attach(ws,room,me);
+          me=authenticate(room,payload);if(!isGuest)requireRoomAccount(me,actor);if(!isGuest&&room.status==='waiting'){const grant=await access.authorize(payload,room.tableId);me.accessOwner=grant.owner;}attach(ws,room,me);
         } else {
           if(room.status!=='waiting') throw new Error('This match has started. Only its original players can rejoin.');
-          const grant=await access.authorize(payload,room.tableId);
+          const grant=isGuest?{owner:null}:await access.authorize(payload,room.tableId);
           const definition=engine.game(room.tableId);
           const used=Object.values(room.players).map(p=>p.seat);
           if(payload.seat!=null&&(!definition.seats.includes(payload.seat)||used.includes(payload.seat)))throw new Error('That kingdom is unavailable. Choose an open seat.');
           const seat=payload.seat||definition.seats.find(s=>!used.includes(s));
           if(!seat) throw new Error('This table is full. Ask your friend to create a new room.');
-          const created=newPlayer(id,payload.name,seat);token=created.token;created.player.accessOwner=grant.owner;
+          const created=newPlayer(id,isGuest?engine.seatName(definition.id,seat)+' player':payload.name,seat);token=created.token;created.player.accessOwner=grant.owner;
           if(room.fairEnabled){if(!payload.capabilities?.includes('fair-play-v1'))throw Error('Update the app to join this signed table.');created.player.fairKey=await fair.validateKey(payload.fairKey);}
           room.players[id]=created.player;room.revision++;attach(ws,room,created.player);await persist(room);
         }
         broadcast(room);
       } else {
-        room=getRoom(payload.roomCode);requireTeamClient(room,payload);me=authenticate(room,payload);requireRoomAccount(me,actor);attach(ws,room,me);
+        room=getRoom(payload.roomCode);guest.match(room,isGuest);requireTeamClient(room,payload);me=authenticate(room,payload);if(!isGuest)requireRoomAccount(me,actor);attach(ws,room,me);
         if(type==='ap_fair_get'){if(!room.fair?.bundle)throw Error('This table has no signed proof.');return ok(ws,requestId,type+'_ok',{bundle:fair.bundle(room)});}
         if(type==='ap_room_get') {
           broadcast(room);schedule(room);
           if(payload.verifyStored) {
+            if(isGuest)throw Error('Guest games are temporary and are not stored on the server.');
             rate(ws,'storage-check',3);
             await persist(room);const saved=await loadSavedRoom(room.roomCode);
             if(!saved)throw new Error('This room has not been saved to the database.');
@@ -189,7 +203,7 @@ function createArcticPlayService({rooms,send,ok,fail,saveRoomSafe=async()=>{},lo
           if(room.status!=='waiting')throw new Error('Kingdoms are locked once the match starts.');
           if(!engine.game(room.tableId).seats.includes(payload.seat))throw new Error('Choose a kingdom at this table.');
           if(Object.values(room.players).some(p=>p.id!==me.id&&p.seat===payload.seat))throw new Error('That kingdom is occupied. Choose an open seat.');
-          if(me.seat!==payload.seat){me.seat=payload.seat;me.team=payload.seat;me.ready=false;advance(room);}
+          if(me.seat!==payload.seat){me.seat=payload.seat;me.team=payload.seat;if(isGuest)me.name=engine.seatName(room.tableId,me.seat)+' player';me.ready=false;advance(room);}
         }
         else if(type==='ap_room_ready') {
           if(room.status!=='waiting') throw new Error('The match has already started.');
@@ -197,13 +211,13 @@ function createArcticPlayService({rooms,send,ok,fail,saveRoomSafe=async()=>{},lo
         } else if(type==='ap_room_start') {
           if(me.id!==room.hostId || room.status!=='waiting') throw new Error('Only the host can start a waiting table.');
           const humans=Object.values(room.players).filter(p=>!p.bot);
-          for(const player of humans)await access.authorizeOwner(player.accessOwner,room.tableId);
+          if(!isGuest)for(const player of humans)await access.authorizeOwner(player.accessOwner,room.tableId);
           if(humans.some(p=>!p.ready)) throw new Error('Every player must tap Ready first.');
           if(humans.some(p=>![...subscriptions].some(([socket,s])=>socket.readyState===1&&s.roomCode===room.roomCode&&s.playerId===p.id))) throw new Error('Wait for all invited players to reconnect.');
           const definition=engine.game(room.tableId), used=Object.values(room.players).map(p=>p.seat),empty=definition.seats.filter(s=>!used.includes(s));
           if(empty.length && !payload.fillWithBots) throw new Error('Invite a friend to every seat, or choose Start with bots.');
           for(const seat of empty){const created=newPlayer(`bot-${randomUUID()}`,`${engine.seatName(room.tableId,seat)} bot`,seat,true);room.players[created.player.id]=created.player;}
-          await fair.start(room);room.status='playing';advance(room);
+          if(!isGuest)await fair.start(room);room.status='playing';advance(room);
         } else if(type==='ap_game_action') {
           if(room.status!=='playing') throw new Error('This match is not in progress.');
           if(payload.revision!==room.revision) throw new Error('The board changed. Wait for the refreshed position and try again.');
@@ -250,6 +264,7 @@ function createArcticPlayService({rooms,send,ok,fail,saveRoomSafe=async()=>{},lo
     } catch(error) { return fail(ws,requestId,error.message || 'The room request failed.'); }
   }
   function restoreRoom(room) {
+    if(room?.fonsoGuest){rooms.delete(room.roomCode);return;}
     if(room?.gameId!==ROOM_GAME_ID||room.rulesetVersion!==engine.VERSION)return;
     if(room.status==='playing'&&fair.continuationBlockReason(room))return;
     if(room.status==='playing'&&!Object.values(room.players).some(p=>!p.bot&&!p.left)&&!engine.result(room.gameState)) {
@@ -263,7 +278,7 @@ function createArcticPlayService({rooms,send,ok,fail,saveRoomSafe=async()=>{},lo
     const url=new URL(req.url,'https://articweb3.onrender.com');
     if(serveGameWallet(req,res,url))return true;
     if(serveArcticPlayWeb(req,res,url))return true;
-    if(url.pathname==='/arctic-play/health') {res.writeHead(200,{'Content-Type':'application/json','Access-Control-Allow-Origin':'*','Cache-Control':'no-store'});res.end(JSON.stringify({ok:true,version:engine.VERSION,capabilities:[...(dominionLongReady?[LONG_DICE_CAPABILITY]:[]),...(dominionTeamsReady?[TEAM_CAPABILITY]:[]),...(browserAssetsReady?['browser-play-v1']:[]),...(fair.enabled()?['fair-play-v1']:[]),'heritage-intros-v1','launch-dashboard-v1','hall-access-v1','account-play-v1','shanshui-antarctic-v1'],accessSync:access.configured(),webAppUrl:browserAssetsReady?'https://articweb3.onrender.com/arctic-play/app/':null,buildCommit:process.env.RENDER_GIT_COMMIT||null,games:engine.GAME_LIST.map(g=>({id:g.id,name:g.name,players:g.players}))}));return true;}
+    if(url.pathname==='/arctic-play/health') {res.writeHead(200,{'Content-Type':'application/json','Access-Control-Allow-Origin':'*','Cache-Control':'no-store'});res.end(JSON.stringify({ok:true,version:engine.VERSION,capabilities:[...(dominionLongReady?[LONG_DICE_CAPABILITY]:[]),...(dominionTeamsReady?[TEAM_CAPABILITY]:[]),...(browserAssetsReady?['browser-play-v1']:[]),...(fair.enabled()?['fair-play-v1']:[]),'heritage-intros-v1','launch-dashboard-v1','hall-access-v1','account-play-v1','shanshui-antarctic-v1',...(guest.enabled?[CAPABILITY]:[])],accessSync:access.configured(),webAppUrl:browserAssetsReady?'https://articweb3.onrender.com/arctic-play/app/':null,buildCommit:process.env.RENDER_GIT_COMMIT||null,games:engine.GAME_LIST.map(g=>({id:g.id,name:g.name,players:g.players}))}));return true;}
     if(url.pathname==='/arctic-play/join') {
       const code=codeOf(url.searchParams.get('room'));const valid=/^[A-Z2-9]{6}$/.test(code);const safe=valid?code:'------';
       res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store','Content-Security-Policy':"default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; frame-ancestors 'none'"});
@@ -271,7 +286,7 @@ function createArcticPlayService({rooms,send,ok,fail,saveRoomSafe=async()=>{},lo
     }
     return false;
   }
-  function close(){for(const timer of bots.values())clearTimeout(timer);bots.clear();subscriptions.clear();workers.close();company.close().catch(()=>{});}
+  function close(){clearInterval(expiryTimer);for(const timer of bots.values())clearTimeout(timer);bots.clear();subscriptions.clear();workers.close();company.close().catch(()=>{});}
   return {dispatch,restoreRoom,handleHttp,disconnected,close,view,store:company.store,withAccountSession:company.withAccountSession};
 }
 module.exports={createArcticPlayService,ROOM_GAME_ID};
