@@ -11,6 +11,14 @@
     {
       "source": "/api/health/live",
       "destination": "https://articweb3.onrender.com/healthz"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy.html"
+    },
+    {
+      "source": "/delete-account",
+      "destination": "/delete-account.html"
     }
   ],
   "headers": [
@@ -188,11 +196,63 @@
           "value": "max-age=31536000"
         }
       ]
+    },
+    {
+      "source": "/privacy",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store, max-age=0, must-revalidate"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'none'"
+        }
+      ]
+    },
+    {
+      "source": "/privacy.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store, max-age=0, must-revalidate"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'none'"
+        }
+      ]
+    },
+    {
+      "source": "/delete-account",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store, max-age=0, must-revalidate"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'none'"
+        }
+      ]
+    },
+    {
+      "source": "/delete-account.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store, max-age=0, must-revalidate"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'none'"
+        }
+      ]
     }
   ],
   "redirects": [
     {
-      "source": "/:path((?!api/health(?:/live)?$|coming-soon\\.html$|early/?$|early/index\\.html$|early/dashboard/?$|early/dashboard/(?:index\\.html|dashboard\\.(?:js|css))$|early/(?:passport-launch\\.(?:js|css)|app\\.css|mystery-golden-egg\\.svg)$|early/art/).*)",
+      "source": "/:path((?!api/health(?:/live)?$|coming-soon\\.html$|privacy(?:\\.html)?/?$|delete-account(?:\\.html)?/?$|early/?$|early/index\\.html$|early/dashboard/?$|early/dashboard/(?:index\\.html|dashboard\\.(?:js|css))$|early/(?:passport-launch\\.(?:js|css)|app\\.css|mystery-golden-egg\\.svg)$|early/art/).*)",
       "has": [
         {
           "type": "host",
@@ -203,7 +263,7 @@
       "permanent": false
     },
     {
-      "source": "/:path((?!api/health(?:/live)?$|coming-soon\\.html$|early/?$|early/index\\.html$|early/dashboard/?$|early/dashboard/(?:index\\.html|dashboard\\.(?:js|css))$|early/(?:passport-launch\\.(?:js|css)|app\\.css|mystery-golden-egg\\.svg)$|early/art/).*)",
+      "source": "/:path((?!api/health(?:/live)?$|coming-soon\\.html$|privacy(?:\\.html)?/?$|delete-account(?:\\.html)?/?$|early/?$|early/index\\.html$|early/dashboard/?$|early/dashboard/(?:index\\.html|dashboard\\.(?:js|css))$|early/(?:passport-launch\\.(?:js|css)|app\\.css|mystery-golden-egg\\.svg)$|early/art/).*)",
       "has": [
         {
           "type": "host",
