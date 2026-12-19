@@ -34,11 +34,13 @@ function createParaGameWallet({enabled=process.env.AK_PARA_ENABLED!=='false',api
  }
  const message=(attempt,expires)=>'Antarctic Kingdoms\nConnect my Para game wallet\nOrigin: https://articweb3.onrender.com\nRequest: '+attempt+'\nExpires: '+expires;
  async function route(ctx){const {path,method,body,store,now,error,authenticated,req}=ctx;
-  if(path==='/auth/para/config'&&method==='GET')return {...config(),enabled:ready&&store.configured,earlySignup:{enabled:ctx.earlySignup?.enabled===true,consentVersion:require('./earlySignup').CONSENT}};
+  if(path==='/auth/para/config'&&method==='GET')return {...config(),enabled:ready&&store.configured,earlySignup:{enabled:ctx.earlySignup?.enabled===true,androidEnabled:ctx.earlySignup?.enabled===true&&ctx.earlySignup?.androidEnabled===true,consentVersion:require('./earlySignup').CONSENT}};
   if(path==='/auth/para/start'&&method==='POST'){
    if(!ready||!store.configured)throw error(config().reason||'Para sign-in is awaiting activation.',503);
    const b=await body(req);if(!valid(b.challenge))throw error('Start sign-in again.');
-   let earlyEnrollment;if(b.earlySignup!==undefined){if(!ctx.earlySignup?.enabled)throw error('Automatic signup is being prepared.',503);if(b.returnPath!=='/early/'||b.platform!=='web'||b.purpose&&b.purpose!=='login')throw error('Use the website signup flow.');earlyEnrollment=require('./earlySignup').enrollment(b.earlySignup,req.headers.origin,now());}
+   let earlyEnrollment;if(b.earlySignup!==undefined){if(!ctx.earlySignup?.enabled)throw error('Automatic signup is being prepared.',503);if(b.purpose&&b.purpose!=='login')throw error('Collectible enrollment is only available during signup.');const signup=require('./earlySignup');
+    if(b.platform===FONSO_PLATFORM&&!b.returnPath){if(!ctx.earlySignup.androidEnabled)throw error('Android collectible enrollment is not available yet.',503);earlyEnrollment=signup.androidEnrollment(b.earlySignup,req.headers.origin,now());}
+    else {if(b.returnPath!=='/early/'||b.platform!=='web')throw error('Use the website signup flow.');earlyEnrollment=signup.enrollment(b.earlySignup,req.headers.origin,now());}}
    const purpose=['manage','link'].includes(b.purpose)?b.purpose:'login';
    const actor=purpose!=='login'?await authenticated(req,(a,c)=>({accountId:a.id,sessionHash:hash(c.key)})):{};
    const allowedWebOrigin=['https://antarcticgaming.co','https://www.antarcticgaming.co','https://arcticdominion.xyz','https://www.arcticdominion.xyz'].includes(req.headers.origin)?req.headers.origin:null;
