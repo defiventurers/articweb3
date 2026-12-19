@@ -22,7 +22,7 @@ function createEarlySignup({store,passports,now=Date.now,enabled=process.env.AK_
  async function fulfill(id){
   if(!enabled)return {status:'disabled'};
   if(active.has(id))return active.get(id);
-  const task=(async()=>{const account=await store.get('account',id);if(![SOURCE,...(androidEnabled?[ANDROID_SOURCE]:[])].includes(account?.earlySignup?.source)||account.earlySignup.consentVersion!==CONSENT||account.earlySignup.adultConfirmed!==true)return {status:'consent_required'};
+  const task=(async()=>{const account=await store.get('account',id);if(![SOURCE,ANDROID_SOURCE].includes(account?.earlySignup?.source)||account.earlySignup.consentVersion!==CONSENT||account.earlySignup.adultConfirmed!==true)return {status:'consent_required'};
    try{await passports.autoRegister(account,account.earlySignup.firstAt);return {status:'registered'};}catch(e){return {status:e.status===409?'needs_support':'retrying'};}
   })().finally(()=>active.delete(id));active.set(id,task);return task;
  }
