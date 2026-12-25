@@ -1,5 +1,5 @@
 /* Public game artwork cache. Never cache account, OAuth, payment or API data. */
-const CACHE='fonso-browser-art-5.14.8-v1';
+const CACHE='fonso-browser-art-5.14.9-v1';
 const FAMILY='fonso-browser-art-';
 const scope=new URL(self.registration.scope),pending=new Map();
 function allowed(value){try{const u=new URL(value,scope);if(u.origin!==scope.origin||!u.pathname.startsWith(scope.pathname))return null;const relative=u.pathname.slice(scope.pathname.length);if(!/^(assets|art)\//.test(relative)&&!['bot.js','learn.js'].includes(relative))return null;if(!/\.(avif|bmp|gif|jpe?g|png|svg|webp|aac|flac|m4a|mp3|ogg|wav|webm|woff2?|ttf|otf|js)(?:$)/i.test(u.pathname))return null;if(u.pathname.endsWith('.js')&&!['bot.js','learn.js'].includes(relative))return null;return u.href;}catch{return null;}}

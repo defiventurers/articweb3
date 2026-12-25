@@ -31,8 +31,20 @@
    ramp(bed,prefs.music/100*(playing ? .56 : overlay ? .66 : .88),.24);
  }
  const decode=async path=>{
-    const load=async name=>{const r=await fetch('art/audio/'+name,{credentials:'omit'});if(!r.ok)throw Error('Missing sound');return ctx.decodeAudioData(await r.arrayBuffer());};
-    try{return await load(path)}catch(error){if(!path.endsWith('.ogg'))throw error;return load(path.replace(/\.ogg$/,'.m4a'));}
+    // AAC preferred only when the browser does not advertise Vorbis. Both encodings carry the same supplied track.
+    const codec=document.createElement('audio');
+    const candidates=path.endsWith('.ogg')?[path,path.replace(/\.ogg$/,'.m4a')]:[path];
+    if(candidates.length===2&&!codec.canPlayType('audio/ogg; codecs="vorbis"')&&codec.canPlayType('audio/mp4; codecs="mp4a.40.2"'))candidates.reverse();
+    let error;
+    for(const name of candidates){
+      try{
+        const r=await fetch('art/audio/'+name,{credentials:'omit'});
+        if(!r.ok)throw Error('Missing sound');
+        const bytes=await r.arrayBuffer();
+        return await new Promise((resolve,reject)=>{const pending=ctx.decodeAudioData(bytes,resolve,reject);if(pending?.then)pending.then(resolve,reject)});
+      }catch(e){error=e}
+    }
+    throw error||Error('Cannot load sound');
  };
  function prime(){
     if(sprite||fetching||!ctx||prefs.mute||!prefs.effects)return;
@@ -78,14 +90,14 @@
     if(!ctx){
       const Audio=window.AudioContext||window.webkitAudioContext;
       if(!Audio){failed=true;refresh();return}
-      try{ctx=new Audio({latencyHint:'interactive',sampleRate:24000})}catch{try{ctx=new Audio()}catch{failed=true;refresh();return}}
+      try{ctx=new Audio({latencyHint:'interactive'})}catch{try{ctx=new Audio()}catch{failed=true;refresh();return}}
       bus=ctx.createGain();bed=ctx.createGain();fx=ctx.createGain();
       bus.gain.value=0;bed.gain.value=0;fx.gain.value=0;
       bed.connect(bus);fx.connect(bus);bus.connect(ctx.destination);
       volumes();
     }
     unlocked=true;if(wasHidden)volumes();
-    if(ctx.state!=='running')ctx.resume().catch(()=>{failed=true;refresh()});
+    if(ctx.state!=='running')ctx.resume().then(()=>{failed=false;refresh()}).catch(()=>{failed=true;refresh()});
     prime();music();
  }
  function play(name,force=false){
@@ -234,7 +246,6 @@
  listen(document);
  window.addEventListener('pagehide',attempt(suspend));
  window.addEventListener('pageshow',attempt(resume));
- window.addEventListener('blur',attempt(()=>{if(document.activeElement?.tagName!=='IFRAME')suspend()}));
  window.addEventListener('focus',attempt(resume));
  document.addEventListener('visibilitychange',attempt(()=>document.hidden?suspend():resume()));
  window.FonsoAudio=Object.freeze({route:attempt(route),board:attempt(observe),motif:attempt(motif),stopMotif:attempt(stopMotif),open:attempt(open),gallery:attempt(gallery),listen:attempt(listen),cue:attempt(play)});
