@@ -34,17 +34,20 @@ function createParaGameWallet({enabled=process.env.AK_PARA_ENABLED!=='false',api
  }
  const message=(attempt,expires)=>'Antarctic Kingdoms\nConnect my Para game wallet\nOrigin: https://articweb3.onrender.com\nRequest: '+attempt+'\nExpires: '+expires;
  async function route(ctx){const {path,method,body,store,now,error,authenticated,req}=ctx;
-  if(path==='/auth/para/config'&&method==='GET')return {...config(),enabled:ready&&store.configured,earlySignup:{enabled:ctx.earlySignup?.enabled===true,androidEnabled:ctx.earlySignup?.enabled===true&&ctx.earlySignup?.androidEnabled===true,consentVersion:require('./earlySignup').CONSENT}};
+  if(path==='/auth/para/config'&&method==='GET')return {...config(),enabled:ready&&store.configured,fonsoWebEnabled:ready&&store.configured,earlySignup:{fonsoWebEnabled:ctx.earlySignup?.enabled===true,enabled:ctx.earlySignup?.enabled===true,androidEnabled:ctx.earlySignup?.enabled===true&&ctx.earlySignup?.androidEnabled===true,consentVersion:require('./earlySignup').CONSENT}};
   if(path==='/auth/para/start'&&method==='POST'){
    if(!ready||!store.configured)throw error(config().reason||'Para sign-in is awaiting activation.',503);
    const b=await body(req);if(!valid(b.challenge))throw error('Start sign-in again.');
+   const fonsoWeb=b.returnPath==='/fonso/';
+   if(fonsoWeb&&(!['https://antarcticgaming.co','https://www.antarcticgaming.co'].includes(req.headers.origin)||b.platform!=='web'||b.purpose!=='login'||b.adultConfirmed!==true))throw error('Open adult sign-in from the official FONSO website.',403);
    let earlyEnrollment;if(b.earlySignup!==undefined){if(!ctx.earlySignup?.enabled)throw error('Automatic signup is being prepared.',503);if(b.purpose&&b.purpose!=='login')throw error('Collectible enrollment is only available during signup.');const signup=require('./earlySignup');
     if(b.platform===FONSO_PLATFORM&&!b.returnPath){if(!ctx.earlySignup.androidEnabled)throw error('Android collectible enrollment is not available yet.',503);earlyEnrollment=signup.androidEnrollment(b.earlySignup,req.headers.origin,now());}
+    else if(fonsoWeb){earlyEnrollment=signup.webEnrollment(b.earlySignup,req.headers.origin,now());}
     else {if(b.returnPath!=='/early/'||b.platform!=='web')throw error('Use the website signup flow.');earlyEnrollment=signup.enrollment(b.earlySignup,req.headers.origin,now());}}
    const purpose=['manage','link'].includes(b.purpose)?b.purpose:'login';
    const actor=purpose!=='login'?await authenticated(req,(a,c)=>({accountId:a.id,sessionHash:hash(c.key)})):{};
    const allowedWebOrigin=['https://antarcticgaming.co','https://www.antarcticgaming.co','https://arcticdominion.xyz','https://www.arcticdominion.xyz'].includes(req.headers.origin)?req.headers.origin:null;
-   const browserReturn=allowedWebOrigin&&['/play/','/early/'].includes(b.returnPath)?allowedWebOrigin+b.returnPath:req.headers.origin==='https://articweb3.onrender.com'&&b.returnPath==='/arctic-play/passport-check/'?'https://articweb3.onrender.com/arctic-play/passport-check/':null;
+   const browserReturn=fonsoWeb?req.headers.origin+'/fonso/':allowedWebOrigin&&['/play/','/early/'].includes(b.returnPath)?allowedWebOrigin+b.returnPath:req.headers.origin==='https://articweb3.onrender.com'&&b.returnPath==='/arctic-play/passport-check/'?'https://articweb3.onrender.com/arctic-play/passport-check/':null;
    const attempt=secret(),expires=now()+600000;await store.transact('para-wallet-attempt',hash(attempt),()=>({challenge:b.challenge,platform:authPlatform(b.platform),browserReturn,purpose,...actor,...(earlyEnrollment?{earlyEnrollment}:{}),expires}));
    return {url:'https://articweb3.onrender.com/arctic-play/wallet/?attempt='+attempt+'&provider=para'+(b.platform===FONSO_PLATFORM?'&client=fonso':'')};
   }
