@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#081c2e">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; form-action 'none'; base-uri 'none'">
+  <title>Antarctic Kingdoms — Games</title>
+  <link rel="stylesheet" href="games.css">
+</head>
+<body>
+  <div class="phone" id="app">
+    <header class="app-header">
+      <div class="brand" aria-label="Antarctic Gaming Co.">
+        <svg class="brand-mark" viewBox="0 0 112 28" aria-hidden="true"><path d="M10 23h92L78 9 64 19 49 5 28 23M56 1l2 5 5 1-5 2-2 5-2-5-5-2 5-1z" fill="currentColor"/></svg>
+        <span>ANTARCTIC GAMING CO.</span>
+      </div>
+      <div class="header-actions">
+        <button class="icon-button theme-button" data-action="theme" aria-label="Switch to daylight theme" aria-pressed="false"></button>
+        <button class="profile-button" data-action="passport" aria-label="Your Antarctic Passport"><span class="profile-crop"><img src="assets/host-guide.webp" alt=""></span></button>
+      </div>
+    </header>
+    <div class="tabs" role="tablist" aria-label="Games views">
+      <button id="tab-adventure" role="tab" aria-selected="true" aria-controls="panel-adventure" tabindex="0" data-tab="adventure"></button>
+      <button id="tab-catalogue" role="tab" aria-selected="false" aria-controls="panel-catalogue" tabindex="-1" data-tab="catalogue"></button>
+    </div>
+    <button type="button" id="resume-online" class="secondary-button" data-action="resume" hidden></button>
+    <main class="content" id="content">
+      <section id="panel-adventure" role="tabpanel" aria-labelledby="tab-adventure"></section>
+      <section id="panel-catalogue" role="tabpanel" aria-labelledby="tab-catalogue" hidden>
+        <div class="collection-heading"><p class="eyebrow">THE COLLECTION</p><h1>Find your next table.</h1></div>
+        <label class="search-field"><span id="search-icon" aria-hidden="true"></span><span class="sr-only">Search games, countries or players</span><input id="game-search" type="search" autocomplete="off" placeholder="Search games or places"><kbd aria-hidden="true">⌕</kbd></label>
+        <div class="filters" role="group" aria-label="Filter games"><button class="active" data-filter="all" aria-pressed="true">All</button><button data-filter="2" aria-pressed="false">2 players</button><button data-filter="3" aria-pressed="false">3 players</button><button data-filter="4" aria-pressed="false">4 players</button><button data-filter="available" aria-pressed="false">Available</button><button data-filter="favorites" aria-pressed="false">Favourites</button></div>
+        <div class="results-heading"><span id="results-count" aria-live="polite">9 games</span><span>A world of ways to play</span></div>
+        <div id="game-list" class="game-list"></div>
+        <nav class="pagination" id="pagination" aria-label="Catalogue pages"></nav>
+      </section>
+    </main>
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <button data-nav="Home"><span></span><em>Home</em></button>
+      <button data-nav="Games" class="selected" aria-current="page"><span></span><em>Games</em></button>
+      <button data-nav="Shop"><span></span><em>Shop</em></button>
+      <button data-nav="Chats"><span></span><em>Chats</em></button>
+      <button data-nav="Passport"><span></span><em>Passport</em></button>
+    </nav>
+  </div>
+  <dialog id="detail-dialog" aria-labelledby="dialog-title"><div id="dialog-body"></div></dialog>
+  <script src="stories-xiangqi.js"></script>
+  <script src="games.js"></script>
+</body>
+</html>

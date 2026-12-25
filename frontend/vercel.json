@@ -19,6 +19,10 @@
     {
       "source": "/delete-account",
       "destination": "/delete-account.html"
+    },
+    {
+      "source": "/fonso/",
+      "destination": "/fonso/index.html"
     }
   ],
   "headers": [
@@ -154,10 +158,6 @@
           "value": "nosniff"
         },
         {
-          "key": "X-Frame-Options",
-          "value": "DENY"
-        },
-        {
           "key": "Referrer-Policy",
           "value": "no-referrer"
         },
@@ -248,11 +248,78 @@
           "value": "default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'none'"
         }
       ]
+    },
+    {
+      "source": "/fonso",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/fonso/",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/fonso/index.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/fonso/(.*)\\.(js|css|json|webmanifest|html)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/fonso/game-assets-sw.js",
+      "headers": [
+        {
+          "key": "Service-Worker-Allowed",
+          "value": "/fonso/"
+        }
+      ]
+    },
+    {
+      "source": "/:path((?!fonso/games-v3/index\\.html$).*)",
+      "headers": [
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        }
+      ]
+    },
+    {
+      "source": "/fonso/games-v3/index.html",
+      "headers": [
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "frame-ancestors 'self'"
+        }
+      ]
     }
   ],
   "redirects": [
     {
-      "source": "/:path((?!api/health(?:/live)?$|coming-soon\\.html$|privacy(?:\\.html)?/?$|delete-account(?:\\.html)?/?$|early/?$|early/index\\.html$|early/dashboard/?$|early/dashboard/(?:index\\.html|dashboard\\.(?:js|css))$|early/(?:passport-launch\\.(?:js|css)|app\\.css|mystery-golden-egg\\.svg)$|early/art/).*)",
+      "source": "/:path((?!api/health(?:/live)?$|coming-soon\\.html$|privacy(?:\\.html)?/?$|delete-account(?:\\.html)?/?$|fonso(?:/.*)?$|early/?$|early/index\\.html$|early/dashboard/?$|early/dashboard/(?:index\\.html|dashboard\\.(?:js|css))$|early/(?:passport-launch\\.(?:js|css)|app\\.css|mystery-golden-egg\\.svg)$|early/art/).*)",
       "has": [
         {
           "type": "host",
@@ -263,7 +330,7 @@
       "permanent": false
     },
     {
-      "source": "/:path((?!api/health(?:/live)?$|coming-soon\\.html$|privacy(?:\\.html)?/?$|delete-account(?:\\.html)?/?$|early/?$|early/index\\.html$|early/dashboard/?$|early/dashboard/(?:index\\.html|dashboard\\.(?:js|css))$|early/(?:passport-launch\\.(?:js|css)|app\\.css|mystery-golden-egg\\.svg)$|early/art/).*)",
+      "source": "/:path((?!api/health(?:/live)?$|coming-soon\\.html$|privacy(?:\\.html)?/?$|delete-account(?:\\.html)?/?$|fonso(?:/.*)?$|early/?$|early/index\\.html$|early/dashboard/?$|early/dashboard/(?:index\\.html|dashboard\\.(?:js|css))$|early/(?:passport-launch\\.(?:js|css)|app\\.css|mystery-golden-egg\\.svg)$|early/art/).*)",
       "has": [
         {
           "type": "host",
@@ -281,6 +348,11 @@
     {
       "source": "/early/dashboard",
       "destination": "/early/dashboard/",
+      "permanent": false
+    },
+    {
+      "source": "/fonso",
+      "destination": "/fonso/",
       "permanent": false
     }
   ]

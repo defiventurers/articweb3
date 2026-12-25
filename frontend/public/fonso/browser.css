@@ -1,0 +1,5 @@
+/* Browser-only safe-area and touch polish; leave all board dimensions unchanged. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overscroll-behavior-y:none}
+button,input,select,textarea{-webkit-tap-highlight-color:transparent}
+input,select,textarea{font-size:max(16px,1em)}
