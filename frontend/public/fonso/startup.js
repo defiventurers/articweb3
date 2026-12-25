@@ -22,7 +22,7 @@
     if (!details) { details = document.createElement('p'); details.id = 'startup-details'; panel.appendChild(details); }
     var text = String(error && (error.message || error) || 'Startup did not finish within 20 seconds.');
     text = text.replace(/AK-OWNER-[A-Za-z0-9-]+/g, '[private code]').replace(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/gi, '[email]');
-    details.textContent = 'Startup details (5.14.8): ' + text.slice(0, 350);
+    details.textContent = 'Startup details (5.14.9): ' + text.slice(0, 350);
   }
   window.ArcticStartup = {
     ready: function () {
